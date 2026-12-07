@@ -10,7 +10,9 @@ permissions:
 
 jobs:
   frontend:
-    runs-on: ubuntu-latest
+    # Playwright 1.58 cannot install Chromium on ubuntu-latest (now 26.04).
+    # Move this together with a Playwright upgrade and re-baselined visuals.
+    runs-on: ubuntu-24.04
     defaults:
       run:
         working-directory: experience
