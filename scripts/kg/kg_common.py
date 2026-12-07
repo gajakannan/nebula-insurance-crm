@@ -8,6 +8,7 @@ import os
 import re
 import sys
 import uuid
+from contextlib import contextmanager
 from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Mapping, Tuple
@@ -20,11 +21,60 @@ except ImportError as exc:  # pragma: no cover - import guard
     ) from exc
 
 
-REPO_ROOT = Path(__file__).resolve().parents[2]
+def _enclosing_product(start: Path) -> Path | None:
+    for candidate in [start, *start.parents]:
+        if (candidate / "planning-mds" / "knowledge-graph").is_dir():
+            return candidate
+    return None
+
+
+def _guard_ambient_root(selected: Path, own_root: Path) -> None:
+    """Refuse the accidental case: running a product's own KG command from inside
+    that product while an ambient NEBULA_PRODUCT_ROOT names a different product.
+    Explicit cross-product use (from outside the script's repository) and library
+    imports by validators or tests are unaffected."""
+    try:
+        program = Path(sys.argv[0]).resolve() if sys.argv and sys.argv[0] else None
+        here = _enclosing_product(Path.cwd().resolve())
+    except OSError:
+        return
+    if program is None or not program.is_relative_to(own_root / "scripts" / "kg"):
+        return
+    if any(arg == "--product-root" or arg.startswith("--product-root=") for arg in sys.argv[1:]):
+        return  # an explicit command-line selection is deliberate, not ambient
+    if here == own_root and selected != own_root:
+        raise SystemExit(
+            f"NEBULA_PRODUCT_ROOT={selected} but this command belongs to, and is run from, {own_root}. "
+            f"Refusing to read or write another product's graph by accident. Unset NEBULA_PRODUCT_ROOT, "
+            f"set it to {own_root}, or run the command from outside {own_root} to target {selected}.")
+
+
+_OWN_ROOT = Path(__file__).resolve().parents[2]
+_root_input = os.getenv("NEBULA_PRODUCT_ROOT")
+REPO_ROOT = Path(_root_input).expanduser().resolve() if _root_input else _OWN_ROOT
+if not REPO_ROOT.is_dir():
+    raise SystemExit("NEBULA_PRODUCT_ROOT must select an existing directory")
+if _root_input:
+    _guard_ambient_root(REPO_ROOT, _OWN_ROOT)
 KG_DIR = REPO_ROOT / "planning-mds" / "knowledge-graph"
 FEATURES_DIR = REPO_ROOT / "planning-mds" / "features"
 DEFAULT_TELEMETRY_PATH = REPO_ROOT / ".kg-state" / "telemetry.jsonl"
 _DEFAULT_RUN_ID: str | None = None
+
+
+@contextmanager
+def selected_root(root: Path):
+    """Scope library calls to an explicitly selected product, overriding ambient context."""
+    global REPO_ROOT, KG_DIR, FEATURES_DIR, DEFAULT_TELEMETRY_PATH
+    previous = REPO_ROOT, KG_DIR, FEATURES_DIR, DEFAULT_TELEMETRY_PATH
+    REPO_ROOT = root.resolve()
+    KG_DIR = REPO_ROOT / "planning-mds/knowledge-graph"
+    FEATURES_DIR = REPO_ROOT / "planning-mds/features"
+    DEFAULT_TELEMETRY_PATH = REPO_ROOT / ".kg-state/telemetry.jsonl"
+    try:
+        yield
+    finally:
+        REPO_ROOT, KG_DIR, FEATURES_DIR, DEFAULT_TELEMETRY_PATH = previous
 WILDCARD_RE = re.compile(r"[*?\[]")
 FEATURE_ID_RE = re.compile(r"^feature:F\d{4}$")
 STORY_ID_RE = re.compile(r"^story:F\d{4}-S\d{4}$")
@@ -135,14 +185,27 @@ def has_wildcards(pattern: str) -> bool:
     return bool(WILDCARD_RE.search(pattern))
 
 
+def glob_paths(root: Path, pattern: str) -> list[Path]:
+    """`Path.glob` with Python-version-independent `**` semantics.
+
+    A trailing `**` matched only directories before Python 3.13 and matches
+    files and directories since. Always use the 3.13+ meaning so the same
+    binding resolves to the same files on every interpreter.
+    """
+    patterns = [pattern]
+    if pattern == "**" or pattern.endswith("/**"):
+        patterns.append(pattern + "/*")
+    found: dict[str, Path] = {}
+    for item in patterns:
+        for path in root.glob(item):
+            found[path.as_posix()] = path
+    return [found[key] for key in sorted(found)]
+
+
 def expand_declared_pattern(pattern: str) -> list[str]:
     normalized = normalize_repo_path(pattern)
     if has_wildcards(normalized):
-        return sorted(
-            repo_relative(path)
-            for path in REPO_ROOT.glob(normalized)
-            if path.exists()
-        )
+        return sorted({repo_relative(path) for path in glob_paths(REPO_ROOT, normalized) if path.exists()})
 
     candidate = REPO_ROOT / normalized
     return [normalized] if candidate.exists() else []
@@ -698,14 +761,37 @@ def emit_telemetry(
     used_default_path = telemetry_file is None
     if used_default_path:
         telemetry_file = DEFAULT_TELEMETRY_PATH
+        root = REPO_ROOT.resolve()
+        if not telemetry_file.resolve().is_relative_to(root) or any(
+                p.is_symlink() for p in [telemetry_file, *telemetry_file.parents] if p != root):
+            return
+    identity_source = "explicit" if run_id is not None else ("environment" if os.getenv("NEBULA_RUN_ID") else "ad-hoc")
     if run_id is None:
-        run_id = _default_run_id()
+        run_id = os.getenv("NEBULA_RUN_ID") or _default_run_id()
 
+    event = dict(event)
+    kind = event.get("query_kind")
+    if "outcome" not in event:
+        if event.get("unresolved"):
+            event["outcome"] = "failed"
+        elif kind in {"defines", "untested"} and event.get("empty_scope"):
+            event["outcome"] = "negative-result"
+        else:
+            event["outcome"] = "unmapped" if event.get("empty_scope") else "matched"
+    context = telemetry_context_from_env()
+    context["source"] = context.get("source") or "cli"
+    context["mode_status"] = "known" if context.get("mode") else "unknown"
+    target = event.get("target") or event.get("query_value")
+    if not context.get("feature_id") and isinstance(target, str):
+        match = re.fullmatch(r"(?:feature:|story:)?(F\d{4})(?:-S\d{4})?", target)
+        if match:
+            context["feature_id"] = match.group(1)
     payload = {
         "ts": now_iso(),
         "run_id": run_id,
         "tool": tool,
-        **telemetry_context_from_env(),
+        **context,
+        "run_identity_source": identity_source,
         "payload": event,
     }
 
