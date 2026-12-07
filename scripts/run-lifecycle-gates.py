@@ -17,6 +17,8 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--stage", default="", help="Stage override; defaults to current_stage")
     parser.add_argument("--list", action="store_true", help="Print the stage/gate matrix and exit")
+    parser.add_argument("--skip", action="append", default=[], metavar="GATE",
+                        help="Skip a gate that another job enforces (repeatable); the gate must exist")
     args = parser.parse_args()
 
     config = yaml.safe_load(CONFIG.read_text(encoding="utf-8"))
@@ -33,9 +35,18 @@ def main() -> int:
         print(f"Current stage: {config['current_stage']}")
         return 0
 
+    required = stages[stage].get("required_gates", [])
+    unknown = sorted(set(args.skip) - set(required))
+    if unknown:
+        print(f"[ERROR] --skip names gate(s) not required at stage {stage!r}: {', '.join(unknown)}")
+        return 2
+
     failures: list[str] = []
     print(f"Running lifecycle gates for stage: {stage}")
-    for name in stages[stage].get("required_gates", []):
+    for name in required:
+        if name in args.skip:
+            print(f"[SKIP] {name} (enforced elsewhere; requested with --skip)\n")
+            continue
         gate = gates.get(name)
         if not isinstance(gate, dict) or not isinstance(gate.get("command"), list):
             print(f"[ERROR] gate {name!r} has no valid command")
@@ -50,7 +61,8 @@ def main() -> int:
     if failures:
         print(f"[SUMMARY] FAILED ({len(failures)}): {', '.join(failures)}")
         return 1
-    print(f"[SUMMARY] PASSED ({len(stages[stage].get('required_gates', []))} gate(s))")
+    skipped = f", {len(args.skip)} skipped" if args.skip else ""
+    print(f"[SUMMARY] PASSED ({len(required) - len(set(args.skip))} gate(s){skipped})")
     return 0
 
 

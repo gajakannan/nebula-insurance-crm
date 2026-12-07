@@ -21,7 +21,7 @@ jobs:
           version: 10
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 24
           cache: pnpm
           cache-dependency-path: experience/pnpm-lock.yaml
       - run: pnpm install --frozen-lockfile
@@ -76,7 +76,9 @@ jobs:
       - run: python3 scripts/check-policy-parity.py
       - run: python3 scripts/kg/validate.py
       - run: python3 planning-mds/testing/validate-nebula-api-contract.py planning-mds/api/nebula-api.yaml
-      - run: python3 scripts/run-lifecycle-gates.py
+      # frontend_quality needs the coverage and Playwright artifacts that only the
+      # frontend job produces; that job validates the evidence against this checkout.
+      - run: python3 scripts/run-lifecycle-gates.py --skip frontend_quality
 
   evidence-durability:
     runs-on: ubuntu-latest

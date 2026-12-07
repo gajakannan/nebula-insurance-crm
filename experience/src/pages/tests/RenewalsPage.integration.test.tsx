@@ -81,7 +81,11 @@ describe('RenewalsPage integration', () => {
       expect(screen.queryByRole('dialog', { name: 'Create Renewal' })).not.toBeInTheDocument()
     }, { timeout: 5000 })
 
-    expect(await screen.findByRole('heading', { name: 'Northstar Contractors Collective' }, { timeout: 5000 })).toBeInTheDocument()
+    // The detail page re-renders after navigation, so a node found once can be
+    // replaced before the assertion runs; re-query until the heading is stable.
+    await waitFor(() => {
+      expect(screen.getByRole('heading', { name: 'Northstar Contractors Collective' })).toBeInTheDocument()
+    }, { timeout: 5000 })
     expect(await screen.findByText('Renewal created for policy NC-2026-990.')).toBeInTheDocument()
   }, 15000)
 })
