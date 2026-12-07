@@ -10,9 +10,9 @@ checks:
     event: before_stage_complete
     argv:
       - python3
-      - "{PRODUCT_ROOT}/scripts/validation/validate_evidence_durability.py"
+      - "{NEBULA_PRODUCT_ROOT}/scripts/validation/validate_evidence_durability.py"
       - --product-root
-      - "{PRODUCT_ROOT}"
+      - "{NEBULA_PRODUCT_ROOT}"
       - --plan-scope
       - "{PLAN_SCOPE}"
       - --target

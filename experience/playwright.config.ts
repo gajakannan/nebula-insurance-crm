@@ -13,7 +13,9 @@ export default defineConfig({
     viewport: { width: 1440, height: 900 },
   },
   webServer: {
-    command: 'VITE_AUTH_MODE=dev pnpm vite --host 127.0.0.1 --port 4173',
+    // Start vite directly: through `pnpm vite` the server outlived Playwright's
+    // shutdown and held its output pipes, so the run never exited after passing.
+    command: 'VITE_AUTH_MODE=dev ./node_modules/.bin/vite --host 127.0.0.1 --port 4173',
     url: 'http://127.0.0.1:4173',
     reuseExistingServer: !process.env.CI,
     timeout: 60_000,

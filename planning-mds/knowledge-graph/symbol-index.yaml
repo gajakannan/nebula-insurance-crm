@@ -1,7 +1,853 @@
 version: 0
-generated_at: '2026-09-03T03:36:52+00:00'
+generated_at: '2026-12-07T03:47:27+00:00'
 summary:
-  total_symbols: 6255
+  total_symbols: 6256
+  extraction_contract_version: 1
+  extraction_status: complete
+  file_hashes:
+    engine/src/Nebula.Api/Endpoints/AdminConfigurationEndpoints.cs: 3ee5d86d9065bf5c44e6f0bcf067c0415477e297d463ccdbc52c48e5c6357f4f
+    engine/src/Nebula.Api/Program.cs: ff6dc31fad2be1ca2b284cbbbdd19c4334cc77b041b42fe7a773044f73a98a93
+    engine/src/Nebula.Application/DTOs/AdminConfigurationDtos.cs: 308369b9d66635c60516646db0e0f6b48c39b4e407fcb1f96a3ad0cad4c7e8db
+    engine/src/Nebula.Application/Interfaces/IAdminConfigurationDomainAdapter.cs: 30a003d7a1d17d0c0fab99e1351991f0ad85d6a1aed1c1d2faade64a1e43f98d
+    engine/src/Nebula.Application/Interfaces/IAdminConfigurationRepository.cs: 9fd3dad9b663813858a4295ffc213b603f628bc386c305876a6a8015dac86616
+    engine/src/Nebula.Application/Services/AdminConfigurationService.cs: 1e51aada667ef3580db815fd0263a9a41c24fe3aef52d41083530aa61da1dc93
+    engine/src/Nebula.Domain/Entities/ConfigurationAuditEvent.cs: 481e6b6389170e8b05ff0ed577b1b86aaeb92d973c35a9ab37ce4ff612e2538d
+    engine/src/Nebula.Domain/Entities/ConfigurationDomain.cs: 4743414c61a0009ad4ba97f7c22ddd2497809a6881686d09627aabc117d881cc
+    engine/src/Nebula.Domain/Entities/ConfigurationDraft.cs: af40dce4af880505d63982dffd6fd4cd3d939a7aa6d2c7ae922ae3a7ad3fa828
+    engine/src/Nebula.Domain/Entities/ConfigurationRefreshStatus.cs: 53aaeec12abe3491890ed0ee196c044edebcfc38b32729ab57374ee41d0ac110
+    engine/src/Nebula.Domain/Entities/ConfigurationValidationResult.cs: d944e0191070c5a57bc99aaa03857d0cea800e9558c70030534b6f8fb85d14be
+    engine/src/Nebula.Domain/Entities/PublishedOperationalConfigurationSet.cs: fd1cbe5d59da34285699b1a3a99e895556e059ead036d17eb63c67f73ea84641
+    engine/src/Nebula.Infrastructure/DependencyInjection.cs: cb9f7553fc8a97f62a083518013b61e1ad5de54df420f61bc6020afe6446e088
+    engine/src/Nebula.Infrastructure/Persistence/AppDbContext.cs: 56d15cd52627ff1515f34ac3f2a4d9e6665a870130135d18b5200516c62c6289
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/ConfigurationAuditEventConfiguration.cs: cd8dbfe58bf87e09ea9d95a150c7002c84bc1dd65cf55c0aedc51eb3c82f6b3f
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/ConfigurationDomainConfiguration.cs: 0956e2feb822e3d11fca526779b4be7ab858c2c5cce696201e936bbeb6cc3186
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/ConfigurationDraftConfiguration.cs: 75e663d210cf0cb537128263df469ea520e3db1cb5af575b6966288c4cda7bb7
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/ConfigurationRefreshStatusConfiguration.cs: c48c5a5268174a5801e62980144411c9c6ad34fecf43942caf1ead101cc1e0b9
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/ConfigurationValidationResultConfiguration.cs: 461278f02b0757178a65877ff897d8884f15bb9886c6f08db638eaac5c2b6665
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/PublishedOperationalConfigurationSetConfiguration.cs: e5c1d57c01f9f74b0f2eb8766c3effcd111726db9bb6a60f20dd06e6ad65ddc2
+    engine/src/Nebula.Infrastructure/Repositories/AdminConfigurationRepository.cs: 27d0185a3d40adbffa74f5c94dea33dd2dc53a692a5126a9bd3eb601a59c4699
+    engine/src/Nebula.Infrastructure/Services/AdminConfigurationDomainAdapters.cs: bf21ce24ebe65e2a263d5e53cd3d225222ade069434c9d37b2bfe4884bd2cdda
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260706140000_F0032_AdminConfiguration.cs: 8fdc8d44522aee40f417e5580d3449f841153fc435aac2d0d6a2038800fa1d11
+    engine/src/Nebula.Application/Interfaces/IAuthorizationService.cs: fc1c18d94b73b2194fb76bc344a51810d6b808b86f7de5d67ade2213b7f0aeed
+    engine/src/Nebula.Infrastructure/Authorization/CasbinAuthorizationService.cs: 2d2b2dbf15b40c5cc7a7aea0a9562c376d0b4a17fa52fd97383fb541ab56efc7
+    engine/src/Nebula.Infrastructure/Authorization/PolicyAuthorizationService.cs: c462b61671142ce6f943e6455120707b3d7ae37688951fa40f54d3103adb613f
+    engine/tests/Nebula.Tests/Integration/BrokerAuthorizationTests.cs: 436442e32bcaa5fe6b70e226cb9f9791b6b7b6f96d1ed5785dd995ca387e56b4
+    engine/tests/Nebula.Tests/Integration/BrokerUserAccessTests.cs: f7beeaf154557bfe9ae533ef4b9635fc62e2f1a6501e2178130d405123772d27
+    engine/tests/Nebula.Tests/Integration/DashboardReadAuthorizationTests.cs: 51724611b26c692df962d753abdde407b3aebe0d1768777207a481f990871190
+    engine/tests/Nebula.Tests/Unit/CasbinAuthorizationServiceTests.cs: 580ee96a6f829b4eac7b44c37b4424a0ca29e905c3abea771eb1995222f7a31f
+    engine/src/Nebula.Api/Endpoints/BillingEndpoints.cs: 0373029197aa4b61fe8a9e015d792e0ec4ee97a1cb81576810234bc5405d1941
+    engine/src/Nebula.Application/DTOs/BillingDtos.cs: 8a42a6e700cf32e4124ab7e59ba0ffc413df14aae7d02e741533cc79bd75f0a7
+    engine/src/Nebula.Application/Interfaces/IBillingRepository.cs: 318634b87c71a7e52e05b35484ad392e847efdae1f16d7594e9680d78f460ecd
+    engine/src/Nebula.Application/Services/BillingReconciliationService.cs: 37e72bfad95065776031737416ed389fe0844555bc14ace9a3d1b704750595db
+    engine/src/Nebula.Application/Validators/BillingValidators.cs: 315163680eb8e452f8cb2c1d2b214e61776e99f027e65a2fb55083041fe8daea
+    engine/src/Nebula.Domain/Entities/BillingCorrection.cs: 5c995b100d573e15d8029b7aa295717521e576c114a2cbbfb38864324607cfab
+    engine/src/Nebula.Domain/Entities/BillingInvoice.cs: c77d52c977fef63fe04dea628df4b86cf2faf16a7740c9b78f78b6fd60c09120
+    engine/src/Nebula.Domain/Entities/PaymentApplication.cs: 5d4a835a3c6cd0a14f64ae976147d35fb3c3c2d5e9008b3852bd5f40f702fb9f
+    engine/src/Nebula.Domain/Entities/PaymentReceipt.cs: 8a792a0d320b9f4b2673749ced115aaab9b184a7322bf126926783703cfdccc6
+    engine/src/Nebula.Domain/Entities/PaymentReceiptImportBatch.cs: 59efc4229c237bc0da013e039b63c3ceb181dfe1e5d3c2d6f98ef915fd407fa3
+    engine/src/Nebula.Domain/Entities/PaymentReceiptImportRowOutcome.cs: fe589cf9e2d5f868e2cc0bbed9a89a7841fd4155b17d1befa1333e0852c434be
+    engine/src/Nebula.Domain/Entities/ReconciliationException.cs: d7bfc925e32f858ba822126e8907f424e0731f05092de4ad94b6b9a12084d2a9
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/BillingConfiguration.cs: b6921586402597de8387a1f5755449947349be14c632a7bf572b7a1e2ac7cf77
+    engine/src/Nebula.Infrastructure/Repositories/BillingRepository.cs: e1476805e58eb23abca700d721c76d49f65630e5a373cc6c6645c1acb6801a0b
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260719212424_F0026_BillingInvoicingReconciliation.cs: 5075a2783c942aa82d3eb3267454752d91b335278e9ce57e00e3f7298058f87c
+    engine/tests/Nebula.Tests/Unit/Billing/BillingReconciliationServiceTests.cs: 7edd92af675b14593f17ff0f86f687897ff45bdcc545b19d2766b250ba2fed83
+    engine/tests/Nebula.Tests/Unit/Billing/BillingValidatorsTests.cs: 47e2abee555976f24d6e9c6daca3ebf75a2cbb0b0dd2a0718d4332209cc2d25f
+    engine/src/Nebula.Api/Endpoints/BrokerEndpoints.cs: 098f2d27cdff524920686d3605977093269f096d77241922f43c56a8973fdde6
+    engine/src/Nebula.Application/DTOs/BrokerBrokerUserDto.cs: 064974b35e72f17c16bfee68b6283abd7c00d3fb24203708b0daab5d66bc9c2c
+    engine/src/Nebula.Application/DTOs/BrokerCreateDto.cs: 3eda0c79a78eb7c86ef996266380226fb79a60092ff085221679f7ffb9d627fd
+    engine/src/Nebula.Application/DTOs/BrokerDto.cs: df06a99a3d68cbd33ca19a13c3a9ca3dfa82ef30185d0fe15d925d6595f6524a
+    engine/src/Nebula.Application/DTOs/BrokerInsightDtos.cs: 8be8626450ef3cf8f0f370884c7ce1366a776fcc031dbbc16641719cb9ae0ab9
+    engine/src/Nebula.Application/DTOs/BrokerUpdateDto.cs: 0f786d405df35083a4f2fa71e92d773e34fa30707e7fdc2c706ffc6ae13c315c
+    engine/src/Nebula.Application/Services/BrokerInsightService.cs: 19c873d9cb0fbbea2942109ae7c9b1673ada5aa3e61dfe6b1a340ada594a6d22
+    engine/src/Nebula.Application/Services/BrokerScopeResolver.cs: a93eb71066b859a9c978089e8a988a4a6f287baa176a12a8d51dbffaa48af491
+    engine/src/Nebula.Application/Services/BrokerService.cs: 036c3810076b291bb3bd0d2eb688cdf4cfdf00c328e687a624b3411fba1f7e69
+    engine/src/Nebula.Infrastructure/Repositories/BrokerRepository.cs: 9672f95a0bca4beea61a7c81511af3ff2e7d5029705a8dfba49f01cd7c43ec78
+    engine/tests/Nebula.Tests/Contracts/BrokerListProviderPactTests.cs: b4748e8d39bfeda90f711660008ef31f43f7336007b911175e280977d9fb2db7
+    engine/tests/Nebula.Tests/Integration/BrokerEndpointTests.cs: d35fcc6dbe907fcd612a38ebf642f70bd8ae49fe86d384ce5f74b2641d7ebb16
+    engine/src/Nebula.Api/Endpoints/CommissionEndpoints.cs: 56a025b5271cb1a75b1fb6e751c53947cbafe4e99cfe26483f41d63c384c3a6a
+    engine/src/Nebula.Application/DTOs/CommissionDtos.cs: a6cfbfb3918a94297cf5d47a2789db0c6f47e27bc16464ca26bc505bfbce9d79
+    engine/src/Nebula.Application/Interfaces/ICommissionRepository.cs: a340ee15b5ecea810fe1f8e3ec5faff11177d08eb116a06aa8f8cb9fc651f3d8
+    engine/src/Nebula.Application/Interfaces/IRevenueAttributionRepository.cs: cf498b12231ac9719515796d94badf2543db5c2f312eae8dd72dc1e1bd7d6f02
+    engine/src/Nebula.Application/Services/CommissionRevenueService.cs: 652a702d80d2c92ce97cef0695518f596b5b76e8e9df45a9f4a6ca61927a7c2f
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/CommissionConfiguration.cs: d04089d2eebae81dc298829b0da249c51a772015289ec9011760e1a32be0577c
+    engine/src/Nebula.Infrastructure/Repositories/CommissionRepository.cs: c7bbea8e4d2a1bf374ea615d480a4309e5e370de60382da7ab8eb6e9be735d8f
+    engine/src/Nebula.Infrastructure/Repositories/RevenueAttributionRepository.cs: 64efa8f48162c6f2f2a2b74ab62886b775e6bbe7320712ede44127883484e2ad
+    engine/tests/Nebula.Tests/Unit/CommissionRevenue/CommissionValidatorsTests.cs: b6f13be52980a9fabf4fe1afb455cc73be6c38c2dafff22c5105ea55b1bb0e1d
+    engine/src/Nebula.Api/Endpoints/DashboardEndpoints.cs: ccde43aab80468040b6cf8caf20b81ba1f4437dd97d3766aaf8c053a9611ea84
+    engine/src/Nebula.Application/DTOs/DashboardKpisDto.cs: 243fd9eabac717fe845e73196ccb83206b1471ebedc3329568098cbf94ac4c01
+    engine/src/Nebula.Application/DTOs/DashboardOpportunitiesDto.cs: ff630f476645d1b7afca772f2bdcd9a2a40593ce5ae4d8f3669c85801862d249
+    engine/src/Nebula.Application/DTOs/OpportunityAgingDto.cs: e3715d2567b6a5c7b09ecfa0e12f01215135777d8a10724f27b0cdac66471060
+    engine/src/Nebula.Application/DTOs/OpportunityBreakdownDto.cs: 545100245d5653d7f8c286c131575a58a3984aa13cc8034112b4432c1f434dfb
+    engine/src/Nebula.Application/DTOs/OpportunityHierarchyDto.cs: 7ff01c27ceb30be201dc7fab10074eb6b9a54d2e3a94049eaa6ea03e52845338
+    engine/src/Nebula.Application/DTOs/OpportunityItemsDto.cs: d90a3f5e3a848c136086f05eeaa98ac9b50a08f82dc623e9bd3fb11302cedbfd
+    engine/src/Nebula.Application/DTOs/OpportunityMiniCardDto.cs: 396d0daeb59f1dcb5697e5832e357715c0c8277619013e4f3c1bae697e6e2043
+    engine/src/Nebula.Application/DTOs/OpportunityOutcomesDto.cs: 8ddbaeaf60ec339c708102125ea44012f1eeef822de2723e9eb84a8bfdfa18a5
+    engine/src/Nebula.Application/Interfaces/IDashboardRepository.cs: 2e9554babef776442d07a9f269bc199d4ade8116ac32f301fcd1a2eeb74f4d83
+    engine/src/Nebula.Application/Services/DashboardService.cs: 3430445969a88a690f8082787b892156efd3c6dd15aa9efc2a4db0d78eab20d9
+    engine/src/Nebula.Application/Services/OpportunityFlowNodeEmphasisCalculator.cs: 18a8197e631709ef5b47cb4383a946b2bd9a30a831b92469512d093873f9e692
+    engine/src/Nebula.Infrastructure/Repositories/DashboardRepository.cs: 3e73e5ddbf67904677c1c4812ac0d0bb950ad685cdbc685066e5358c04debd75
+    engine/tests/Nebula.Tests/Integration/DashboardEndpointTests.cs: 344bed04ed8e04fc3cac1059f14334efc2fecd404f24ac74469447b45bef3db2
+    engine/tests/Nebula.Tests/Integration/DashboardPartialFailureTests.cs: b4431a03aad54c6be97b41a275e974828973b11bd2e8e9809ea1a2a774aa97f1
+    engine/tests/Nebula.Tests/Integration/DashboardScopeFilteringTests.cs: 341e3b8076e325c7dc5a454214c58fdf41a0b12854009521a72feb2949354e98
+    engine/tests/Nebula.Tests/Unit/Dashboard/DashboardRepositoryBreakdownAndAgingTests.cs: b0573a6521ec1c3ed86cd224d0db8751449e0d46436c50a36be8f72b4a4d535f
+    engine/tests/Nebula.Tests/Unit/Dashboard/DashboardRepositoryKpiTests.cs: 2166362f500540184feea33a2f63a96ddc7f58475466d5dd08917a656aba5daa
+    engine/tests/Nebula.Tests/Unit/Dashboard/LineOfBusinessValidationTests.cs: 425c8a4571b0cb249e5e6ddfc57694a0743844feb865bd036ce1bb3c5eb5aae3
+    engine/tests/Nebula.Tests/Unit/Dashboard/OpportunityFlowNodeEmphasisCalculatorTests.cs: e9be19aee47cb01346cb413d147b3f427ae51e596cd4ae42fb8ea7bf9f377f94
+    engine/src/Nebula.Api/Endpoints/DocumentEndpoints.cs: 73084f3f8f78cf4917f69a9ac897968c71f68233f4a1d9ae0581a4234e1b12cb
+    engine/src/Nebula.Application/DTOs/DocumentDtos.cs: 5d016b8b8b836b1f0474b474ecb99017c0346d59bc9c8c84e0b301f9ace36a38
+    engine/src/Nebula.Application/Interfaces/IDocumentClassificationGate.cs: a6e703158d59be8985337f22349c684d9d866569c4c7892dae3f8ae0da358619
+    engine/src/Nebula.Application/Interfaces/IDocumentConfigurationProvider.cs: d2c91765d91b5bc94ccbcbc574b3d6f1c6e68259d75ea6d3d770ca1e5a78caba
+    engine/src/Nebula.Application/Interfaces/IDocumentParentAccessResolver.cs: a44cafbfdd5de34d4780276f86a72f4ee40b8f5a32662041a2906ca5c2a9e7e6
+    engine/src/Nebula.Application/Interfaces/IDocumentRenderer.cs: f8ff2f0ff6aca966708258f94035d479eb98a40382514ae4edc2290293d674a4
+    engine/src/Nebula.Application/Interfaces/IDocumentRepository.cs: acbbac808d1aaf4c330d0a6a0a2c15756a90799c6757ef146f0a29d9ad694bf4
+    engine/src/Nebula.Application/Services/DocumentRetentionService.cs: 7dd9200af27da2741ae1a6090130884286761718af1f9e080900c5fc1822711b
+    engine/src/Nebula.Application/Services/DocumentService.cs: 8e3ca2b68c0e33eb87c50a55f0c745f9160992b8dfae1a2a038883b9a567fa05
+    engine/src/Nebula.Application/Services/DocumentTemplateService.cs: fc00707860b8a06e89095c7b95c8f325f0e037e25d0709c841840cc02bb10072
+    engine/src/Nebula.Infrastructure/Documents/DocumentClassificationGate.cs: 2a5b57793dc55d1fb54a74edcbfddf294457ecfa6372d8fea0e51445103a98c6
+    engine/src/Nebula.Infrastructure/Documents/DocumentParentAccessResolver.cs: 8a5a1fb7c7dd50518077aff2788a2293760ea7b371edf6ee2a9ae7b30b23574e
+    engine/src/Nebula.Infrastructure/Documents/DocumentRetentionHostedService.cs: 63e7272de18e2a735ef674553c6ef8215e5492278a8b9473c16cf1409625d9ab
+    engine/src/Nebula.Infrastructure/Documents/LocalFileSystemDocumentRepository.cs: d38a8f075e7d1511a36c9560ec839e2aea3300bb7a826864d03bdabb97c40f33
+    engine/src/Nebula.Infrastructure/Documents/MockTimerScanner.cs: 9b74eaf6ac9661e8400d3df7ef09e4b0ed52f0a2a4d7445eacfd772d2dab92e7
+    engine/src/Nebula.Infrastructure/Documents/OutboundMergeDataAssembler.cs: 6967debc829c0059746e7bb5ba799c07ec8381d698d8e9fff5d33fc8919cc2e2
+    engine/src/Nebula.Infrastructure/Documents/QuarantinePromotionWorker.cs: 47bf12c44f58da1ab569fad45bc2c72f9e91201b2f3e7d8acb02a3a14ea13bdb
+    engine/src/Nebula.Infrastructure/Documents/SimplePdfDocumentRenderer.cs: 6ae42b81593b37fcf019a1550de2dc5817dcbfc99a0de50487ca233fce9f08cf
+    engine/src/Nebula.Infrastructure/Documents/YamlDocumentConfigurationProvider.cs: 9089121ad8140d579d14d31395cd568420ffd17681c21a54c25dc8fcb3654c38
+    engine/tests/Nebula.Tests/Unit/DocumentServiceTests.cs: d4201083d0168e7b0d180f176696a36a1f53380caecbbc748e00783fd055727e
+    engine/src/Nebula.Application/DTOs/LobAttributeDtos.cs: 9669f225a2a88baefa098c2cc59f366ced0c7d62f8377562df1ef77d8854b1f7
+    engine/src/Nebula.Application/Services/LobAttributeService.cs: 0e14ded586540ab9b5ffd8f89612ea0cbc344a5cd09b5d67f334b4a728c66aeb
+    engine/src/Nebula.Application/Services/LobAttributeStorageResult.cs: 793cd4e5e1b7ed78530bcec638c705a4684b7cc55fd615e80667a21598b6ed16
+    engine/src/Nebula.Application/Services/LobSchemaDefaults.cs: 004bc8a9454fa7a94c6311c85511f2f89949b5787e517aab51b1c67b2f74d77a
+    engine/tests/Nebula.Tests/Unit/LobAttributes/LobAttributeServiceTests.cs: 4a6d0e5f4ede3738aa31944937bcc76a29c336145d0e0f1d5c2e5df0a76c3d4d
+    engine/src/Nebula.Api/Endpoints/SearchEndpoints.cs: 2c55195395ad1241abe80856c84e7953c3cff7c104febbc1e2e14ee59bae32d8
+    engine/src/Nebula.Application/Interfaces/ISearchReportingServices.cs: 4780681a15a88c4c5d4b8cc73d2a0474dbf129a0d3b2c3d14d760013586a0362
+    engine/src/Nebula.Application/Services/SearchService.cs: cee87842caee50a8363beae6fbdd4484540da2e0338693bcef91ee7acf1f3861
+    engine/src/Nebula.Application/Validators/GlobalSearchQueryValidator.cs: 70b71273e718c813128fc716d51c2f90e9b92242de1e3cf30cb5470c99981334
+    engine/src/Nebula.Infrastructure/Services/SearchProjectionService.cs: 38391a33a8825fb40f3fe3581297cf4fa4db95919db46cd63b3b989fbf0ddabd
+    engine/tests/Nebula.Tests/Unit/SearchReporting/SearchServiceTests.cs: 1752d6191105e0caea14e94b8052538e73826269e02a334bb66abaf026f71d84
+    engine/src/Nebula.Api/Endpoints/NeuronCompanionTelemetryEndpoints.cs: 48b6d3c1bc21c128a4ad93a09187244ce635f909226e673adfc71f0b38f0e98b
+    engine/src/Nebula.Api/Models/NeuronCompanionTelemetryModels.cs: d8fcfe56574d051f2cd8df261c6dac60bd46b6e90a6baf6abd174c0130c0cd81
+    engine/src/Nebula.Api/Services/NeuronCompanionTelemetryService.cs: fe9aa96fcc8209f657161deb8f77c9c7abcf0ff965f922835a85433e978ba69c
+    engine/tests/Nebula.Tests/Integration/NeuronCompanionTelemetryEndpointTests.cs: 8b8e6b6065c6ddaafefeb316da73d6148b18b9c225cb28f6e9fb2eb5058e7a92
+    engine/tests/Nebula.Tests/Unit/Neuron/NeuronCompanionTelemetryServiceTests.cs: a86f21103eb727cc6690bbdc547bcb9c3a1f79d7470f8536e71286d2dce0b5af
+    engine/src/Nebula.Application/DTOs/RenewalOutreachDtos.cs: 3e86f1ebe90794bc5fe9702674b783261b4b382671a2be28ab472d3069ea61b2
+    engine/src/Nebula.Application/Services/OutreachContentGuard.cs: f5924deaca306dbfe6e08ed26565511ac42693df47f27c87790233af386d4889
+    engine/src/Nebula.Application/Services/WorkflowStateMachine.cs: 91300a8c3fa2187723c15d2f8c9045041691dd2a70541685cc056e41dc7d7841
+    engine/tests/Nebula.Tests/Unit/WorkflowStateMachineOutreachTests.cs: 8a91f19f0f4700e814e901f37ae4cee84748e08f4da748b4d075bd460872281f
+    engine/src/Nebula.Api/Endpoints/RenewalEndpoints.cs: e71d281523b9cb0c13081535885f7586c80c038096228019266c60bffc29b689
+    engine/src/Nebula.Application/DTOs/RenewalCompanionContextDto.cs: fa9313b1f99d5022239ecb55544b9e956cc5698ed37bad7d10f24ada0246e6af
+    engine/src/Nebula.Application/DTOs/RenewalNeedsAttentionDtos.cs: a67e7d9cd8bd818aee4bcaed5def352c783b14c0af7850a1b6768e1d06e090bf
+    engine/src/Nebula.Application/Services/RenewalService.cs: 90e899895ffaf1b494a09a20ca31ef6ef0cd20e5b104d8e214123cf8f43650f5
+    engine/src/Nebula.Infrastructure/Repositories/RenewalRepository.cs: 6a1d86a3fb38a0b867602a9f58bccc2eb9d508cc2126db23e25716ab74b49719
+    engine/tests/Nebula.Tests/Unit/Renewals/RenewalCompanionContextTests.cs: aa87b3229e5e1d91472a9ca5d9584778ad2af2e02f50fb59f69867784906adba
+    engine/tests/Nebula.Tests/Unit/Renewals/RenewalNeedsAttentionTests.cs: 75f49b774eaf467d90d3f61f2e880e8b9a24b19e57f9161f044f1cc989b31156
+    engine/tests/Nebula.Tests/Unit/Renewals/RenewalOutreachTests.cs: 1b5992eaf3f87384127ee85ade87e2c79a7482ddec4e7a00fd4d913329b03dfe
+    engine/src/Nebula.Api/Endpoints/OperationalReportEndpoints.cs: 063f9fa2e8c21971996accde9be89aa846b1805ba53395cf78cbaf0dadd6c897
+    engine/src/Nebula.Application/Services/OperationalReportService.cs: e249c372e9ede4cd0962cb3f20129a162c114b125f565fe2497884d99645b8e2
+    engine/src/Nebula.Application/Validators/OperationalReportQueryValidator.cs: e733fb29a299b9212c185c9e8a8ee801202f68e5c40bae1e887dea8a4be97864
+    engine/tests/Nebula.Tests/Unit/SearchReporting/OperationalReportServiceTests.cs: 70e231a42b8b6f355b9bbc4a33212c5db6d23b829318a686d833105cf7389720
+    engine/src/Nebula.Api/Endpoints/OutboundDocumentEndpoints.cs: 4896a9272d488fbcf6d92b1fa5bcfcd81ec2edf102c29630e666b0df60a1f9a8
+    engine/src/Nebula.Application/DTOs/GeneratedDocumentDtos.cs: 6fe0142fb3d8b7144c0641d90b5d7938cf55878837e12e7d4c3115db4bc0012a
+    engine/src/Nebula.Application/Interfaces/IOutboundMergeDataAssembler.cs: ade77c380130427e534e444bd82698d11a83b82a65a30163cfb2e7fbcfb3eed3
+    engine/src/Nebula.Application/Services/OutboundDocumentGenerationService.cs: 6f707948c5503ec7886ecbeb2d60f3428dfb22f25c5d3f730db31c758d952f2a
+    engine/src/Nebula.Application/Services/OutboundTemplateGovernanceService.cs: 67077dc09ab27f047985705152aa51c6ad4bc47f7fe4ea31705935d75e482eaf
+    engine/tests/Nebula.Tests/Unit/OutboundDocumentGenerationServiceTests.cs: d1d4dd62ed002fef3020470353f3821dc2381336bc3f5a631c236507b7c0c328
+    engine/src/Nebula.Api/Endpoints/LobSchemaEndpoints.cs: f28fdfd79e78b00622d32548c2e9ef6715da6b8039b0ddc8ddcc345cb0da9420
+    engine/src/Nebula.Application/Interfaces/ILobSchemaRepository.cs: 22a1bfcd0d791b9de5479092d6565479ea4c9ec3fc6025d9805eff4f530887f8
+    engine/src/Nebula.Application/Services/LobSchemaService.cs: b59cf62e936ab5a66ed03ae773ca225b61fa49a61b1850307f2800da485b5265
+    engine/src/Nebula.Domain/Entities/LobBundleActivationEvent.cs: 3a6525e10d407cd0debc0367674d07fcb288ea590298923e8c712bf3488284c0
+    engine/src/Nebula.Domain/Entities/LobProduct.cs: 78c43294e4b1d546f13eac261e473454ecba39fd57ec711aa496944d0d97a15d
+    engine/src/Nebula.Domain/Entities/LobProductVersion.cs: fdcf9a62238839870c4d28249df2dd00f9d71a9a61f504c164a6dbf25763fc74
+    engine/src/Nebula.Domain/Entities/LobSchemaBundle.cs: 84a98a68baeb48a15a6b038aae3d4281bebdfb6cb86634e02dc9936be7bc3d83
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/LobBundleActivationEventConfiguration.cs: 043a5942c8ebd4bbb3955e02c350daf09e0cb09284be07113b8b300c9765bc5c
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/LobProductConfiguration.cs: 8ae6999383f807e23769ff7ff8c47a91a069456a71bb599a8f7a8bdd24572645
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/LobProductVersionConfiguration.cs: f57f9e06bf86a796123698cbca66fc3386c68a10b2004f734f44eb0edf335adb
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/LobSchemaBundleConfiguration.cs: 79e144862c8e99ab49eed0074706dc1e606fb8b6df5193d5560c1d748419c706
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260507030000_F0034_ProductSchemaRegistryAndLobAttributes.cs: 262f7faaa6c52fc5eb9dab51c5e7a0482f462bd1c27e149cad199fe7b8242e9d
+    engine/src/Nebula.Infrastructure/Repositories/LobSchemaRepository.cs: 6c4b179f0ff56a4fd9ea3a4c50b4076a9efc4e60b625905cb8f41fd210ed0ade
+    engine/src/Nebula.Api/Endpoints/SavedViewEndpoints.cs: 521df37a7735d9ca299269a1a374255511b0e3b00700e043c3fcdbae02e250dd
+    engine/src/Nebula.Application/Services/SavedViewService.cs: 6c0cfe62d1991fdeddf0f21fc28f39816cf4bbcb6974b0bbe93d8c5cfe702d81
+    engine/src/Nebula.Application/Validators/SavedViewUpsertRequestValidator.cs: e406b9930b8f50303ebae0440c88e2417065fb8ff0c7c277a4ae4da83700f6a2
+    engine/tests/Nebula.Tests/Unit/SearchReporting/SavedViewServiceTests.cs: 3713884dabccd816b5eb2d59372fec155ae184225b5e252eab7148b251ba14e8
+    engine/src/Nebula.Api/Endpoints/SessionTelemetryEndpoints.cs: c33e81f40bc169d17f1ede5a145b5755ba2195ba648b17984fab04ac1abad757
+    engine/src/Nebula.Api/Helpers/ProblemDetailsHelper.cs: 35eec9676cb4b82d23feb4b41e8779a13392c2c8f6d9a5420ebd6ad1186e71e4
+    engine/src/Nebula.Api/Models/SessionContinuityTelemetryModels.cs: c5133bf6d7fdf9fbfafff22392ad48977a4ccc92a711a8f80caef54de863e0f8
+    engine/src/Nebula.Api/Services/SessionContinuityTelemetryService.cs: 2f82dc07756b3641dc8ae11034d8fb39553edd5d9eff58a6396cb40e68c5ded4
+    engine/tests/Nebula.Tests/Integration/AuthProblemDetailsContractTests.cs: 6e4e5fa8b819972eab1488af10098ca5583b6be1b80532b69899b2f74668a7d0
+    engine/tests/Nebula.Tests/Integration/SessionTelemetryEndpointTests.cs: 72ddd3028541c8fc41a648d63bdc3a1a47799b2d418e285abcbe09081ee86fd3
+    engine/tests/Nebula.Tests/Integration/TestAuthHandler.cs: 1a0c3c1f16c430ce5ccf3b080ea4144f9af17b48f8c5a1e9500c88ae7b982c0f
+    engine/src/Nebula.Api/Endpoints/TaskEndpoints.cs: cb0b1f32efc003c58edc07bd7f3896a3833fa24f278f6d0b37599d9dc22d538f
+    engine/src/Nebula.Application/DTOs/TaskBrokerUserDto.cs: 7989e115d3eb71e9bde174bdfb5a772be7b1f5baf5942d7c3c47f728db6c390f
+    engine/src/Nebula.Application/DTOs/TaskCreateRequestDto.cs: 1dffa0e6abc51f020f85fb0546f57a9f4e710d1cc62bd8e46b923978a3612b99
+    engine/src/Nebula.Application/DTOs/TaskDto.cs: e2be99d408211933039da5f71723948aa08a47e5207be2c340bac6e431fb206b
+    engine/src/Nebula.Application/DTOs/TaskListItemDto.cs: de78173221d19790ac930a49740393d77bfe7cd0eb0ade397e928d7efe1d59cb
+    engine/src/Nebula.Application/DTOs/TaskListQuery.cs: 9fd096dd9ad8442274b90a5c99a9947eeed97cc70d8a5b6aaac3fcaa7f4b10f4
+    engine/src/Nebula.Application/DTOs/TaskListResponseDto.cs: d56968d54f781efcbdd74643feb36269e6936c4a81d9c3a6d244ae95dc7e23bf
+    engine/src/Nebula.Application/DTOs/TaskSummaryDto.cs: 221f8bb8143c18bac58fc94779de894162d01ac44fe4ccc3c3d2f8e3f50d7bbb
+    engine/src/Nebula.Application/DTOs/TaskUpdateRequestDto.cs: a50e2406f8b876274d2d3bca1275c30ef652a199baa7d34e31c9be9c870ac164
+    engine/src/Nebula.Application/Services/TaskService.cs: b8423f967836e0f9709d2ee86d72559a53ba90b8e4b5e766031f47c868690ac0
+    engine/src/Nebula.Infrastructure/Repositories/TaskRepository.cs: 400d3297aeff454a492d812b5c41b97876b6514405eb117bb84bc76827c1812b
+    engine/tests/Nebula.Tests/Integration/TaskEndpointTests.cs: 9f2a9b847e7f702eceb9da66b44c75b4c47ac2e7ebf0a8848e97f40383e5191a
+    engine/tests/Nebula.Tests/Unit/TaskServiceTests.cs: 83ac98930aefea420e6f61a3a0b5ae7ec60aa0b6e89515f4159753f44a4c2e7a
+    engine/src/Nebula.Api/Endpoints/AuthEndpoints.cs: eaac058dec05a486bc051b71870abbd0a4688134b6e1c6df2f1ea3759dbf0928
+    engine/src/Nebula.Domain/Entities/WorkflowSlaThreshold.cs: 59d3fd90fbc24accae8ff6e0ac8de5c5533dd39812c2c35c56146967ef8f0e34
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/WorkflowSlaThresholdConfiguration.cs: b1c2286f834bcbcf616bdae87d55c5dd96ae5e347869509546059d4097d811ef
+    engine/src/Nebula.Infrastructure/Repositories/SubmissionRepository.cs: 98b5a79c393e4e297595e4eec937fdc8032f9c0eeb4260ba366dd37c4f2fcd4d
+    ? engine/src/Nebula.Infrastructure/Persistence/Migrations/20260316014518_F0013_AddLineOfBusinessAndWorkflowSlaThresholds.Designer.cs
+    : 7ece3fe29642f79376ea8cf6b01f94bfea97c1c1fbc3ca817338e7cf26dfb90e
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260316014518_F0013_AddLineOfBusinessAndWorkflowSlaThresholds.cs: 86d154b9a27e64b8051d7992b9c9febdfe80496f449d115863f7e64b5f376b19
+    engine/src/Nebula.Api/Endpoints/AccountEndpoints.cs: 6adf7288988e1d74117130ad842e06601424013d966ecb29ac8bb19579241c4c
+    engine/src/Nebula.Application/Services/AccountContactService.cs: 22584ca4a88908a9da695efeba1b7e9137816fc82b25a474d0bb12989d5f1f3e
+    engine/src/Nebula.Application/Validators/AccountContactRequestValidator.cs: 7e253cd10d8849f9ead123cfc538bb47c109ad747de51075322c242959f072fa
+    engine/tests/Nebula.Tests/Integration/AccountEndpointTests.cs: ea825c5ffbe2fedf966201236ee3d4184d2221db117a85827f60ac8f5dd50ac8
+    engine/src/Nebula.Application/DTOs/AccountContactDto.cs: 05b3c78bafd014073a2739a1bce9217c0458eafbcd65a39a7403a7b6c864b9e4
+    engine/src/Nebula.Application/Services/AccountService.cs: cd1987efb0ab1db30ca202166917a3cbab76cc546683d730070afcf132ef41fb
+    engine/src/Nebula.Application/Validators/AccountCreateValidator.cs: 9ccbdfd347d54589510a2dd59f84164bf001fe4452c7415b2e6e3becb320c1aa
+    engine/src/Nebula.Application/DTOs/AccountDto.cs: 499a57e1ddb3fd0fd40c784eb63ab1f114082ba9441e807c4cff966eb02fb0c2
+    engine/src/Nebula.Application/Validators/AccountLifecycleValidator.cs: 19d0be6e2e961c214fdb76cd076de7845c081e747cb510eb318d026e0148bf6d
+    engine/src/Nebula.Domain/Workflow/AccountLifecycleStateMachine.cs: 54132fc94eb8cd09822442cf72fcb1daf0aa2b7946dc97cef7c6527cd2ef1aa3
+    engine/src/Nebula.Application/DTOs/AccountListItemDto.cs: 9c0a17c37bd2d121e4a59fc60e6f882228089cbe694e89531375ec3e181533d9
+    engine/src/Nebula.Application/DTOs/AccountListQuery.cs: 06dde7ad70a2157f751ac549db075ee0a56a6a6d54e32a38c485ccdb737247ac
+    engine/src/Nebula.Infrastructure/Repositories/AccountRepository.cs: 562174d77b8c54b7db45ebac0e040f0d7846aa651b8be019962b05b2c561ac52
+    engine/src/Nebula.Application/Validators/AccountMergeValidator.cs: d7df459820463a0ea6ed3d8e27fe41cca42e3d6c083faa0e0c86ab5195516032
+    engine/src/Nebula.Application/DTOs/AccountPolicyListItemDto.cs: 95aed134d481623fe18fc2c875e8542a29f8bfeae88db1de8b02396bdbacba70
+    engine/src/Nebula.Application/Validators/AccountRelationshipRequestValidator.cs: bc33af64ed318966a818141cecea9c07a608fab53caf640e9f9610894bf24623
+    engine/tests/Nebula.Tests/Integration/WorkflowEndpointTests.cs: a62f2c2bc1a00f30c322c441acc71ec0f49200239e0864ba7eeee9718847551b
+    engine/src/Nebula.Api/Endpoints/SubmissionEndpoints.cs: fd8e432db80b6a360a4e95bc3b93ef63c2f3fb21a68c7046bf60c5852b7c14d5
+    engine/src/Nebula.Application/Services/SubmissionService.cs: 909a41869fb019b876ca7832288f2cb84686f62c3aea0215fd44b44befa755c7
+    engine/src/Nebula.Application/DTOs/AccountSummaryDto.cs: 2efa0894f7c2e8a647fd488649a15a1c5120c3c95b297c666265ee967987be1f
+    engine/src/Nebula.Application/DTOs/AccountSummaryProjection.cs: fe59f1fe50d4f79e8c96216ec97538a6e0407ec34d2637415649e77b9ba4480f
+    engine/src/Nebula.Api/Endpoints/TimelineEndpoints.cs: 90285f6b37cdc080869698596ecdaba704d8681c8ad96caaa4503370be34ebb8
+    engine/src/Nebula.Application/Services/TimelineService.cs: 4b7d3a1b968909e2e857bbb23810d95c12e706656b37600db3bf5aba4cea90a2
+    engine/src/Nebula.Application/Validators/AccountUpdateValidator.cs: 0bcf14e0f758a1b01344237189827d98d822c541a2499a04046cb4fdaf99b6a7
+    engine/src/Nebula.Application/Validators/BrokerCreateValidator.cs: 8a8858357859ecbc3fdc492a611d827dbf7cfb93612c025874609f321b07d94d
+    engine/src/Nebula.Application/DTOs/RenewalAssignmentRequestDto.cs: e145a1c370ff464c40212e6aad7e4daa3fd95688fcce9ceaf000a7e744cab4eb
+    engine/src/Nebula.Application/DTOs/RenewalCreateDto.cs: 2dcda116bb18d631a6689b9119d75917c2a10516d5f6d5a165b7fb5b24c3dccd
+    engine/src/Nebula.Application/DTOs/RenewalDto.cs: f058fb2b67697ed3772e04ee9cc2747d5ef9893b7fa704b7459301c90b98152c
+    engine/src/Nebula.Application/DTOs/RenewalListItemDto.cs: b1ce88aa1f98ef4d7af1ecbc86299b0a5bde2aafbfdc6b4328d30d64c24324d2
+    engine/src/Nebula.Application/DTOs/RenewalListQuery.cs: 95618012f3fb6cb7773f698900fc124968f7499a51cb6c88c7426614e6cdf39d
+    engine/src/Nebula.Application/DTOs/RenewalTransitionRequestDto.cs: 6e34afa791b865870522292017fc67a3818d247d80a586872f1c58fc3c3a6a2b
+    engine/src/Nebula.Application/DTOs/RenewalUpdateDto.cs: 2c3b40e2b8564397831dfc0b36a8989c32b6d4e2d169316ab8bfb9aea2a9dd1e
+    engine/src/Nebula.Application/Validators/RenewalAssignmentValidator.cs: 4ff47359ba82cb7c151fdfb60b3a47415cded9794f1019dd3466729ac8bedac8
+    engine/src/Nebula.Application/Validators/RenewalCreateValidator.cs: 6f54b992240179f6acbea876307fc92a5a96b8b06843d47d39e5f4b2f3be0eab
+    engine/src/Nebula.Application/Validators/RenewalTransitionValidator.cs: a2d158db925ea062e8999b39eb6ac18243714bd4c68f1ab1668ed4cd0d2d1e27
+    engine/src/Nebula.Application/Validators/RenewalUpdateValidator.cs: 298bb5b4675e56fe7326c59c6a3e9a679eb5d5d6e8ccc49f0086768c818cfc40
+    engine/src/Nebula.Application/Interfaces/IRenewalRepository.cs: 88c0af92e945209d9e5422477f089327c5b7ffc523a15a5320346f739486e64d
+    engine/tests/Nebula.Tests/Unit/WorkflowStateMachineTests.cs: bf3f1ec324b2f5924fefa15402bf152a130f25195c74de2736e006ba153cd8b6
+    engine/src/Nebula.Application/DTOs/SubmissionApprovalDecisionDto.cs: 244da885858d3daca4aca6c9ab197f7ce1c1b917981a978886d701492dc05503
+    engine/tests/Nebula.Tests/Unit/WorkflowServiceTests.cs: 0f42da5886c14c86ea2f990a46f0a8ecf027ba4d7d4438af61252f7b3ebf07f0
+    engine/src/Nebula.Application/DTOs/SubmissionArchiveRequestDto.cs: 15f3dcd081610184dcccf74d4ea8f4f5184c64c988509d4a501870aca7cec8f1
+    engine/src/Nebula.Application/Validators/SubmissionAssignmentValidator.cs: 9e3db07421cbcd0407ec6bca82035886dd33682e91521cbae84a9671b8e47934
+    engine/src/Nebula.Application/DTOs/SubmissionBindRequestDto.cs: a3f61d14dd45ec519b18f69a5d526dd671b4ad0e136cfc1c7dfa3240a354c182
+    engine/src/Nebula.Application/Validators/SubmissionCreateValidator.cs: 9a863809f2092e2615cb8e123819b3f6e81e1f1f8e9f7bbfde3a6e170d223a3e
+    engine/src/Nebula.Application/DTOs/SubmissionDto.cs: c6dd57a8cd906e5328fdd00542c3a9e4dfa33e4d060e1104ed03f3bb0fe0be2e
+    engine/src/Nebula.Application/DTOs/SubmissionListItemDto.cs: 0b0040186cdc226fad034449cbb2db0fc7b70e085b245caefd89a1afa053f8c5
+    engine/src/Nebula.Application/DTOs/SubmissionListQuery.cs: a9e3bfdae9429221b05f8d7014dfe4cbb6306b65d05766079f7e2eff2b52613b
+    engine/src/Nebula.Application/DTOs/SubmissionQuotePacketDto.cs: 4748e26e25551f57b8d3c59cb7c4d9eab40ba464737c997361e0e3c284ec7bc0
+    engine/src/Nebula.Application/Validators/WorkflowTransitionRequestValidator.cs: 60a58beaa43b63aea3593880742605b58012ddb0e1999cc62bd36ebb83dc6c4c
+    engine/src/Nebula.Application/Validators/TaskCreateRequestValidator.cs: 85e372b77ac4f25d55b79fd2b1f0440e1998ea63e2fc36caba2d98d66dc4a4c4
+    engine/src/Nebula.Application/DTOs/TimelineBrokerUserEventDto.cs: 081583678eba1ad7bd6d6983613ea2d68c1f2a8f1b96b13f0513172f9909d5e3
+    engine/src/Nebula.Application/DTOs/TimelineEventDto.cs: d1336cfd3dfe24b068f852e42d7af1202949c8aed5d53040443edea41c98b75e
+    engine/src/Nebula.Infrastructure/Repositories/TimelineRepository.cs: 4b8d09dced5582599fae5455b0c5018fbc188657a3e9b8ab9b73b93a5f43a23d
+    engine/src/Nebula.Application/DTOs/AccountContactRequestDto.cs: 3b92799aa26eff423a71add03c170e6f8266af1dc8ad517c1b9cb90f9eab0dd6
+    engine/src/Nebula.Application/DTOs/AccountCreateRequestDto.cs: 3df595e30df8ba61aab8254844ac73be66f5cacaec2fb8ad7dcf8600766cae7a
+    engine/src/Nebula.Application/DTOs/AccountLifecycleRequestDto.cs: 2c8064a99ba43469332118bafc9730313e03bf9c327dc0f61fec33a98ae8897a
+    engine/src/Nebula.Application/DTOs/AccountMergeImpactProjection.cs: 5762165b10a01689b0baceca4453ee479c42535006896fcc40b52ab2ce67e02f
+    engine/src/Nebula.Application/DTOs/AccountMergePreviewDto.cs: 4de33a56a619eeb3b36e63921627808e9124432bca5b27edf352257bcb350df8
+    engine/src/Nebula.Application/DTOs/AccountMergeRequestDto.cs: 7de455754e0331bb85e93acf25c16394515188cc3c8081a2d62f00ec456f3490
+    engine/src/Nebula.Application/DTOs/AccountReferenceDto.cs: 7ccb5b931d99362481e53de4ac8897208d3ecff5330c3a7057ec0c89dd948fde
+    engine/src/Nebula.Application/DTOs/AccountRelationshipRequestDto.cs: 475af7eba4d0a3d996e6c663de575ac79705d0371c1c79bcf1156f132932a610
+    engine/src/Nebula.Application/DTOs/AccountUpdateRequestDto.cs: cb23f72ae3f6cfe5f7a54914b6961966ae9e2a3928a5662475ec7cc9725dc518
+    engine/src/Nebula.Application/Interfaces/IAccountContactRepository.cs: f3598d36dc93d14f956345c58413f4c48dce4c78541bab4f42dbd995bf85ffb4
+    engine/src/Nebula.Application/Interfaces/IAccountRelationshipHistoryRepository.cs: a005103c45d8190d8136e872c5f587d1088a5076be2129c8215d8a48b8417f42
+    engine/src/Nebula.Application/Interfaces/IAccountRepository.cs: dfe51dbab50c06dc28f291bbe5b4c096517f27b1b309b292f5d25f96a3611bc1
+    engine/src/Nebula.Domain/Entities/Account.cs: 92758ba7975b6be1c951e304d4a941de5c9cb1734649a3c18299311f234c896f
+    engine/src/Nebula.Domain/Entities/AccountContact.cs: 02be9f765017b7de0c2992336569678f88c1c57f7b56c0e0ea0d5443f7f3ed09
+    engine/src/Nebula.Domain/Entities/AccountRelationshipHistory.cs: e9b9b5d6e9dc973b938981d7c28622fb4088deee209210f8c3487bcfb4dcc0b3
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/AccountConfiguration.cs: c09bc296f2b23e4829a52dd78a553cc036a162935da30feac8466e6881150a19
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/AccountContactConfiguration.cs: 4edeb9404829fbe336f0154488bfbd50b5557e489e50dd823909c7bf65780f6c
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/AccountRelationshipHistoryConfiguration.cs: 1aaa95e222d6b9f41cf441763025a21138fb8f82459cfe47aa7bab05d59945b8
+    engine/src/Nebula.Infrastructure/Persistence/DevSeedData.cs: 3d9a7e079b1f03c28d52e8e08e865138b1841f5c6a13d347757a6a6f5175aa8e
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260414120000_F0016_AccountLifecycle.cs: db3e8977232cebd168ec08ca3f4f7ad84f160311ca417269d1d8727834348ae1
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260414121000_F0016_AccountContactsAndRelationshipHistory.cs: ba01261a15e816e989e82ea4e3b5f89e10d4ee54059636b5dffc52e99b70d09a
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260414122000_F0016_DependentFallbackDenormalization.cs: 428fed00665d92b59a0ff51e68002df8bf727a307d8a67d63627e76a1c4449b6
+    engine/src/Nebula.Infrastructure/Repositories/AccountContactRepository.cs: 4b3788d4f055497e26ccfc581324d5c8220e2e53330dd153915a9061717ee6bf
+    engine/src/Nebula.Infrastructure/Repositories/AccountRelationshipHistoryRepository.cs: 1e4c5ac40edae8d18e301e2a963a29b3d178de646bdb3eddce97bd57e4cd88f4
+    engine/tests/Nebula.Tests/Integration/NudgePriorityTests.cs: 629d9a8d12fe9a4de991e8de5e091ea0a032e56c9faa3898303c11bf9a48cce0
+    engine/src/Nebula.Application/Interfaces/ITimelineRepository.cs: 26c1696d4042190a8b39048145fb5b7619941821187e1a2ef1cc4db22be8f283
+    engine/src/Nebula.Domain/Entities/ActivityTimelineEvent.cs: 265f8181382ff6ae1dd85fb73c2d52bba9caead8e1300e0affb0308000637803
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/ActivityTimelineEventConfiguration.cs: 31dabfbc343edd2fdf4dcbb0fce43b1f2edda3fbcf2233838d0ef89293cbbc0d
+    engine/src/Nebula.Application/Interfaces/IBrokerRepository.cs: 53238b0c4438312daad6c83d473a78ab6a0a3b75de8db65745eecbe946eaab75
+    engine/src/Nebula.Application/Validators/BrokerInsightQueryValidator.cs: 712a7ccbbb9994de4aafd933e954ad30c66491fb5aa712d2c241e9a3d37944b7
+    engine/src/Nebula.Application/Validators/BrokerUpdateValidator.cs: 7ec185a081c38f42b78a3beb7299eb4abab93a30e508e85d59ecd304ecce392d
+    engine/src/Nebula.Domain/Entities/Broker.cs: 63402f90445f32e13d9af92ddc5738bff4e57024131ac4d9a1f0f13109f3cae3
+    engine/src/Nebula.Domain/Entities/BrokerRegion.cs: b8e229c61442b0b08fea3778072857bfb4912d7c2d94cfa26becc649717500b3
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/BrokerConfiguration.cs: 4c38af1981407153cbc3d62d7cb5b81b03d374648fc59547791781691d4472db
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/BrokerInsightProjectionConfiguration.cs: 33a3389c9887258de0503f5ebc2cc34d2456769858d0a5de76795a33129ebe79
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/BrokerRegionConfiguration.cs: e5ff5f91f846ad50320fd83ff3593cad723f77f189bd3d6f11c31430f762d8cd
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260223130720_AddBrokerEmailPhone.Designer.cs: a4af4b43a31b905efa343bf74283f4bdc6fc36f5f2c2163037c2d04d6d0517b3
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260223130720_AddBrokerEmailPhone.cs: 00d04813772393d668c96b9efd760996fd168e56b73c7e15619c880ae6ad4f51
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260303000000_AddBrokerStatusIsDeletedIndex.Designer.cs: 5348d3e15f18ddf52bd0782b4b38d5dea6de5e6c469469bc0397921b526716fa
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260303000000_AddBrokerStatusIsDeletedIndex.cs: 4fc9fac1a9fd3721a2c0d46771e7d0a0625491d5599fd06a018eef4576c7e4ea
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260305000000_F0009_BrokerTenantId_BrokerDescription.Designer.cs: dfa87668ab5fead1aea90015d3a69adf58e69350ce1a035dde429d543779b86c
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260305000000_F0009_BrokerTenantId_BrokerDescription.cs: b7ea18aa59db09fe89ce189f52a251f5ba2ce1babcf40db4dbe831416fae61a0
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260703185200_F0008BrokerInsights.cs: d38f6fc99e4240d0e56fa68f9cc065e399619a184bc926c055ac36cb6cdc6a8e
+    engine/tests/Nebula.Tests/Unit/BrokerScopeResolverTests/BrokerScopeResolverTests.cs: 0e58b2782604a849d567188611ffef0284f69a8d55222f259198c94b947893e2
+    engine/src/Nebula.Api/Endpoints/CommunicationEndpoints.cs: d07b9a1087254c4acc4f2a28eea9398205630129bbfd128dccb1bc051c1725aa
+    engine/src/Nebula.Application/DTOs/CommunicationDtos.cs: d3fbbf6dceebbd057ae8ad1b7310d29e09bd6e2bfbcf1fb8cbc0d2c3c9483d25
+    engine/src/Nebula.Application/Interfaces/ICommunicationRepository.cs: 0a2a816912a60a6b817a28f1742044404d0b9929f4bcd0e3f53b80b072903d2e
+    engine/src/Nebula.Application/Services/CommunicationService.cs: 6251b5740e9ec7c1a4a0acc6669ae8e592b3869938f093f0f314c2bb428df7a4
+    engine/src/Nebula.Application/Validators/CommunicationValidators.cs: a29cd74e761b02105e580c64e307741606571e7e020d401122e74dea3c3721dc
+    engine/src/Nebula.Domain/Entities/CommunicationCorrection.cs: 2cfa546ec78c6688c467bfb37c9c2dfbfdb3d5b5a34fa2066b3b04e8da8468c1
+    engine/src/Nebula.Domain/Entities/CommunicationEvent.cs: 1900d521ded72fe2cb5e85d01ad5b4d34995b406a2f1002d79b22fee4d80de9b
+    engine/src/Nebula.Domain/Entities/CommunicationFollowUpTaskLink.cs: 1d54a5493eb40957940e8c7c703abc8513c1d36b5a4bed3099739e76583b19ed
+    engine/src/Nebula.Domain/Entities/CommunicationLink.cs: 94f275f30d764f27159c7bce699a8e6f673d9bf04b36ed2e69e92ab79403f2dc
+    engine/src/Nebula.Domain/Entities/CommunicationParticipant.cs: 0349120283ff5f1778e99c2c737c4eec5877b021274619800927a20e497e86d9
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/CommunicationCorrectionConfiguration.cs: 140b86fee7f955499717d66f26259c2ecf0d86f9ae3b414da05334bab7b73f6b
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/CommunicationEventConfiguration.cs: 69dd040a8af7535e38513c9c8e7f3b31639dc05120399b0dc72b651be1978b12
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/CommunicationFollowUpTaskLinkConfiguration.cs: 2162c20b5218f3c4fb5eb5568e3d92639dc953e83bd8a90f3571ee65d7b40715
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/CommunicationLinkConfiguration.cs: 1f18b16a96eb266aecafcaa64a04c975e524f22dc9a211a1aca8ab2f72cdc35f
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/CommunicationParticipantConfiguration.cs: 0f833d5f6e9462eb1a5c4681ebca10559858c292b487e3c98f9bb94ecfc69974
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260701140200_F0021CommunicationActivityCapture.cs: fe59a9037caf0a82b95a2b390b15e1937a6576003b957124b091720b74858706
+    engine/src/Nebula.Infrastructure/Repositories/CommunicationRepository.cs: 2b5416f5242f49b17c8304108047009e5a3d6c517da1bdfa2d227e20d11df29f
+    engine/tests/Nebula.Tests/Unit/CommunicationValidatorsTests.cs: 790c70320670d641c72b0b7e35db5a0b948d14fc25460cbcd071ea25a14d2d95
+    engine/src/Nebula.Application/Interfaces/IQuarantineScanner.cs: cc5400df7281e53a0f96478f80170ead502f08b400d1256e5370b07101a024f7
+    engine/src/Nebula.Domain/Documents/DocumentConstants.cs: 5ab0d60e4521202f646014b584521f53a16115617d4ea08f15911f5b13a98192
+    engine/src/Nebula.Domain/Documents/DocumentIds.cs: 0b1e5dae9e982d30e37495c137df7595ca4b9887bef64a566b37f089f3455694
+    engine/src/Nebula.Api/Endpoints/ReferenceDataEndpoints.cs: 53ca8e6a24165d8e08d5d344de45ebd03301a4058d95c3daa744acf2ac9b9851
+    engine/src/Nebula.Application/Interfaces/IReferenceDataRepository.cs: 20555b589afa22a93cdd75599461af614b4e6ea556450db81b2080ca3e9ce7d4
+    engine/src/Nebula.Application/Services/ReferenceDataService.cs: 6734dbba4b2ccf0ed299bddbff6d2f9d9669a398061a2ab97d4fbdf987d602d4
+    engine/src/Nebula.Infrastructure/Repositories/ReferenceDataRepository.cs: 70f1ffed210d15b9c689e00488151394c43f10db1d8415b846d8ede63c785590
+    engine/src/Nebula.Application/DTOs/OperationalReportDtos.cs: 5fa9f64d5932f1b8b00c587f59c0d5a41ef6a9b54a107dbf060c384decf22f08
+    engine/src/Nebula.Application/Interfaces/IOperationalReportProjectionRepository.cs: 00ab9af9488f177689b46de9d749066023e89b0b8b44811f050a5fb13d500e87
+    engine/src/Nebula.Domain/Entities/OperationalReportProjection.cs: fedd2afca98382438ceae03ba36eb8ad41350f3b160a9f734e963ffafeb108fc
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/OperationalReportProjectionConfiguration.cs: 2b806f0aaa22d25c65e1cc4c534a32ca3f8f5c820850b2d9b0559fdfb2a9251d
+    engine/src/Nebula.Infrastructure/Repositories/OperationalReportProjectionRepository.cs: 3810955c83dabca9d2fef6177b1ec94f9c9c7ae5f0519be2dd100bba9195be8a
+    engine/src/Nebula.Api/Endpoints/PolicyEndpoints.cs: 19271a58799eb4a8420a78f46900a8b8cde83bf30ef64772310954e7c1917133
+    engine/src/Nebula.Application/DTOs/PolicyDtos.cs: 7dc04649d418cdc6db62be6060f549befe10ed93f3f8be52664384861ed47403
+    engine/src/Nebula.Application/Interfaces/IPolicyRepository.cs: c0ad9dcd774558270a24311dc65ac3c28e4be4594f05f99a87103638a4d61883
+    engine/src/Nebula.Application/Services/PolicyService.cs: 7dc450d6b58996807615a997943aad126999f0ad2714864b2e1983a3db85245b
+    engine/src/Nebula.Application/Validators/PolicyValidators.cs: 36cd0dc4507b51cc9421e1e20f01677706158669355fa3e97f1b4709732bee6e
+    engine/src/Nebula.Domain/Entities/CarrierRef.cs: dad635396f1c29f5c6335d4f6b8cca41e330156cac23ad4b6df9780bfacb8444
+    engine/src/Nebula.Domain/Entities/Policy.cs: 8c08b6708e7a33a23d8b0b33ee949ed994fc0683ca9d9a525ee3cc0524a7957c
+    engine/src/Nebula.Domain/Entities/PolicyCoverageLine.cs: b1672ecc51c56398fddbece8b90dad82064dacf2f7a400f410aba8264e614db2
+    engine/src/Nebula.Domain/Entities/PolicyEndorsement.cs: aa2aa195a3cc3848683ec769d4888e483c60ef0ee54761d870a379d6f9f0db57
+    engine/src/Nebula.Domain/Entities/PolicyVersion.cs: 818f2dba2422bd3dd5e3f73ff764513a6d0c1e65d3711061d3f12bf5c1bafbac
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/CarrierRefConfiguration.cs: 3bb831f42fae5f0f3666ec7a93375dcfc3d074d61a2928d53a4365423c489cc9
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/PolicyConfiguration.cs: 185c1c85d48c053fa38488b63078727514426f310be24ce182df5041a12b9f2c
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/PolicyCoverageLineConfiguration.cs: 11ce80e5348ccf481f34c2f3c5dce0bc9d110993d372b141554114f76604d391
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/PolicyEndorsementConfiguration.cs: 087f42a7e43462dd89827f4c158b4fd348858a6c326371d6fbbf5e685f5f05aa
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/PolicyVersionConfiguration.cs: 453b0b339f17303642273368621fc42168a6bb6ffba23787215ebc22b080789b
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260422021000_F0018_PolicyLifecycleAggregate.cs: c09762de5668323030c5b6fb1a0c8873391cfa476e39ec56e521140808c43484
+    engine/src/Nebula.Infrastructure/Repositories/PolicyRepository.cs: 8511c8bfd83398d4ddc51b76336f7c49a33b6b3251c6ea43fb785f4248ab33e7
+    engine/src/Nebula.Infrastructure/Services/PolicyExpirationHostedService.cs: 7a4b8462e6e53e514759fb76825dcfd3a727ab110bbf36a0f790a9d91d32a490
+    engine/src/Nebula.Application/DTOs/WorkflowTransitionRecordDto.cs: 48bc95b11d07499d18552c040f972f602f19daad64bb58bd867f2cd1a532bd67
+    engine/src/Nebula.Application/DTOs/WorkflowTransitionRequestDto.cs: 9142b1d1e41025ffb8b10aaa0b8a3d374a345f3bd42272fcb9f9158c9df3bec7
+    engine/src/Nebula.Domain/Entities/ReferenceRenewalStatus.cs: b9c9b945f856b5d8cc2a93c7a6cf5faf9dfe0b03e972b32dc690be14ed657fc2
+    engine/src/Nebula.Domain/Entities/Renewal.cs: ceb8092922a3d1c9501b3ab321390dc619f87779959d85b69e2238041908f293
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/ReferenceRenewalStatusConfiguration.cs: 33f5d86acad2f9540d959cfd4bd1bf270b552027e168baaba5df2b74eca1b6b8
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/RenewalConfiguration.cs: 76c92263caef95bc9ea9974f7c413bd8a752f6f869fee6ce64e7ba025d369d15
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260407151358_F0007_ReconcileRenewalWorkflowStates.Designer.cs: a57bf3f29bbf38cb6f54713cfb8c1250b40a2f7577633748545c087a5cbdf1e2
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260407151358_F0007_ReconcileRenewalWorkflowStates.cs: 7354e3204aa56510511d8d2ba3f97823564ffda53f0bbcd382befda4b24a0f94
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260408013334_F0007_ReconcileRenewalEntityShape.Designer.cs: f9acebc8c88bd7e472a4a0b7e79da651a3736bb5d0092457f791b65b72a0c9e4
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260408013334_F0007_ReconcileRenewalEntityShape.cs: 8511a348e3175e30da8b0fc8d337021b64b939014a77a332cb4faa92a22c8953
+    ? engine/src/Nebula.Infrastructure/Persistence/Migrations/20260411122220_F0018_PolicyStubAndF0007RenewalSlaReconcile.Designer.cs
+    : c456a71e56ad0bb629affc4c8bf47b686d778f24b29a2eb468e2f3f99a64000a
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260411122220_F0018_PolicyStubAndF0007RenewalSlaReconcile.cs: a5977c18280ad69342ecf9e4c5430229344340bfe77c2cab2a87b32a0d31f224
+    engine/src/Nebula.Application/DTOs/SavedViewDtos.cs: 61cb2733aa75ecc145d11608408f09545efb675febbcc9c3756fa5316ab17cba
+    engine/src/Nebula.Application/Interfaces/ISavedViewRepository.cs: 72d586214a5a326c54e990d85a332a2ecacf132e5488888c3dc2218d6c0328ce
+    engine/src/Nebula.Domain/Entities/SavedView.cs: 41818b1fbd0cda7178e4d3651f395d6df02fdb43e9ea9ccabfd49048a045779a
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/SavedViewConfiguration.cs: 9923835dc8367acb2df7d56b6451708278d80deff023b33e771390f653d3068a
+    engine/src/Nebula.Infrastructure/Repositories/SavedViewRepository.cs: f584ce535bbb8f2e207f3338e146f189ba49107c4ec9e4961c732185d71f5c9a
+    engine/src/Nebula.Domain/Entities/SavedViewAuditEvent.cs: c7474dff1205a3e3cd09af13cfa73984de9af8c4db63075a69a92eadd54526b6
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/SavedViewAuditEventConfiguration.cs: 90c80ba8435e295444d0d091499b2692c4840f5ca0d7198da50a77aed5338cdb
+    engine/src/Nebula.Application/DTOs/SearchDtos.cs: b2adf16ae6e26f8a6ea8d6caa3ea73efcc3e0dab01d28840c18cc41f14ed43e6
+    engine/src/Nebula.Application/Interfaces/ISearchDocumentRepository.cs: 65c8c02d99c54656accb81754c6af2817829070b33b37f78df66bf1acfe3e07a
+    engine/src/Nebula.Domain/Entities/SearchDocument.cs: f502a31c75b8ffaca5173f68ebf9880508684756f613283d49dd5ac915f75e51
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/SearchDocumentConfiguration.cs: 80b48e9db13d1d7c7c278ce24404e433667397b63faf9b1f4afff246a01bf7fb
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260620023855_F0023_SearchSavedViewsOperationalReporting.cs: cdafac2ba248595c0aa7a10a79a0b19ab75bf95ec442bb413576ff1758f2e9fd
+    engine/src/Nebula.Infrastructure/Repositories/SearchDocumentRepository.cs: 27db079c36b5061786077728044baa80909a5655869569b88a3a646e4707d9a2
+    engine/src/Nebula.Api/Endpoints/ServiceCaseEndpoints.cs: e45c485d14df05710bc09f1bb77c574e18167aafa488853f96d37576aa7212cd
+    engine/src/Nebula.Application/DTOs/ServiceCaseDtos.cs: 000e1f3bf1dc35cd981a06524d9db8a15c80928c04500bf4943712e51a81c544
+    engine/src/Nebula.Application/Interfaces/IServiceCaseRepository.cs: 46f79dd94c68cf66599b4c183f79f1c0afb7a1bafa570e544e25b725924330c9
+    engine/src/Nebula.Application/Services/ServiceCaseService.cs: 8afb2a18378c2f4d04984c2512cfe170c041b6e2ba96672e50e6a3a30d61b55c
+    engine/src/Nebula.Application/Validators/ServiceCaseValidators.cs: 4f2507deb630faa2f6df80f15268493aa54d1339245b6eb65c270bfb8c15274c
+    engine/src/Nebula.Domain/Entities/ServiceCase.cs: 7ac3189ab00b331095406d1a01de60990d89ecc459e5ab535d935c542c540ffa
+    engine/src/Nebula.Domain/Entities/ServiceCaseClaimReference.cs: 586cdb3b0efc715acc75fdb575826da6916d8d78edbae67b9daee91fb4eb8cb6
+    engine/src/Nebula.Domain/Entities/ServiceCaseCommunicationLink.cs: 7014c8493c886957d4a7611f841bc4748853e75df7a2b0b0e3e18bfdc450e08b
+    engine/src/Nebula.Domain/Entities/ServiceCaseTaskLink.cs: bb1d16e9571ae4dc48af5fb75c4ac367562a3ba1793a370f03e7f21e315f9616
+    engine/src/Nebula.Domain/Entities/ServiceCaseTransition.cs: 38e0535e4f5772788e784e506878158a4c50c1717fafc752e8af48a282526f1c
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/ServiceCaseClaimReferenceConfiguration.cs: 1591e1595588fc3009f7cf7866d45744a9d091f6156f5117263cb59399613433
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/ServiceCaseCommunicationLinkConfiguration.cs: f431a3e7b765b7237595eb81ef355155878524b985f49525719ce5f41cddf6a2
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/ServiceCaseConfiguration.cs: 82e2c44b8d96b61ff80adf527a92d8d8eea561e09ab37d599a9bbe153c2f1559
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/ServiceCaseTaskLinkConfiguration.cs: bba2e8da0743d48e5753bae11e92367ea20a4eb871e24b7384d5c04f2460d74f
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/ServiceCaseTransitionConfiguration.cs: 104a10f8349e080bacf6d359e9c78e409ab260e9ef6c5ab22328b91cae437c2b
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260703171000_F0024_ServiceCases.cs: fe08d512df270a608937c13b900246d7c8968c1b98f94388b1fd5cc2e0ddd4b6
+    engine/src/Nebula.Infrastructure/Repositories/ServiceCaseRepository.cs: 93b72aa80e58f7f89f60caf5acc6cc243a4ef80a3462f4cf5a733712905ede6a
+    engine/tests/Nebula.Tests/Unit/ServiceCaseServiceTests.cs: eae42ed8389275c5653734718135d01ba09bb0b790d9531156bcd3498c6d7f8c
+    engine/src/Nebula.Application/DTOs/SubmissionAssignmentRequestDto.cs: 2a95e89b310753b9dce355ea0c16de8d35153f9a6fd15b04af5cb612f3408a6a
+    engine/src/Nebula.Application/DTOs/SubmissionCompletenessDto.cs: d6829dcfbfb48a6c844e5a3f2259a1ee48cde5bfee9705c91cccd89e6d3cfb9c
+    engine/src/Nebula.Application/DTOs/SubmissionCreateDto.cs: 9f2496b3e030b17e616c51b3858a8a7d1c64780fec660dc64b309a1d202e572b
+    engine/src/Nebula.Application/DTOs/SubmissionDocumentCheckDto.cs: 88aea260bf5662bf7e96e704fe1d5cfb2b945bf54c98864dbe987a72e34eb8da
+    engine/src/Nebula.Application/DTOs/SubmissionFieldCheckDto.cs: 79dbf370f7886e6d190b52a71fe7f72ead84bce782812e404a14da104060233a
+    engine/src/Nebula.Application/DTOs/SubmissionUpdateDto.cs: c46a089b511341cf869edb1d5405508935196b89bffd0b59a9b5bad8bb5bd93c
+    engine/src/Nebula.Application/Interfaces/ISubmissionApprovalDecisionRepository.cs: 35c65bd1de893a515e39f22eadf9bdc0a6671f5a0a34a1bd7a6a2a40eac4fba6
+    engine/src/Nebula.Application/Interfaces/ISubmissionBindHandoffRepository.cs: 51ecdb86fcbe0cc16765851f609e83ddebd181b6e4f118f06c04480e2854c854
+    engine/src/Nebula.Application/Interfaces/ISubmissionDocumentChecklistReader.cs: b926623d45ddd0a7ffcfebde564227a34aa825049472f938ac3f9d7d7aa3329b
+    engine/src/Nebula.Application/Interfaces/ISubmissionQuotePacketRepository.cs: fa86b48e61521042cd0c952bc5dbab9da627a2ce7a602242ef1b85d6b9d69197
+    engine/src/Nebula.Application/Interfaces/ISubmissionRepository.cs: 7416248bce162b55af88874f323d3b224d76108b53ed10d2e42c062706284e5c
+    engine/src/Nebula.Application/Validators/SubmissionUpdateValidator.cs: f8fa24abf09a34376174b4c1d440ba74e9773293839adc3cb0419961c11e6248
+    engine/src/Nebula.Domain/Entities/Submission.cs: 77edf060919b7664f46120c9086801b9c31af67a9ea057752020f47a0416e183
+    engine/src/Nebula.Domain/Entities/SubmissionApprovalDecision.cs: 5c18243d371f0ec47c678075e34990a3b0f5f3b5c8c02ebbbcf3c5d5b8a39ed6
+    engine/src/Nebula.Domain/Entities/SubmissionBindHandoff.cs: 7a5c2764eab59c06f1702271d7cefa2361a4003751662f42673913da570a7e45
+    engine/src/Nebula.Domain/Entities/SubmissionQuotePacket.cs: c9d31200b6eaad78853542c4a542232afb50bf5d548abdfadba9b3b11a5301c6
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/SubmissionApprovalDecisionConfiguration.cs: f4ff8c34e2b8855c707ab7a32a6bc1b8771b08b001074f6e3bfaf56ceea25156
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/SubmissionBindHandoffConfiguration.cs: 8e8105f73d2ec5117b9c5b4607da070a76f11add35364ab45dc14ea96c2383c3
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/SubmissionConfiguration.cs: e8ccc9ed4889bd1e9591da6c439e0fb730e5c3cb874f59362eaafde9ab42a2e8
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/SubmissionQuotePacketConfiguration.cs: 00eb2564fcff21d60552adbb8d2fb913b3dbc3e496dccdd93c7d24fd23fb0238
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260331164454_F0006_SubmissionIntakeColumns.Designer.cs: 37fc5d3163e043c9d6d800f1fbea793cebe451191c46f16a445c74b8f083ee8b
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260331164454_F0006_SubmissionIntakeColumns.cs: d7db91ad30e0a967ed7040bb15cb76ea6c52b63a7a8e2405d49cd43c08282ce9
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260603220000_F0019_SubmissionQuotingApproval.cs: 9920d93d0a3f53216f330bf3687356bb7c8bdf0f0a8d641332825276de385ecc
+    engine/src/Nebula.Infrastructure/Repositories/SubmissionApprovalDecisionRepository.cs: 3b26650c2f92bd3b9adf4c2b196fdd90837fae208383232f287e1d81eff69a34
+    engine/src/Nebula.Infrastructure/Repositories/SubmissionBindHandoffRepository.cs: 7188da7f4d7b1cd9c3324cfd688af0fb6c5cbf1904c2554b9ab7d69d7b8d7f2b
+    engine/src/Nebula.Infrastructure/Repositories/SubmissionQuotePacketRepository.cs: 3ccbd505f8b8775e6bdf5acbd267541b12d00ac989a057514e9aec499bbee1f1
+    engine/src/Nebula.Application/Interfaces/ITaskRepository.cs: 05d1a4ff55d8ab1091bf76e45677386c72bfc3f99fb29932c7bcb146037a4352
+    engine/src/Nebula.Application/Validators/TaskUpdateRequestValidator.cs: e939d5f6a6a9890a873a5b40c9998fe32be4aa302added2ca1ae7c5e43dcf661
+    engine/src/Nebula.Domain/Entities/ReferenceTaskStatus.cs: 35f388073cdb4b8fbd39c9a3930089ecf481c3ea0997dce7c5f348e4bc445028
+    engine/src/Nebula.Domain/Entities/TaskItem.cs: e00810a965c9df354e9f604b7d96daa2e5717aaa76486a271d18fc428560784b
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/ReferenceTaskStatusConfiguration.cs: 14fa7e9a4adf6812d138dd3c30ffc400529b9a55eb5025a90a6c95f1802e0d34
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/TaskItemConfiguration.cs: 9f8192580967e7406691f8cf17f7243a396fc7f6af5f649e3b61937ef4ecf2d3
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260322184705_F0004_AddTaskAndUserProfileIndexes.Designer.cs: f3eca9a568feea52c21f357e76eb240a240ca4cacba7c492999ec1d79a67a287
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260322184705_F0004_AddTaskAndUserProfileIndexes.cs: a3c8fa60f1356cf699085ff02f517ace41c08735a14bc7796d58fa1f6d2ba22d
+    engine/src/Nebula.Api/Services/HttpCurrentUserService.cs: c9fdb9d66b90d9ac402ed5dd74edee09ecc023d3d5f3a27b2e549a50db09447a
+    engine/src/Nebula.Application/Common/ICurrentUserService.cs: 1e7baad2be91b3bf65ec872473472205d7d9e06bb4b18f8161f3fa49a0281f4e
+    engine/src/Nebula.Application/Interfaces/IUserProfileRepository.cs: 4ac074685f27d24c8ad748d45280d863e4ab39011aa6d3c11719d2ce44e56c26
+    engine/src/Nebula.Application/Services/UserService.cs: f49ea91403ab0c3a8eaa9d1b658e7f8f9afb5fa38d878ccb8554c2c959305d21
+    engine/src/Nebula.Domain/Entities/UserProfile.cs: 932dbb8c9f9f05929ac0fc5271fa1b76191af60a263c60edb9ef17ac480d9363
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/UserProfileConfiguration.cs: bde868a2d995045814fefcd438af4490bb3f06613af95549fefd5097a227e881
+    engine/src/Nebula.Infrastructure/Repositories/UserProfileRepository.cs: 7021633e7ccdd964db86560431d700f717afb0dae4ce4d089a19f4d2a77a8b21
+    engine/src/Nebula.Application/Interfaces/IWorkflowTransitionRepository.cs: 899d63ed3d3bffc4e6e44ed8b95544f2d37930e22924675f297a67a6beda1dd4
+    engine/src/Nebula.Domain/Entities/WorkflowTransition.cs: a4b02e51c197e9afb0104f2de68bd50103a23846c59e4b0fd386f9c347a3ff11
+    engine/src/Nebula.Domain/Workflow/OpportunityStatusCatalog.cs: 286758123dc866e86062844c22203997037cec373e20c23ee508d74be747ede7
+    engine/src/Nebula.Infrastructure/Persistence/Configurations/WorkflowTransitionConfiguration.cs: a2fbefb96a9fdd638cdc8fc891b2b6a0494e0ff8be0f308588fe16fb1533a8a7
+    engine/src/Nebula.Infrastructure/Repositories/WorkflowTransitionRepository.cs: 9bfe556f16bc9c80016c16673bac6fea7dbecb5538f4a1136021239ce8f319ec
+    engine/src/Nebula.Api/Endpoints/ContactEndpoints.cs: c3ce8fc6190f6f0f03c037642e45341797343c9a1f3dfc6d3c7c937dcae23dc2
+    engine/src/Nebula.Application/Services/ContactService.cs: 6a3cb04438a0c822ef435160976bd64115e27b682166ecea9f74a0861affbbf2
+    engine/tests/Nebula.Tests/Integration/ContactEndpointTests.cs: 585a4a2fe2a46f08cd93e9067391951ce36e8587d0549a30888368a9d83f9148
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/AppDbContextModelSnapshot.cs: 189047031af61f6f416c240a723446a4b3ee03bcda2b8834a936fbd069bbdcf1
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260301000000_F0005_IdpPrincipalRefactor.cs: 3a761bc1e8cbeeec6360653b0ee876cee28f654aa223d6852d8520fadab91c7f
+    engine/src/Nebula.Infrastructure/Persistence/Migrations/20260223071234_InitialCreate.cs: 42cd37cc0db7c91bf09154c7887fcd0648cb0cd95662205f1d4ef82818eb69e3
+    engine/src/Nebula.Application/DTOs/ContactBrokerUserDto.cs: 9ab7888c3aecfff20bcbeae8f1c963b05b401f78cbde1fbba142dcbcdf2c2288
+    engine/src/Nebula.Api/Endpoints/UserEndpoints.cs: 725a2a4dee2fc46724171548cd371361c067ad405f04aef2f4617a6f99053a03
+    engine/src/Nebula.Application/DTOs/UserSearchResponseDto.cs: 81a040f90c0597ab85051c0ddb9d956f5609f9cba240f99f56b560c4d4ecc366
+    experience/src/features/admin-configuration/components/AdminConfigurationWorkspace.test.tsx: 24fe07a7bc55e06543428870377a490153c2492cbf324a5e8d99ebbd2b64feee
+    experience/src/features/admin-configuration/components/AdminConfigurationWorkspace.tsx: 0f2b70295481012c5f978cb10ddfe770e0bccac0c00968955b8d455ebfe582b3
+    experience/src/features/admin-configuration/hooks.ts: 6964dde7178cf1d9db92fc43696c51645e5ceef9e1d2e22f145eac776c231480
+    experience/src/features/admin-configuration/index.ts: 4f9f750ed16e1d38c66014eb10cd7afa373c371a30a09388d5f4c14011f045eb
+    experience/src/features/admin-configuration/types.ts: 3386a3d9e1a607d8a745662f5ff1d56982032fc4a520caafd1d0a33b36584c54
+    experience/src/App.tsx: 098eb323cdc6da4e6e173b9996deafe6c7e9337468f1ec4ee10d320036a06bc3
+    experience/src/components/layout/Sidebar.tsx: ae34eb4988062bddfce4154bef0cf6198bd5ab8519bfd8917a4432fa245420e4
+    experience/src/pages/AdminConfigurationPage.tsx: 9b2652755b5a14fbc99e2e7d77a74b8f7ec38318df49324ff66b831d92664e40
+    experience/src/features/billing/components/BillingUi.tsx: 3ec1185d05d764d136d443134a81e793229d4e16d9c1da037018c4702571aaef
+    experience/src/features/billing/hooks.ts: 349c05c3edbb4fa74fbb838f0d08c734e7344b277c4194f5938584aac47b66af
+    experience/src/features/billing/index.ts: a5ddc6beeefadacd4efb5ab859a6fbe21b72881aa4d68d8b010f4d2dd821479a
+    experience/src/features/billing/presentation.ts: 1ee994fed303d35225edeb07f8aa54366babc83f5d3367d9b798986fb42c0a2b
+    experience/src/features/billing/tests/BillingHooks.test.tsx: f1b960a0d12830f601e817ea05f4a34aa659e4b68332b335aaec38236a2489b1
+    experience/src/features/billing/tests/BillingPages.test.tsx: f1fd64354f723f32435bec0af787c96bf015f8dfd47adb9a1ceb0075a6e4aa2b
+    experience/src/features/billing/types.ts: d8556276287084b26c454c5ddf9fe8dd0d6cf1e600f3ed082d286784251f38ad
+    experience/src/features/commissions/hooks.ts: ec99ae2b01c3bf4636f7b6243814918f3632fb2548a1c2ebca2aedae1384ce63
+    experience/src/features/commissions/types.ts: ffc97ef84c2686e6abf9b0c4e3f975acf0a76085e704ab05917d19f43957da31
+    experience/src/pages/BillingInvoiceDetailPage.tsx: 0f0e8832a7349607197e6b06a1616a671914cfa09ceca647ddbb2a67c21920f5
+    experience/src/pages/BillingPage.tsx: a969b3b36187cc5c3ffd14350c0b1ffea806c7f34cb49ea9a9e918730c5f721c
+    experience/src/pages/BillingReconciliationPage.tsx: 8169d4cad303f2f6c1b45645dbaf760deca9fdc4ad1e87df85fdcac51402b27b
+    experience/playwright.f0026.config.ts: ae90db5517e3c91867f77c86b6e2d313ff2aaa3a0cb533343d3450656a7803cd
+    experience/tests/visual/f0026-billing.spec.ts: 217df61a68670ceeae973739b9d652c2c6b2847f84d5ccb0024ff52d45130c50
+    experience/src/features/brokers/components/BrokerContactsTab.tsx: 297718ccebcd5ebad20928f053ebd24124960dadad3e6d8419f682cfd612c889
+    experience/src/features/brokers/components/BrokerProfileHeader.tsx: 4a00233e2852745bbc706e2ebcc90f4cd54b757a2892bc63012b91faa888b9ba
+    experience/src/features/brokers/components/BrokerProfileTab.tsx: 64af2886d383739b9a612722eceb334c5c0e1c9c0acb555c0bc24187ddf49276
+    experience/src/features/brokers/components/BrokerStatusBadge.tsx: 14b52978e5a4df3ef86c4d1ad05ad427d0b2af86301b62d0a204c551f8b41375
+    experience/src/features/brokers/components/BrokerTimelineTab.tsx: 85c762d632486cbd0a269d15e82d226634ae8397b2abf78f5f2d7129ec6980ba
+    experience/src/features/brokers/components/ConfirmDialog.tsx: b18a989eafcadab9432d46b27e7ae13accbabf04ef9d83836fb28e89a6de5da4
+    experience/src/features/brokers/components/ContactFormModal.tsx: a85874406a7e33325112d2fb4ef7d0e9ac092c85ee00504f88b5326895a00549
+    experience/src/features/brokers/components/DeactivateAction.tsx: 58a771b3f75ae7620da2dcd371f1d5dcc1824921a2f14de826ca316cb45f7256
+    experience/src/features/brokers/components/DeleteBrokerAction.tsx: ffa61e22d20c28e10a434a00906058abca1fb9515ec8ab3b4636dd5d55b3c7f6
+    experience/src/features/brokers/components/DeleteContactAction.tsx: 92bbc4c942579482a3033db3214d2b85826ff67d60fee33cb2e27af55914844d
+    experience/src/features/brokers/components/EditBrokerModal.tsx: a9755e1265913972352987cf772d2f597dc8a2901cf522a0b41262cfeb740c58
+    experience/src/features/brokers/components/ReactivateBrokerAction.tsx: a52f58b3b47c067b773b436f0ad24dd4d81922beb8ee0c149a0e6a6d770712d0
+    experience/src/features/brokers/hooks/useBroker.ts: e13a0c45ef5d4713d8afb3a66460ed1a41ff5c228824723c4285f60cc7f21ac4
+    experience/src/features/brokers/hooks/useBrokerContacts.ts: f0195a44151a5037f591efdb3d2e1a8daf2af5e31f5af638b4d40963434b72d2
+    experience/src/features/brokers/hooks/useBrokerTimeline.ts: fa2a0cf005df46c5767130c2b10facac8facdce8e03f9c506438d796633aacd3
+    experience/src/features/brokers/hooks/useBrokers.ts: 4af1425352f9501ff0e4ead22afea1394d4f8cdb14f094902118d10b909d2618
+    experience/src/features/brokers/hooks/useCreateBroker.ts: 2bac4b9798e91d9ff573c84c4ca4a0d24f698a3a4535f394a449528aaf7da000
+    experience/src/features/brokers/hooks/useCreateContact.ts: a899df612de93ccb79b85da12ade56da215a2eead5dbf605589cc2ab480e0425
+    experience/src/features/brokers/hooks/useDeleteBroker.ts: 4c1cf6ee7ca22a508d81b4106f045575307e1afba021f3a6d621445a1d107709
+    experience/src/features/brokers/hooks/useDeleteContact.ts: e7522493df34c60fcc45ef0605a9870affbda6e3ea0e194d2a9c514269c44979
+    experience/src/features/brokers/hooks/useReactivateBroker.ts: e08dfe3760a2b4d99697b5250a00f35f83fed7d32936ef3381a3bac0964e6095
+    experience/src/features/brokers/hooks/useUpdateBroker.ts: 4118cc73e749a6a6c3f37906fad82bdc4c7c83bd0f0116fc26d473e8f8eb8d01
+    experience/src/features/brokers/hooks/useUpdateContact.ts: b6901fc22d58a8c9f5db3fde356c3eda5bb9cfc3846816e4de1cea1c9fd5adb3
+    experience/src/features/brokers/index.ts: 6bd11533c599a1290d91b985bb2049be08d5076259d7e46d3a02ffbd2169b819
+    experience/src/features/brokers/lib/validation.ts: d665c557d9e5d834314f3d7ba079b8af564b80c644a3713a2f5cbe477716063b
+    experience/src/features/brokers/tests/BrokerListPage.a11y.test.tsx: 44d62180d26dd2c8686bb58240176e94bb82a1a6b811086cdc1be852691778e2
+    experience/src/features/brokers/tests/BrokerListPage.integration.test.tsx: 71049763f8c6c7cef0bb01e48c23c9d15918a03e53231e07e443540570d27fc9
+    experience/src/features/brokers/tests/ContactFormModal.restore.test.tsx: 44acecc19f352d874f8d7ce41a828e848c0009582038a972a35c99684f9cdf28
+    experience/src/features/brokers/tests/ContactFormModal.test.tsx: e2b9bdac1de5ae475c0db6cfb56a5bf7b509b2cf8ddcbb61e978716581bac0ff
+    experience/src/features/brokers/tests/EditBrokerModal.test.tsx: 13260d5086295a1124dd5213611e2f77c93310bc2cc0843584d15f1b49107436
+    experience/src/features/brokers/tests/validation.test.ts: 76742eeb9d26fe6341808c13c1737f8404f2ede1eb21c34a775b49432d7137b3
+    experience/src/features/brokers/types.ts: 2797ef920d48724f4ae9210eed650212701a73a031681e5840d1bf7f64561172
+    experience/src/pages/BrokerDetailPage.tsx: 1f0544fcfcef79e9b46f6b14bcee29435df82a18b48cb8d346d085709f00eef4
+    experience/src/pages/BrokerListPage.tsx: 604882811bba20cda988463a84eb54f66dfb3fa444446c85a197144bef3ddc41
+    experience/src/pages/CreateBrokerPage.tsx: 95641f035542516a206b8512c78923fd7f59dcf0ca2374a03a62513b273471ce
+    experience/src/features/commissions/index.ts: a5ddc6beeefadacd4efb5ab859a6fbe21b72881aa4d68d8b010f4d2dd821479a
+    experience/src/features/commissions/tests/CommissionsPage.test.tsx: b6e4c429434b392791978849fbedf0d98df801daa9edc7413f38d88213e38a6f
+    experience/src/pages/CommissionDetailPage.tsx: f6018e6612b5e2514e55fdf4a963b9c258a943580b824e25e4595c60ec5054a4
+    experience/src/pages/CommissionsPage.tsx: 6f1fcdef078f921fccb19a18a16b8b2aab04697ee40f9cc45f34143c1245e9fb
+    experience/src/features/kpis/components/KpiCard.tsx: 1fec1334b1dfbaed5cbd5919f586ef929d20458c2c67265f7db0f712fe831583
+    experience/src/features/kpis/components/KpiCardsRow.tsx: 186ecd3a9d9bc00d4e9677c88999549a34b6efad8bd9a1c07b9068cba1f6296e
+    experience/src/features/kpis/hooks/useDashboardKpis.ts: d3ee2bf1f7b2a00d09d14476c20d34ac5d0eb48f12853af6182553ab7d0cf1c5
+    experience/src/features/kpis/index.ts: 7e18eecc6a50eff5f807b2136897c9f69a355a9e39f9ffdc3800d6b960128b13
+    experience/src/features/kpis/types.ts: b97d03cf1524c3a4f229830c495a00fda63c74f94582d41456b42b136cb2ad7d
+    experience/src/features/nudges/components/NudgeCard.tsx: e1c265ad80796a18416420f5454e6019c32d892ee1bcf3d71ac915cff2422a56
+    experience/src/features/nudges/components/NudgeCardsSection.tsx: e7ed479e2a0b5ed88aa1a67cdcd3735b6f6cfb2409aa4cd6bb8f0e07b93f0ad8
+    experience/src/features/nudges/hooks/useDashboardNudges.ts: ddb3f9ada67e9711da86db24bb1afe727adc745ba59d3d3b648418cd90882759
+    experience/src/features/nudges/index.ts: a40ffab3f5b6841fe787883ec35517b5f1ab7689fd4bf6c77e1e2202bd847c8d
+    experience/src/features/nudges/types.ts: d113e5d92449e66f64df4c84843d4c85848783918947432889df5db6c8607c44
+    experience/src/features/opportunities/components/MiniVisualization.tsx: 3270cdd72a10dfb2f0d80b0e54caffc81e987b806e3a3e7da8e884b330764386
+    experience/src/features/opportunities/components/MobilePipelineSummary.tsx: 97ac91e84238534427b394ad7c198dd153f856bbcd8f9a00f31f7caae3fa711b
+    experience/src/features/opportunities/components/NarrativeCallout.tsx: 6a6cebbcecee79dd968d5a20fc6afb8421d26c332803687eca92070fc6898450
+    experience/src/features/opportunities/components/OpportunitiesSummary.tsx: 339aefef0ff58dbda90991f2a52a9807614940da8fd6ef099ef920d5bf96506b
+    experience/src/features/opportunities/components/OpportunityChart.tsx: 907399c0ec084a83e91ec4b4e1d497d070751177530911c131eb3a34e66e1635
+    experience/src/features/opportunities/components/OpportunityHeatmap.tsx: bc308e3f71c3e7096b811a8352b8b463cad3999b1f73ed68f2adf68857136ce8
+    experience/src/features/opportunities/components/OpportunityMiniCard.tsx: 1aa62731a459855e764c33d040dab012e53144b945d26b8b003a7f43fee7380c
+    experience/src/features/opportunities/components/OpportunityOutcomePopover.tsx: 753b25ba4959cc70fa3974ed7c24e4c94a507f24a7348c9d8cf1695e72880305
+    experience/src/features/opportunities/components/OpportunityOutcomesRail.tsx: 60d0d846c26c153a2c793b28799fe6073b5be8e09398537ccdc57836aaad2415
+    experience/src/features/opportunities/components/OpportunityPill.tsx: c416dced48ff5cef43770771cbdeb8b8579f876b78d325c98b28e9d920598183
+    experience/src/features/opportunities/components/OpportunityPipelineBoard.tsx: 42c1dd9d0cf19c58940f9bea572f2734630c192a9b612397ab6edd34d3b22c53
+    experience/src/features/opportunities/components/OpportunityPopover.tsx: a5eef5877f3adf0b9fdbe905f30b3a9255d94af9698bac4b8123baba2fdd0c3b
+    experience/src/features/opportunities/components/OpportunityRow.tsx: d0ec42cdfb03a6199fae1bc25ec8a608dde331cc3cef06eda6979350d49f640a
+    experience/src/features/opportunities/components/OpportunityScopeDropdown.tsx: 32ecf1d901ffdfeba4972b806c1be1124d761428a2e277d1ad46c7e830d07b59
+    experience/src/features/opportunities/components/OpportunitySunburst.tsx: bd8701894ad8d1fcd78c5b521d1139abedcbb20530cbfdaba978e7cb3aedca7d
+    experience/src/features/opportunities/components/OpportunityTreemap.tsx: 968e3cd42a2aa16eaa557f48ed4c63d3caa6026fa632206e037013f0aa9b884e
+    experience/src/features/opportunities/components/OpportunityViewSwitcher.tsx: e7d13e78b66c51bd28cbb66476cd81b4493cb49a148fe781ff758880cfd020d5
+    experience/src/features/opportunities/components/StageNodeStoryPanel.tsx: 279c11e2efa4990157dbfabcd0188d2dcf3b7767479ec7864e1a983f1323c3cb
+    experience/src/features/opportunities/components/StoryCanvas.tsx: 2716ef3dc315f915bbca99f3b5f751f7e9f14b5b3db95c60fd82ebae2e371eee
+    experience/src/features/opportunities/components/TerminalOutcomesRail.tsx: 532c7e6634f4f475db93b55b25f71c3f0b77c642b8dd8c19e36a6b4c1d8dbc27
+    experience/src/features/opportunities/components/TimelineStageNode.tsx: fe2582785787b8bd6b827ea3bc0d38f3a54da633e0e99f96741126cd06096563
+    experience/src/features/opportunities/components/TimelineSvgOverlay.tsx: 497e39837004d8ad9d31a8d9c58030f6ff0936a1a27dcaa2cbc06de525390926
+    experience/src/features/opportunities/components/VerticalTimeline.tsx: 91f9afe90498f8fdab41c920945af5de2db82ff5c6451baa5c995251b858de05
+    experience/src/features/opportunities/components/storyTimelineTypes.ts: f46d74fbdf130936dfa01464b17148eb4130709b678b29478c72a712783fd67a
+    experience/src/features/opportunities/components/storyTypes.ts: 13e33a2459e7d4c418679b1b37d0005c12fb5497211ebda2a5ad7df61c71ab65
+    experience/src/features/opportunities/hooks/useDashboardOpportunities.ts: 7ecf36f80ea0219a3d35f4429da0b77fd999a69fd8412d3530354c6458f809bb
+    experience/src/features/opportunities/hooks/useOpportunityAging.ts: df5a1e2d82d0fe6c0e8bb3206323cc826844636e1b30f4a68eb3f898f99d76a9
+    experience/src/features/opportunities/hooks/useOpportunityBreakdown.ts: 12c9fc9914350162606917182f7a38e39851948b7e4321aa338b754d4f08b0e8
+    experience/src/features/opportunities/hooks/useOpportunityFlow.ts: ea1729adb8b3595a59cd8642f8487d76149dfcbd165c865774305440768d0a29
+    experience/src/features/opportunities/hooks/useOpportunityHierarchy.ts: 2d265c122adf098e271bf69425c8a4772002562f98bfd03ef21bd0a628fd2155
+    experience/src/features/opportunities/hooks/useOpportunityItems.ts: 28e83b150ced7b468f48813b498dacd7eac2aceaf8c9aab1f8c09c9431271683
+    experience/src/features/opportunities/hooks/useOpportunityOutcomeItems.ts: 8798c735ce32e4036095032539a240ecc59f77897e54e2c92a226b6fb0d7dd0c
+    experience/src/features/opportunities/hooks/useOpportunityOutcomes.ts: 56caf6c3269cb0cfe193e156008faacbf00c30ceb53f5f5c50cc02d97864ba73
+    experience/src/features/opportunities/hooks/useTimelineGeometry.ts: 8b92149bfd3313d893f61d342fa54e1b8c4acaaa6a1e966acb038b21e2b25c07
+    experience/src/features/opportunities/index.ts: 6044cdf0033660d6d450c287ef67f786fad0c1ddd901ef7021c0abd9bcb9effd
+    experience/src/features/opportunities/lib/opportunity-colors.ts: ee0ea5cda9dac0db5299527e16a6e0a708108fad79f85061c3c8fee34299fba0
+    experience/src/features/opportunities/lib/opportunity-scope.ts: 9dafaa2e86270178ae2457546c1ba9cb5553c8dbda1c6a2f744e364f7f344236
+    experience/src/features/opportunities/tests/OpportunitiesSummary.test.tsx: cedf94b840295c3e6636dab5c16cb2bac2e5fc0bc301159793bdb2ddfaeea4c7
+    experience/src/features/opportunities/tests/OpportunityPopovers.test.tsx: 7db8a5502148b986fb2d761d8644750edffc733aeaf8392af801ebfcf1c293c3
+    experience/src/features/opportunities/tests/OpportunityVisualizations.test.tsx: bf5cb3608ee2a7ffbb787ce48e7954a328bf7e65915cd13f3ed37e85937cd5eb
+    experience/src/features/opportunities/types.ts: cf78729ef1007514fff55aa7da9c2c9b3272ca97efe5f73a7fd72ece7825db79
+    experience/src/pages/DashboardPage.tsx: e08ab6b00b86c3ed85d71275b7d16efbc3c4562b7187df946a213d87e671ee64
+    experience/src/pages/tests/DashboardPage.integration.test.tsx: 0f9c654d045b828be6e06bdd2aca741c89c23ebad07f44d36af410985d6b7cb6
+    experience/src/features/documents/components/DocumentDetailView.tsx: 40b896cb91930f06dc7214e6e344999d45e0979a5a1f2fcd9c42fe48c20a2dd0
+    experience/src/features/documents/components/DocumentMetadataFields.tsx: fa53b768a740fe231dedb3a8e2abea6df4e74997d453d4bb45033a8f8ca5aaed
+    experience/src/features/documents/components/DocumentTemplatesLibrary.tsx: 43419e60d88125e81cfb6c05804a499d4876f62d9e2204f5038d1b1ff6558ef1
+    experience/src/features/documents/components/DocumentUploadDialog.tsx: 23d89b11eb818f883df1fbd7dee2df8a0136038cd7450399e7ba03890bfc5397
+    experience/src/features/documents/components/GenerateDocumentPanel.tsx: 1f673f97442a8068bd47305d84500cae2ffc2c617792247f72b1554941a9a865
+    experience/src/features/documents/components/GeneratedArtifactProvenance.tsx: 94ef1d13e69cf963781efb0541ffc529494ec9316cc5664cff46af96661b87f2
+    experience/src/features/documents/components/ParentDocumentsPanel.tsx: c2c9044e05a694e67fed1103aee535ce43085a6b3343d7df02ce368673109336
+    experience/src/features/documents/hooks.ts: 2d56da16c1803da63d046c4c4f16ba41a36fa06c26546651aaa2846c8da4583e
+    experience/src/features/documents/index.ts: 5f4bb2fda64be716e464f210107aebdd697bca8ac3306e205f1934b49f7ccb81
+    experience/src/features/documents/tests/ParentDocumentsPanel.test.tsx: 9279215b56425287810f1a36969145a73a4f26b8d5138f6840285c5b0ca11ba3
+    experience/src/features/documents/types.ts: a6d58a3a547a4c261f6bc09021ea8f978ed5a1ad05cebb8d8f8eead26eaefc3b
+    experience/src/services/api.ts: 4a47387c8006ec30c9560277d573e56f13a80ece99a6f5dc06ccee527a6947fe
+    experience/src/pages/AccountDetailPage.tsx: 2deb683ab327278325eaed08616d690866b3fbd5656bac11d926053f53c03023
+    experience/src/pages/PolicyDetailPage.tsx: 07daf480defdb6184445253504d45fe1ec420d8ae1ce5a5636261a27e245845c
+    experience/src/pages/RenewalDetailPage.tsx: 79b369ac4168aa085a32f8e46ae6db9a9254b1990cda4a3becae5fef47fa9dda
+    experience/src/pages/SubmissionDetailPage.tsx: 271ec7263509e210293519ed150582a1a4c4437d0afe45c1b8fa345222e4e5e1
+    experience/src/features/lob-attributes/components/DynamicAttributePanel.tsx: 9a03e0a3f9d021361da6f7ed848f6cea2d1d21275d85101d1b07298b11f60ff3
+    experience/src/features/lob-attributes/components/__tests__/DynamicAttributePanel.preservation.test.tsx: 4a6548627f264704460e3518ebc037d971762e84884db525ca18a544288e41f3
+    experience/src/features/lob-attributes/components/__tests__/DynamicAttributePanel.test.tsx: 7325780c39bbbf09c68091aa26065e93381759b5bcea807b3efd14f44ab0e157
+    experience/src/features/lob-attributes/engine/FormPreservation.tsx: 67aea7ebd3b60e2d4d2f966233f06232307bb7854dfaab93f4840a4f8f0de5ea
+    experience/src/features/lob-attributes/engine/SchemaDrivenForm.tsx: 642c747f3386abd87426c9b7087a3f894fe944379e8cc793b7901f054720adcd
+    experience/src/features/lob-attributes/engine/__tests__/SchemaDrivenForm.test.tsx: c9eff0ab609a0f615feb8b713e32147137ea2088d1e3d5cf3e4e99102cf096d9
+    experience/src/features/lob-attributes/engine/__tests__/deriveWidgets.test.ts: 21e1256415d87dcf5c75f664e16601980f28fd074ec5b3a0846c30287e83ff31
+    experience/src/features/lob-attributes/engine/__tests__/parity.test.ts: f643b7b150128e082cc1257b49485a84f84166b57d1a6542edb3a34f64a82416
+    experience/src/features/lob-attributes/engine/__tests__/rhfDirtyAdapter.test.ts: 048938fe4acbd1adbeda5779d2903bbeea25ba196132194c1d393bc02d1fe6a3
+    experience/src/features/lob-attributes/engine/__tests__/usePinnedBundle.test.ts: 3476ded467cc882955c86d6a405681cf26b6ce4dc8c5466a41776f508fa27b3c
+    experience/src/features/lob-attributes/engine/__tests__/widgetRegistry.test.ts: b2ea2f8879f35ce135fffb28c99fe55cf0ec257d0db66549a144ec73934e0788
+    experience/src/features/lob-attributes/engine/__tests__/widgets.a11y.test.tsx: db20399fefdf7abcdc45c88ee75ad6e11a722e2b3ab133b8ea24520ef2267a18
+    experience/src/features/lob-attributes/engine/__tests__/widgets.test.tsx: dc471f5a69dcd6227fe0a237b4eeba2b67d51816e2d9dae035393049c640b25f
+    experience/src/features/lob-attributes/engine/ajvValidator.ts: ce717c8e501ca45919002fb261945f57e9fccbaa15afa62e2b5da00fc5a6e075
+    experience/src/features/lob-attributes/engine/deriveWidgets.ts: 1f88a0bd0659e9ee4905c56b5e34f498cbcd615df51f807a6966c05f7f79fb5b
+    experience/src/features/lob-attributes/engine/index.ts: 643c6e12b3e84204fe85256081e4534228bd4ebe9f502748a096850c13ebcdae
+    experience/src/features/lob-attributes/engine/options.ts: 88ede4538707e89c1fe48d9a41c6b373080a3ae3ffb16f8cde2d77626f00c0e0
+    experience/src/features/lob-attributes/engine/parity/cyber-examples.fixture.ts: d30bb9d7b697d4531459cb76a0bb05fced3e5a540a14c9b12bc7f53a31476b07
+    experience/src/features/lob-attributes/engine/rhfDirtyAdapter.ts: ab8adc1d6d095fe749889f8a33f9b707dbe33e84cbefda1acbe9231d54fac3da
+    experience/src/features/lob-attributes/engine/types.ts: f9c377aa77e060d010d7e48e1d4bd94f28192671caf52b591e13ff77b8604319
+    experience/src/features/lob-attributes/engine/uiConditionalMap.ts: 7e7f3edf43f75d54d7ef1d95ea538132c35ce74fd1f8e79190830238f0a5c13d
+    experience/src/features/lob-attributes/engine/usePinnedBundle.ts: cef547f8079b6769bd0afc89f6946484afabebfdb481a5019de9e02c1e2cf3e0
+    experience/src/features/lob-attributes/engine/widgetRegistry.ts: 86e74507a3c7eae59dcaa0f3f3a01818724a048eb79a60304b766d644f765204
+    experience/src/features/lob-attributes/engine/widgets/index.tsx: a4e5ec2db2cb13b7e903f1977ffe5a54e0b55eba72ca995e80813518828081fe
+    experience/src/features/lob-attributes/hooks/useLobSchemaBundle.ts: c22d97b346579d1bbc47f29fe5f05238917b9f7c244e8c161517ef674e307a7b
+    experience/src/features/lob-attributes/index.ts: b3ee1c01e98bcc44b6aa27f6d7be813b782cee135e481bc533d86f87f08cf8ef
+    experience/src/features/lob-attributes/lib/cyber.ts: a1f66dd014ddf03687359c48fd6b34d2d8bd5fa344ba664c146362414c24135b
+    experience/src/features/lob-attributes/types.ts: 2a42d44d067034e3956da90bbc291baa58d7c41eb15fc762f7eb264766b24208
+    experience/src/pages/CreatePolicyPage.tsx: 616e64ab7439311c63fe203c0e6d139edc3591a14fcb7e4a138e63bf5f47f1ca
+    experience/src/pages/CreateSubmissionPage.tsx: 7d5e2606093f0874ec981ca72d180430bf2e03cb9bf82cab92019371dc1417b5
+    experience/src/features/search/components/SavedViewsDrawer.tsx: c369807ca146f1ea0d78f0d5fa387f776a0484aa579002d04f675eecb27fb21e
+    experience/src/features/search/components/SearchFilters.tsx: 78ec0d8fa800fd65435569b52e429dfd7fccf0915a7848325b7d7bf804faf47f
+    experience/src/features/search/components/SearchOverlay.tsx: bc59adbd903818124d05019220bf92a154998e660cf593deaa8a262798dea823
+    experience/src/features/search/components/SearchResultsList.tsx: 57944bb6e054be93dc2894fe04c9ad138afd1c2b358837fdcaa653f82e1259a9
+    experience/src/features/search/components/__tests__/SearchOverlay.test.tsx: 2e5b6d51ec2c916d96c718fe74db9b0024665cb9e00f940eb9a4771d16dfdd55
+    experience/src/features/search/components/__tests__/SearchResultsList.test.tsx: 1d6e7e4a90366a74d13ff85e39b98f3af67073280b1d656b33d3cab3ca16edc9
+    experience/src/features/search/hooks.ts: 6f5dfb788233748ead82aefb38407d424f6e43d5ce0f112b149d4ec7ae14b908
+    experience/src/features/search/index.ts: b58402186349601cfa19cbac01ecee7fd79df6a311ad923306d78dfb1a0b269d
+    experience/src/features/search/types.ts: d5027a110d162da09a9b62c3e3da15c3cc646f796f771301b758a4abf3332f77
+    experience/src/pages/SearchResultsPage.tsx: df15d3d4b395c4407c9c5285eab092c5d5ab16fb8db3704c6aaf21eaa4eaf862
+    experience/src/features/neuron/components/DayAtAGlance.tsx: d4657f6c31f4b2acc51398078b4bbad39e3e3568433103de5e74f04649c9e37a
+    experience/src/features/neuron/components/NeuronPanel.tsx: 9cd7cb54dafb9715817c73130a797c8a71653226b6240881f6b70cef967cfe57
+    experience/src/features/neuron/hooks/useGlance.ts: 76d1a9ad18ee2a765ffa379ba04b72ee6e80019b2d93ea226966281e2bca0ec7
+    experience/src/features/neuron/components/DayAtAGlance.test.tsx: d3d38ab89d41a8879e30818d4d119a3a70ae83156a36f759c4128377e7802e7c
+    experience/src/features/neuron/components/MessagePartView.tsx: 31bfa4b073696ca8a3fecec5f905ad2d958b46cc3453310a265569f2e4530467
+    experience/src/features/neuron/registry/actionContext.tsx: 234eb1c826ad84e6f82933f0558f115d7be114879469785adf468aeb08e64a27
+    experience/src/features/neuron/registry/actionRegistry.ts: fcac996ec11a609dc745c3d59d1f9177f5b0aa6fb4bbc5b268c076bf49d7eb70
+    experience/src/features/neuron/registry/componentRegistry.test.tsx: 02c95d86087a3c62df82979c5e7b0191244d293e18d88d4a205f98fd8c962357
+    experience/src/features/neuron/registry/componentRegistry.tsx: c91c6e9572ec1b89e0c10cc4b2f972c38a2a6c2434262728d7a221d56304c51f
+    experience/src/features/neuron/components/OutreachDraftEditor.tsx: d8b62f92058da0715f9a83e6f39104c5b832876074f6bcf17f527f44db92dc50
+    experience/src/features/neuron/components/RenewalCompanionContext.tsx: 76fa14f52e076f65e966f94503b3f67d32417d1284c230325efde38418fcc4ec
+    experience/src/features/neuron/components/RenewalsNeedsAttentionList.tsx: 520db68ca5aaedc484a9a72bd9cf865a2576aeb5ae51a69b0cdfd97bdecf78f2
+    experience/src/features/neuron/components/Composer.tsx: da8dc6719af4b0879b6cb653da9312bebb0ea9100f76e8507f7ea1bf1442fefd
+    experience/src/features/neuron/hooks/useSendMessage.ts: 7d891a34ea25a6aeb1fe87eecf4b440cbf041a3faa01e72c955775aeefdbaf2f
+    experience/src/features/neuron/components/NeuronConversation.tsx: 4d87dfb1eff0ca9a1721e938d2688ab889257f67612f10c4cdb42f99d194ac16
+    experience/src/features/neuron/components/ThreadList.tsx: 4bc8fe524ff3fb6e5dd5913d0a6ac448e3817c1ec16bf46c2fd7667382517a4c
+    experience/src/features/neuron/hooks/useNeuronMessages.ts: 2de923b742066bbae0e001c9b13f0b70c7341c78dc4271ebb0644c54fe4b27d7
+    experience/src/features/neuron/hooks/useNeuronThreads.ts: 861a878f3412031c340d24ec9706dc547921a8c8759259a4e3fb6598a3ee8fc4
+    experience/src/features/neuron/components/NeuronConversation.test.tsx: b15b495dc4cd1b9e88272f0e8a1544ddeff75b7b84d8ba53c2f0a5fb69958447
+    experience/src/features/neuron/components/ZoneSlot.tsx: aab7099f6e1592051f6765f8529352f43fef331ee1655fc403bbb74a845d135f
+    experience/src/features/reports/components/DistributionRollupReportView.tsx: 96b626a6bce9b69dba11a38069f3577a6a98e0fcfa610d10b034a17842702dc6
+    experience/src/features/reports/components/ReportControls.tsx: 3abe31bd3bd033588347998070042c1a4e4cbf3e33ef6cca8184496848fad0cc
+    experience/src/features/reports/components/ReportShared.tsx: 6fdf40a98c2c19829b498c3f54b9176f631054ee652af4aef6ca36ae120012ea
+    experience/src/features/reports/components/WorkflowAgingReportView.tsx: 7bd7a8c4088f9e5dab314a59ff07d8800eb067af67d2886f55bb02b7aecdecd9
+    experience/src/features/reports/components/WorkloadReportView.tsx: 07656d8a4589a5a3823a2063546e51b5fc0be09519ec52fb122c93a7e41d3630
+    experience/src/features/reports/components/__tests__/DistributionRollupReportView.test.tsx: 1a959b8e04e2f953061643e3c88beb5ff2f504a06c3b1b4aa148bef4d5726c8c
+    experience/src/features/reports/hooks.ts: 7bc1c2469b2f1462c012865992da42919ccfe23d376fa8e0a62c518c23d11da2
+    experience/src/features/reports/index.ts: 5c995fafca4427456afaed0cb3eb759480f903228ca1ac9a09beb42ac85e0bf8
+    experience/src/features/reports/types.ts: e81d601fe34c44223a54b0d46a3eb56c4689c3c5abf234629b0dd32afce91a0e
+    experience/src/pages/OperationalReportsPage.tsx: 08dc2ce8ec1cdc7e47c888ac3678a5c43b7e93643de921cba5dc778995e52c3e
+    experience/src/features/forms/__tests__/dualBackend.test.tsx: e12966a7ac8bf10d350fddc61a89ff2f7ad0aff1dab953140a84ea4f565bc37f
+    experience/src/features/forms/__tests__/useControlledDirtyTracker.test.ts: f28c802b97885594936830514a0414d2f88789613cef0b4ab0956115a10846ff
+    experience/src/features/forms/index.ts: 18090d9ca90592dccb478408d6181b374165467020ed9ac400b02a579056099d
+    experience/src/features/forms/useControlledDirtyTracker.ts: b5d6297fe84bd00a0486affe1350886a31ea24e87303494827cb68291eefa2ff
+    experience/src/features/forms/useRegisteredForm.ts: 90104a58271663447db8124248d3a41e31b965498d07639c039f79a87259dc36
+    experience/src/features/session-continuity/authErrorClassifier.ts: cd2a76a1e767476fbaa97b1e760002077d47288f26a388c30983963095cac593
+    experience/src/features/session-continuity/deferredTelemetryBuffer.ts: f7bbbd3e17733c7511e235eee19dd30f14889214ee4b74db38a67536a924217a
+    experience/src/features/session-continuity/dirtyFormRegistryContext.ts: c9c5d815278f4c11a671ed23ceb217d52aabda43b71ce4c95c1e960758a6b0c6
+    experience/src/features/session-continuity/index.ts: 81bdc6fe6cb05c60e356d83d199d851457f5e27f512d58bca6032553b24a1515
+    experience/src/features/session-continuity/sessionRenewal.ts: 2b6d6c85894c94a4fc1b7fd33501059e22319c972e57ff531fd6f4ece9da070b
+    experience/src/features/session-continuity/sessionRestore.ts: 49ff51d4c3351012b7a1af0a9084e99b5efc3b0ba3cb9955e5e1793de62179d1
+    experience/src/features/session-continuity/sessionTelemetry.ts: 35b0e5eaf0f5c6f6d08f15576916c5f36188db959a66cb490143c038622650fd
+    experience/src/features/session-continuity/tests/authErrorClassifier.test.ts: d6929aa62a0fec426ceb86bf118b4516ed3f4b54f03204e32676e847a302ded0
+    experience/src/features/session-continuity/tests/sessionRenewal.test.ts: f88581702ade7571fc6391546b6d459d9b118ec8db1b0657cd0aeb1914fd5509
+    experience/src/features/session-continuity/tests/sessionRestore.test.ts: 60d8ea19d6b2e7327d6d37030e089fb9a31b767500961f9f428b94dad1217d1a
+    experience/src/features/session-continuity/tests/sessionTelemetry.test.ts: 7410f60efb4a6c66ccd661ef64b136cd3fadd755d9794718b8ce70a6db2ed777
+    experience/src/features/session-continuity/useDirtyFormRegistry.ts: ecff0699e6e5b40fd682aeccac81e67148f2531fa11cb23eefc476dd706f0a06
+    experience/src/features/session-continuity/useIdleWarning.ts: 03ece4848c7cce11bb46b82413040cccabe04441ff9e494d6181f1a4d9f4ebf0
+    experience/src/features/session-continuity/IdleWarningModal.tsx: 6d011fa9bf9c928fc549ffd9c25477a067dbfc143b9e7a0a9adf95d17fc0f3dd
+    experience/src/features/session-continuity/SessionContinuityProvider.tsx: 70696c43c874c189124112f857623b27a84684fd0ca80b5cc4e510a0b3ea2453
+    experience/src/features/session-continuity/dirtyFormRegistry.tsx: 20ef00a32b4eb2d523b52c3cc4f143a6955fbfad9575b3b905cf4114f8c8b963
+    experience/src/features/session-continuity/tests/IdleWarningModal.a11y.test.tsx: 475a0fb5be8e40c0b05f14bf28b23fa97bb325d110b6613313f9fb334b318910
+    experience/src/features/session-continuity/tests/IdleWarningModal.test.tsx: 84a6d73051bbd76f48dde1533ae5f5254f29c2c362108e720b27042d9a564a04
+    experience/src/features/session-continuity/tests/sessionContinuity.smoke.test.tsx: d8d39ea34253be3d09711c0b23566c39b9d573a5ff54e2859bacb44044518d5f
+    experience/src/features/session-continuity/tests/useIdleWarning.test.tsx: e857e203842927358b6b45e1a59e21a75b401ca8925a28220b043ef39a0e509f
+    experience/src/features/auth/authEvents.ts: 1d7e44ef5148f727fac5412a1ca0f362a2ec17cb4bf71fcf7fb5360b36ba1739
+    experience/src/features/auth/oidcUserManager.ts: d0c9dc33fdf6224f68db5d65608cee078c77a66b71e519e27bd1a32c6b75ff8e
+    experience/src/features/auth/useAuthEventHandler.ts: e411f02afd26004aea3949a5f3df8ac264ddc4f24f48c4bb647c6403a55cec9a
+    experience/src/features/auth/useSessionTeardown.ts: e2fb7b8b5db89a24c45540b2f33dd6cf0f856ee9fc3879a78b85875e365104d3
+    experience/src/pages/AuthCallbackPage.tsx: 324f6aa8fb476d01cabd61b1010216fc99426d9df8b96c8dfa50a70666358a82
+    experience/src/pages/LoginPage.tsx: 160ad9edb0e0f9551748bcd3dd8c07fa3b1497a137659c7e31a9f3304dd1183d
+    experience/src/features/auth/tests/LoginPage.test.tsx: db60098e8a0da159f5a35c72d52806b3e5358073c660011c589d2a2dd1085618
+    experience/src/features/auth/tests/useSessionTeardown.test.tsx: 3268389f3de3d9acb5db9c2b0d305db28046a57de281412f6e92f48b92a4f51e
+    experience/src/pages/tests/AuthCallbackPage.test.tsx: 9d1fb5f29321da61f3f59d6be9c40b560274d3b2c6c52ad530855ad2c523bdd1
+    experience/src/services/api.test.ts: e2599a545cb70f967db7514ff71200c7c86541b02fd359f54b718ed18c46250d
+    experience/src/features/tasks/components/AssigneePicker.tsx: 4da52b236c014688de99a282b74ff0d8d00bf63712417315e9c104923324c11a
+    experience/src/features/tasks/components/MyTasksWidget.tsx: 7ae2e17eeed7a92cc4b8a60f8249d5f6ed25a33d8f1cb7795bb7145fe4d628dc
+    experience/src/features/tasks/components/TaskCenterList.tsx: 2751d9458d7beecc2c72e2bc368948c475a35641df8c03a00f1c3b8ce9fd84d4
+    experience/src/features/tasks/components/TaskCreateModal.tsx: 8a670fc53d618130cc54eb6f65ae74afb1bf6fa455a353664a8548093fed7973
+    experience/src/features/tasks/components/TaskDetailPanel.tsx: 3affb49078fff44b7620bc0166036e1902b752db68f8fb03cc9e21b5779b6341
+    experience/src/features/tasks/components/TaskFilterToolbar.tsx: 955d2a91aaa1719f4167a7ff7010006c8a824b8445a2a0723be42af6054584cb
+    experience/src/features/tasks/components/TaskRow.tsx: fce200ccdf1e5e0b55a73add0f5ec8b2fcb13672e8391d17221b898ee57795ea
+    experience/src/features/tasks/components/__tests__/TaskCreateModal.test.tsx: d7b462e9ed2b973dc591b6b4af7c67ded602c4b5f9a175e8458d46f086440020
+    experience/src/features/tasks/components/__tests__/TaskDetailPanel.test.tsx: e0c251bd5eee7c0e43f3059d8c71397150768cfcbe737021db2d61fca5a6b798
+    experience/src/features/tasks/hooks/useMyTasks.ts: 4e8b87c673dcf694838d433bd64aee149b33e13b5bbf25c731c469357bd27851
+    experience/src/features/tasks/hooks/useTaskList.ts: e251761c6032533a1f31d5d970d8a9e4ed40f987f481fa83929c309022930544
+    experience/src/features/tasks/hooks/useTaskMutations.ts: 44cf94532e72f3b9ba4056b59e8f5a08a20bc27b49ffe10f2d9ff51cbf870eb2
+    experience/src/features/tasks/hooks/useUserSearch.ts: 65535941c417e9bbc14d229ae7aeaa2c37929d8adfe0f32364b16e2a3cb7a6bd
+    experience/src/features/tasks/index.ts: 412576d395f6555d4c77c8859b93e2f469bf2e38c1fa22cd5eb520820dcb4db3
+    experience/src/features/tasks/types.ts: 9482b21c73ecc50111af854c3f1f4f77c7d9d2df6070ee85fe5808d0c78152e7
+    experience/src/pages/TaskCenterPage.tsx: 1ba7b39f7dff3d6196729eb5cb9ddb98e6d406ecc083446dfeec269142ac0ac3
+    experience/src/mocks/documents.ts: 4248739d0900729db7eb85db48cc7070ab7e7f3370d89c931e720d32fd06b1df
+    experience/src/features/accounts/components/AccountReference.tsx: ca1e8b566438403e7121dd66b8dff9d7142b935f318a57aaedbc82a2b5e28148
+    experience/src/features/accounts/hooks.ts: a13e181293390342fe795d2903aa5627a088d8cea65df83d322de4657cb3de80
+    experience/src/features/accounts/index.ts: 38dca20312a7dade9e46caf798216adca6d575bdef958f958deb4b31028d1302
+    experience/src/features/accounts/types.ts: 27009a100ffdf5e74c4a2b7120fbc441881a19b2fea842661218b6e0b1dda26c
+    experience/src/pages/CreateAccountPage.tsx: 4d5482f3425fe33da0227d6b2d83d365f958a16707bbdfc8b1f81be369e3bf65
+    experience/src/pages/AccountsPage.tsx: 3d9fce29d8d0c6c5207850cda1591556a4c88b931f87bf29db367ceefde946db
+    experience/src/pages/RenewalsPage.tsx: fc9e1a10d0fe8c1f7fe966829d5b928ee92a8a6fd9db123ca1e9b63537af67fd
+    experience/src/pages/SubmissionsPage.tsx: 59068d74ec8eb61fe958ea0c3afd3793c431a7281dfbc0618288c9991d1f79bf
+    experience/src/pages/tests/CreateBrokerPage.integration.test.tsx: f61442351dd519023dd755a1c7d78e05362c813a41484d06cc38db2674016b29
+    experience/src/pages/tests/BrokerDetailPage.integration.test.tsx: 977dfc21e729337c442bc4512e5266fa9ee0dfc7c58370182efc59e9029e3dbf
+    experience/src/features/submissions/hooks/useSubmissionApproval.ts: 259de65479ab74cd2bda6060f3932257d78f36e7e0f5f3633c8eb39ca88c27ad
+    experience/src/features/submissions/hooks/useArchiveSubmission.ts: e0d5978c314d46c216ce0250bd50c47626c9cb5445a1dad658f7c694a4cc001f
+    experience/src/features/submissions/hooks/useBindSubmission.ts: 11ce836e578101a952b796c337b1f52ee2ddfa1d4c5a7102e6e359e1735bd58b
+    experience/src/pages/tests/CreateSubmissionPage.integration.test.tsx: bb0b3ba79d1fa78b57c0337b0f858744605ff41f87763d751f63b8c098d882cf
+    experience/src/pages/tests/SubmissionDetailPage.integration.test.tsx: 3ec8b1de66bc09bfb4b3387f8e8caad1611860aba257a0af67f0d20acf224933
+    experience/src/pages/tests/SubmissionsPage.integration.test.tsx: e2ae987033dfe3fc72a858bf6cdb86f65fc1e72806a7012e265697006f7fb0d5
+    experience/src/features/submissions/hooks/useSubmissionQuotePacket.ts: 30b116eb30f15b20bcca88583f389cbee8a97ad2bfde26cbb20932a116b92423
+    experience/src/features/timeline/components/ActivityFeed.tsx: 7444eb683e073a6a0a3caa74bd0697997b70b4698623800f7d19fff7aea60adc
+    experience/src/features/timeline/components/ActivityFeedItem.tsx: e3ca53fedbdfdc73e4ffbb8b21d86ff481c4937decc64547ef0b42bd69c175fe
+    experience/src/features/timeline/components/ActivityTimelineList.tsx: ec0e9fbba8e53135d1ebabc264ba371f85b38c45374a861568913909697938e7
+    experience/src/features/timeline/hooks/useTimelineEvents.ts: ca4c90e5bd21a6b84eae1989532eb72b1b991d784157c2ab3b3be392da6f5b8b
+    experience/src/features/timeline/index.ts: a9c3e3eaf1f1d5f841f36911926d192bd48871bfb2ac2e1bf54d62e1ab49acff
+    experience/src/contracts/timeline.ts: 86993965afbe5ddc2403e2990f9d5af08ece5ce934f9a5d587098559020a7d5a
+    experience/src/features/communications/components/CommunicationPanel.tsx: 6d790fab6e24614eaebb9367927c1d0d0993acecea4133d308159466e22165ba
+    experience/src/features/communications/components/__tests__/CommunicationPanel.test.tsx: e3e54817e0277b4699f4e75e65be3059b94d6a3ffcf5cfa95a933dfc0957fbc7
+    experience/src/features/communications/hooks.ts: 429cf1f4f68ff3f4d6d69027ec7d6107940124f6fd114b008262f00a9874ab24
+    experience/src/features/communications/index.ts: fde55bf069e9402a2a6481cd312fd87609b8a176bccf714d35f707353abf5b33
+    experience/src/features/communications/types.ts: d731099a70f5334669a7f4b26885806c48714cd593aa501bf6c9be7ff9e03cd3
+    experience/src/mocks/data.ts: 62840d368b16b4ba5a7fedff6d141e7f6e1707d55d37a18fd758315f14f1e70c
+    experience/src/mocks/handlers.ts: 1c8b996cd6d2927143a962402bcdf343c3c9ffb70ff07620e5f461593e236737
+    experience/src/features/policies/components/PolicyFilterToolbar.tsx: 6e5fafb1dd0cc1d6e8a61546cd3079099dc554d90606a09354ced6b2269ef4d1
+    experience/src/features/policies/components/PolicyListTable.tsx: a84031412df67a11aeef70ea3d18b3b754fd725bc4f961c14b73d2b4e0bb6e6e
+    experience/src/features/policies/components/PolicyRails.tsx: 486cff62d1227abe82694b45af5316be08bd2316eefe1698856b081b824a90d0
+    experience/src/features/policies/components/PolicyStatusBadge.tsx: 51dfb65fdac38c0a920d994275a6bef5cdc10acf698e2d9ec3a1e2d60002fb99
+    experience/src/features/policies/components/PolicySummaryHeader.tsx: 63f339dcf606280d419be1f571be85e5ede3e2d22c80821f41cf20c91ef76500
+    experience/src/features/policies/hooks.ts: a933c189ade28a6619de3d02321682fd303454e7b427532d5c91aa9b26a942be
+    experience/src/features/policies/index.ts: 27bb79fd5f396d1c02726b1d5fbe785954242fab08dddb47b4e4f9d5b2fd8a29
+    experience/src/features/policies/lib/format.ts: 44bf5501a8457ca32e88fbe1b5f7677ee531007ceb71f9699239f70a1c034ec6
+    experience/src/features/policies/types.ts: f38538eb17c6c39977722bf17101ef687fc7caa6eeceae6c603c2bfc952b78b1
+    experience/src/mocks/policies.ts: 5fe3ed660000f608dc1b0fe4f38324dd58a1f13793641f812c394dcb0ef055ea
+    experience/src/pages/PoliciesPage.tsx: 84729a9a89d63e8f7f0a0eb145856774125dd8ad178055698d03035c0538a06b
+    experience/src/pages/PolicyImportPage.tsx: aac0cdc0facd08b19c1c970e4ff44dbb7601a5608631a867368085eeacfdecbc
+    experience/src/features/service-cases/components/ServiceCaseBadges.tsx: 9bf1282ce8d299f266ece8a652ed7080bf7519ae30d13167fdef02ddc94276f4
+    experience/src/features/service-cases/components/ServiceCaseCreateModal.tsx: 703f6e200e6d338461563a4eb9c9446d55b9be88da302def09e17f89e5681224
+    experience/src/features/service-cases/components/ServiceCaseListPanel.tsx: bc73e0c29bf2eccf124e36f484b92eb749ee2beb41f25c0220b4d160e75fc581
+    experience/src/features/service-cases/components/__tests__/ServiceCaseListPanel.test.tsx: acd0b517f08a7dbd94b572a92b02186371760f0ec289987a371108515b943c26
+    experience/src/features/service-cases/hooks.ts: 84c472e657ba38b50725e7574b3c7a29a9a73d1d4bd2186a8d788f0a13026d15
+    experience/src/features/service-cases/index.ts: d791e59a872da9313936a260e012a7f2db5b054bf5bc8c398fd7a496084dcd04
+    experience/src/features/service-cases/types.ts: 747c28f2d5dd816354c4a39a3357d6ce676154df6c32d78aff955769d8e35f1f
+    experience/src/pages/ServiceCaseDetailPage.tsx: 25c07208ab306a714d08e503fd9c23d4e18f3b7a7fed3499bb7ee3b83b3f0d64
+    experience/src/pages/ServiceCasesPage.tsx: ac0eb4f75c1e62bda6ee696a139fa5ebfb4db26963f9924593821403e7a605cb
+    experience/src/features/submissions/components/StaleSubmissionNudgeCard.tsx: 6f60418a271d3d2fd08b1da8da871af6949ba76e4e1f346fa09384496a737619
+    experience/src/features/submissions/components/SubmissionCompletenessPanel.tsx: 4783241efbf4ebfbb6ed83052c7a6d7a8e5ede424849b4f2f77e02b2c50f1ddb
+    experience/src/features/submissions/components/SubmissionStatusBadge.tsx: dd48b0a082562dee4334d7f8f41b34acdaccdea6360b9654a2ed4ec43c0e9080
+    experience/src/features/submissions/components/SubmissionTimelineSection.tsx: 311c93cd160225c7f954b044369cc1e98810c0576aa5f709f16193490d2c75f0
+    experience/src/features/submissions/hooks/useAssignSubmission.ts: 6dfa9ac4836f180d4897f06a95c12fb642d34b319a04cf5c5aba6c18d5ca5c9e
+    experience/src/features/submissions/hooks/useCreateSubmission.ts: 81e67ba12730c61fc1a74fee073f8cac151a7d253dc023ba79b347a8b18bdc4c
+    experience/src/features/submissions/hooks/useReferenceData.ts: 71425b41fb9c68615b97fbfb8f5d9e412e14d12ad5438cb0c262bbc069a06edf
+    experience/src/features/submissions/hooks/useSubmission.ts: d3ef5536b6e58b7a666689de830138135e63ad13c3688e1fde4758ec60c38bab
+    experience/src/features/submissions/hooks/useSubmissionTimeline.ts: efc840e2f8ae907f4ff60e9935844ac71e09490c0c6f70b7a8c0af851a3c1dca
+    experience/src/features/submissions/hooks/useSubmissions.ts: c01799fd2b062121bf3a2fbb1ed69df70fa930f43e95630ef4e97c76bfc7c656
+    experience/src/features/submissions/hooks/useTransitionSubmission.ts: 80ae68c243d6049aa47ce6850934b0bf797367aa87383a1ee8b2a8039f6cf7d8
+    experience/src/features/submissions/hooks/useUpdateSubmission.ts: 98b294ccf23eaf1589272972fd9a10a84c4a388b379b096f0211fe0ff3c655ec
+    experience/src/features/submissions/index.ts: 09369095794f795bc579f563bda9aba54530dc2ac94d5cf76e5774100000c774
+    experience/src/features/submissions/lib/constants.ts: 3e5d71e62112a90766bbd763a860444429b4a43c8f2f74232d517d50f3c81f45
+    experience/src/features/submissions/lib/validation.ts: 6c8a999de5c5a70a67b7b412b82be4933b0812e545bde21b0dca189e3d08c896
+    experience/src/features/submissions/types.ts: d3e460ca916f984d78b57411fa90093afe42f226dd76f8932d53fb110b00abc7
+    experience/src/features/auth/ProtectedRoute.tsx: 216372965c129022ece3e35015b039b2f4d09d6b46073f38f0975b4bbfcfc5ed
+    experience/src/features/auth/authMode.ts: f6856adab420e064b42c98c6312de6728eb4757abd6ccc47f7d8670f18f1af12
+    experience/src/features/auth/index.ts: 804d1429a5ef372dca0f5704eaa2ca3e10e9c6c8d59125e73c80100b705c4ddd
+    experience/src/features/auth/tests/LoginPage.a11y.test.tsx: eda624d5f0e5ad12e21c4208183614bc914287c8ed1f0ef1a97fefda73c323f9
+    experience/src/features/auth/tests/ProtectedRoute.test.tsx: 65680d1bc76720fc2313d3996d21cd60c5b8a070ade2e7590e3102f92b535fe5
+    experience/src/features/auth/tests/authModeGuard.test.ts: 46fa50bb70ac2707d9d201a32a90ef820b4a80287fa5eac1b00679db391a494d
+    experience/src/features/auth/tests/useCurrentUser.test.tsx: dd77f3c8b61cdf250e0834d3cfe3035e2c1c6ca314fe0e4bff5fd8172b5eabc6
+    experience/src/features/auth/useCurrentUser.ts: 27f7685027c24bb2aaee6a311f120a05b11d4a5eee642d30bc21f55cbf8f13bd
+    experience/tests/visual/theme-smoke.spec.ts: 20073be0ac3ba5b35b15385288b2662cbfb7f6db368b83dd8a0f22352d4423fe
+    neuron/app/__init__.py: 7757b8140b41807fc97e53a056b014d4e623c3bd96df7285174d879ddb94c00a
+    neuron/app/actions.py: 148c3d7ab2c6ab90ab3017d796ece978ae7c621d2f763e2f4945509d49f33875
+    neuron/app/auth.py: e11f5b6645fbce13916f43dc332f678c82c1d64f6f51a1863b83673a3c35e284
+    neuron/app/bootstrap.py: a7411dd6773078783e69c3a2bdcf4e5880df4bf92d490659eb213662b7a4efc3
+    neuron/app/components.py: 1827c36e90a20ce332d9e1d22900e05de59ba95d4c29f06f67387e1915496e12
+    neuron/app/config.py: dab5bdc39615750946ed286dd8a5211f6c9ed0db6cec39d7b051db39ba5a3f50
+    neuron/app/engine_client.py: 41f579efc3bd5f7e013dc3f4e91e217a94d669b390df5dc43b6c3bfbe008c00b
+    neuron/app/envelope.py: ce3dcbad85b484e6c76f653d32f7bcec960a566b58f807003ef19025748964f9
+    neuron/app/errors.py: 2934e931c92a5468e9267c372b164ba66a24926054d809265b9559c736ee4f99
+    neuron/app/intent/__init__.py: 8dbbf7a2fec4c8826e3e75e592bd7adc0e946bfbafa4cc3d40a1fe63c5302332
+    neuron/app/intent/catalog.py: d5533b407356f4d54a98f9ecb5dc6fc5821c364b951290330b63f2bc2cade3b5
+    neuron/app/intent/contracts.py: d56011ed0d61e440daf78429d23951459364b3a218f63711d6316d5a7280cd67
+    neuron/app/intent/evaluate_cli.py: c2ca717841d337001afd3f76eaa5d1a11ce5f7d177986e279dbe762356709c73
+    neuron/app/intent/evaluation.py: f658be368f1d43d45c072416ec2bf524337210da85a4591b0a13e7aae27405bc
+    neuron/app/intent/preflight.py: 52ea26cb54f916d47f4dc451edb29cd8e72a8274596fa91d1a5660b7a2b4722c
+    neuron/app/intent/prompt_registry.py: f4bb73e086b020ec11dd8f92e978beb56acf5817758c3932a83f67921df67d79
+    neuron/app/intent/resolver.py: fe9d8b1950f2f0946437e10a41104ca5859378765d8a98803c6cd6bc9fd3f26a
+    neuron/app/intent/response_policy.py: 19018f224f5b8b6c2c45dbb1f1305ae611c6cddb9a1d295c61ef224c9c319ec6
+    neuron/app/intent/validation.py: bbb737712efdcaece38bed6b607ee4c38d683b190b310e90271d42c8df4da740
+    neuron/app/main.py: 36cd0096f65c47f0ae6b9272631371fd746e9e70e44e90fb465ceaf64899ad83
+    neuron/app/messages.py: ac7495d427bb1ec4cf097c4acbef77b9a603e1a6ab5e516cfe87e0358ab91545
+    neuron/app/models/__init__.py: d63bd8348562b7fe29efdc523a15c29c74bef194e22aa7830557213982e6d6ac
+    neuron/app/models/errors.py: 98a2d1c250979e55888a0395b0920bb94e226a1c28ff4868e7bfba5a70830ac4
+    neuron/app/models/mock_provider.py: e7b4d45fab40e2bec2e9d452d8c6ff415e93664315bed6db5f8d24562685b616
+    neuron/app/models/openai_compatible_provider.py: ca696c1f678a764528490821fa0155345e65bf4f2a387eb4ce5e3b89bb6c56e5
+    neuron/app/models/router.py: f9c15d4d9ba95c338352b6b9887f2e93b39431623c8525ad81dd470eff21edad
+    neuron/app/models/scripted_provider.py: 0f705d08444bc4df090e797bb1cd627f1a9ab2520aa20ff64d5b158f2864fe83
+    neuron/app/orchestration/__init__.py: f20d2f89cbd76af9cd5622586c6822c04454b0a8723bfa1fd7aa6d6b5ee941d9
+    neuron/app/orchestration/agent_card.py: e8aad7cc5ffa9b4d3ec1c5e1df20ee87a7b4c3af8d06d48b6694d88a38a3d088
+    neuron/app/orchestration/glance.py: 9a53a8ab09f5f6022acb96f75efb8a4e6bf6d4ccdb1ae8ef7f1450a4878f8e74
+    neuron/app/orchestration/head_executor.py: 6533daf9b3e638ca8a9e8ad19c21ad41e4ab5101d5f52ae8068b0a4029d647a1
+    neuron/app/orchestration/heads.py: 13ad99e01331e83e96caa8e182b6c12fe52d30b23c4c7e93d307fcfb9096f1d1
+    neuron/app/orchestration/plan.py: 1bc66659f7a231489726c517a71c6601eacbba18dec87061d9cf33244cad7025
+    neuron/app/orchestration/registries.py: e060e7d40bcd231da8a934ce8f7c0f9ea80b2cfb882244791bcdc2c7ea9ab814
+    neuron/app/orchestration/task_manager.py: 405610c0771ba5d2b4d00f4787fb10f405649924f12c243290ea9b0782e0dcfa
+    neuron/app/orchestration/zone_heads.py: 57831b8b9631b531e92dac9734bb6c458e679a31cf0763980b3520f0e7caa59d
+    neuron/app/outreach_drafter.py: 813374aac6cc5fdbe72706c1604aab06b68d57a8f6fd17980d036e62ba010bc4
+    neuron/app/persistence/__init__.py: 8367057a25f335b2230ce2bae7b7e5bc8ea9a75672b9c2939084c598828d7f7b
+    neuron/app/persistence/in_memory.py: 56be3143261d46d5f8af112186eeeea3133c41df102ca263d134b95159066a33
+    neuron/app/persistence/migrate.py: a3da621e16643e2cb161abe1b10b41d5995e9b26dc02c91f028bbf4d82c44122
+    neuron/app/persistence/models.py: a791455c6d5c85fc60afb3ba20a3069e10ee3d51de021ea23bdae58b47863811
+    neuron/app/persistence/postgres.py: d5d46189a954ae707fe0a1e0199a8b4a531999ae8be5f5c5e2f654d6c6be272f
+    neuron/app/persistence/repository.py: a63414ffedadcf3d7cb4b826d57bc225d0a7aa8b7e53902cba13ebb42bd5ea3b
+    neuron/app/runtime.py: b9b0a627b86c53ea06246ff4e8c8cd03302e8cf227a72a0fced4bef9512ced39
+    neuron/app/schemas.py: 3199c952d95f2b66c881cd0696ce2742d6f1e8b438ba02530154d7b181208c73
+    neuron/app/scope_guard.py: 096388aa118016a8d0560f02fb19d73cf006434adae65a52f0545c3f8814ef01
+    neuron/app/telemetry.py: 2d62c9d28102046aba23e539c6e1b3d3e664f3e10f386d2c250f86f6b12cd3bd
+    neuron/app/threads.py: 1f4d70bc90b159c1308b953841ca76fc21596e92f69879ffa1bc3b3eb4abe3b1
+    neuron/app/tools/__init__.py: dac2ab4b5395cd6a4f84a1dfe1034ef99d56ba5b528dd2bce4e7cdf5d2051881
+    neuron/app/tools/engine_tools.py: d156aea37b81b18237052bd06ae3c41355877f28397baeb6d9f9b40d22edaf42
+    neuron/crm_agents/__init__.py: e7c9d78925f60c9fec99be51f83d9cbb81d0197541129b12f3e898624ec693b1
+    neuron/tests/__init__.py: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    neuron/tests/_path.py: 3edb65acf70fa6f48950efc8a7c65043cbc8151ef737f69686f1cce8274de3af
+    neuron/tests/conftest.py: e9f138e4a924ac0fbb2b2090e0fc27323e53396c9f96c34ed9d2034961674279
+    neuron/tests/test_actions.py: 788980aadccbbf7ac3152a6b3819f40e1e03947aa8acf6a000494613e31ea854
+    neuron/tests/test_agent_cards.py: b9bc2ed7eedcc2d728dc7d64bc2d72dccacc7932ab8e44008f9652345e8e52a9
+    neuron/tests/test_auth.py: 3df0a31e9c1fbeba45f403b96eb29ce0436dc901e61f0ee5adb4a72f2f98efdb
+    neuron/tests/test_bootstrap.py: b340873d15a7d7f566ff6e3ea416fae9393ee703fb54e911bd4d716d6a67f59e
+    neuron/tests/test_broker_activity_head.py: 9acd0e6b63f7ec93a6f3289c866167dec83d0efc329a08f5901989a2162ffe45
+    neuron/tests/test_dispatcher_integration.py: 3e0d4c060c5e2a8a88f5a3b83ecbae6a4dd7277e55901c132ea43724739c8854
+    neuron/tests/test_engine_client.py: 769771bc886c005f1e360973ed7b07373cae6e01bda87c5a7698c6089c75b890
+    neuron/tests/test_envelope.py: 28e575bc0ac9efc31dad6bcc95bc9f611e08908e9e7a8d2d867fe49812257e32
+    neuron/tests/test_evaluation_and_rollout.py: 51ede41797fd4a3c76b6fe16cee4110913584fa5454938e5b20698504cf387e1
+    neuron/tests/test_glance.py: 1b2a79e824cefb98353d43427240934df82e43e67037a3873956a989a6803b1c
+    neuron/tests/test_head_executor.py: ebe09747bf996f9b105908a3365d9fdfdf65ace9bc89e448eb67caee90be38c0
+    neuron/tests/test_intent_catalog.py: 03865e396771698be7c573764bdce0313af2a55fa6255924d0c107c53d9a4d9f
+    neuron/tests/test_intent_resolver.py: 6e29b8bb67a857ce89d9f5228a2303ff7f47215a843365576e29e1a654c02e41
+    neuron/tests/test_intent_validation.py: 4fbcf690121021a20f0ab754ed0eb1a9797906795c8b0ae5456b0e6530ec48a9
+    neuron/tests/test_local_phi_live.py: cdf4cf5b2c5054b34d04e42d8f79d7c2a6d5a9d313de605711a349a6b7d2f0f0
+    neuron/tests/test_persistence.py: c4d1b3f698f7b7746c5af1d5966b863c470c42e41c88d2725269326029a6d8aa
+    neuron/tests/test_plan_validation.py: f0f455247390226dd376be3112fe7e120e5099140c958e6f296ef20771a44bee
+    neuron/tests/test_postgres_store.py: c8673ca27f27ac275aa6d3d5108e45b86a1e9ddb589e1df0a7ffd6bb05364915
+    neuron/tests/test_registries.py: c8c7fb67ec375ce818872449cd0188bac187fa5e448be83bee77d50fcd26e922
+    neuron/tests/test_renewals_head.py: 89e0b8561af75942a47c545926468254a4ae3c4b695d7626b990623256e7388a
+    neuron/tests/test_schema_drift.py: afafdb69cbf75f2455131db9168cbfa84a8b71fa916c9946881f813874aed1d6
+    neuron/tests/test_scope_guard.py: a9b26d47f9c73b8aba5009f20d4fcb3b494a3603056b343212ac4cba2f720132
+    neuron/tests/test_structured_provider.py: fa1cbf141e3ab3d5f1e7f55d6bd81426d1ea62647dad461fe0796f15e5d04f6b
+    neuron/tests/test_stub_zones.py: 3f606444327ecbc722438acf0c4b57e16180acfb8f1824ac90d9c408a5220c13
+    neuron/tests/test_task_manager.py: faaf7d5f7b83ce5aa9f3023fb5ed5b822d9b3d0fcb983d57072f5cbe3bde76e2
+    neuron/tests/test_telemetry.py: 4714b7f137164d108d1ae7fa73b4f3f1b82c3f8bee9f372cdef0ba7668b7345b
+    neuron/tests/test_threads_api.py: 8a7a8fc33961d5901dff56c95d88ee7bd977896521cb5c484de0f04eec988252
   by_language:
     python:
       files: 81
@@ -9,12 +855,12 @@ summary:
       cached: 81
     typescript:
       files: 328
-      parsed: 0
-      cached: 328
+      parsed: 328
+      cached: 0
     csharp:
       files: 432
-      parsed: 0
-      cached: 432
+      parsed: 432
+      cached: 0
   disambiguated_ids: 33
   compilation_roots_by_language:
     python: []
@@ -4406,11 +5252,11 @@ symbols:
   kind: class
   name: Program
   file: engine/src/Nebula.Api/Program.cs
-  line: 378
+  line: 379
   signature: public partial class Program
   visibility: public
   language: csharp
-  end_line: 378
+  end_line: 379
   callers: []
   callees: []
 - id: symbol:capability-admin-configuration-governance:published-operational-configuration-set-configuration.configure
@@ -14245,7 +15091,7 @@ symbols:
   signature: async function fillValid()
   visibility: local
   language: typescript
-  end_line: 40
+  end_line: 44
   callers: []
   callees: []
 - id: symbol:capability-broker-relationship-management:create-broker-page.create-broker-page
@@ -34993,11 +35839,9 @@ symbols:
   - symbol:capability-neuron-companion:action-dispatcher.draft-outreach
   - symbol:capability-neuron-companion:action-dispatcher.drill-renewal
   - symbol:capability-neuron-companion:action-dispatcher.mock-send
-  - symbol:capability-neuron-companion:glance-assembler.dispatch
   - symbol:capability-neuron-companion:head-executor.execute
   - symbol:capability-neuron-companion:message-dispatcher.record-guard-decision
   - symbol:capability-neuron-companion:message-dispatcher.record-resolution
-  - symbol:capability-neuron-companion:message-dispatcher.route-head
   - symbol:capability-neuron-companion:task-manager-test.test-begin-run-references-plan-and-card
   - symbol:capability-neuron-companion:task-manager-test.test-complete-run-binds-engine-ref-idempotently
   - symbol:capability-neuron-companion:task-manager-test.test-emit-provenance-records-metadata
@@ -35022,11 +35866,9 @@ symbols:
   - symbol:capability-neuron-companion:action-dispatcher.draft-outreach
   - symbol:capability-neuron-companion:action-dispatcher.drill-renewal
   - symbol:capability-neuron-companion:action-dispatcher.mock-send
-  - symbol:capability-neuron-companion:glance-assembler.dispatch
   - symbol:capability-neuron-companion:head-executor.execute
   - symbol:capability-neuron-companion:message-dispatcher.record-guard-decision
   - symbol:capability-neuron-companion:message-dispatcher.record-resolution
-  - symbol:capability-neuron-companion:message-dispatcher.route-head
   - symbol:capability-neuron-companion:task-manager-test.test-complete-run-binds-engine-ref-idempotently
   callees:
   - symbol:capability-neuron-companion:in-memory-neuron-repository.attach-engine-ref
@@ -35974,7 +36816,6 @@ symbols:
   - symbol:capability-neuron-companion:envelope.actions-part
   - symbol:capability-neuron-companion:evaluate-cli.format
   - symbol:capability-neuron-companion:evaluation.evaluate
-  - symbol:capability-neuron-companion:glance-assembler.dispatch
   - symbol:capability-neuron-companion:glance-assembler.emit-telemetry
   - symbol:capability-neuron-companion:glance-assembly-test.async-set-up
   - symbol:capability-neuron-companion:glance-assembly-test.test-emits-daily-active-telemetry
@@ -35993,12 +36834,10 @@ symbols:
   - symbol:capability-neuron-companion:intent-evaluator.run-case
   - symbol:capability-neuron-companion:local-phi-live-test.provider
   - symbol:capability-neuron-companion:main.create-app
-  - symbol:capability-neuron-companion:message-dispatcher.dispatch
+  - symbol:capability-neuron-companion:main.require-bearer
   - symbol:capability-neuron-companion:message-dispatcher.dispatch-deterministic
   - symbol:capability-neuron-companion:message-dispatcher.record-guard-decision
   - symbol:capability-neuron-companion:message-dispatcher.record-resolution
-  - symbol:capability-neuron-companion:message-dispatcher.route-head
-  - symbol:capability-neuron-companion:message-dispatcher.route-in-scope
   - symbol:capability-neuron-companion:migrate.main
   - symbol:capability-neuron-companion:mock-provider.fill-from-schema
   - symbol:capability-neuron-companion:mock-provider.value-for
@@ -36401,7 +37240,7 @@ symbols:
   language: python
   end_line: 37
   callers:
-  - symbol:capability-neuron-companion:main.create-app
+  - symbol:capability-neuron-companion:main.require-bearer
   - symbol:capability-neuron-companion:subject-from-token-test.test-falls-back-to-username
   - symbol:capability-neuron-companion:subject-from-token-test.test-opaque-token-is-stable-pseudonym
   - symbol:capability-neuron-companion:subject-from-token-test.test-reads-sub-claim
@@ -37954,11 +38793,11 @@ symbols:
   kind: function
   name: load_settings
   file: neuron/app/config.py
-  line: 57
+  line: 60
   signature: def load_settings()
   visibility: public
   language: python
-  end_line: 80
+  end_line: 84
   callers:
   - symbol:capability-neuron-companion:bootstrap-fail-fast-test.test-invalid-card-fails-fast
   - symbol:capability-neuron-companion:bootstrap-fail-fast-test.test-missing-plans-dir-fails-fast
@@ -37991,7 +38830,7 @@ symbols:
   signature: class Settings
   visibility: public
   language: python
-  end_line: 54
+  end_line: 57
   callers:
   - symbol:capability-neuron-companion:config.load-settings
   callees: []
@@ -38585,6 +39424,7 @@ symbols:
   - symbol:capability-neuron-companion:engine-client-test.test-server-error-becomes-upstream-unavailable
   - symbol:capability-neuron-companion:engine-client-test.test-timeout-becomes-upstream-unavailable
   - symbol:capability-neuron-companion:engine-tool-descriptor.invoke
+  - symbol:capability-neuron-companion:main.require-bearer
   callees:
   - symbol:capability-neuron-companion:engine-response.json
   - symbol:capability-neuron-companion:errors.upstream-auth-error
@@ -39091,11 +39931,11 @@ symbols:
   kind: class
   name: CardValidationError
   file: neuron/app/errors.py
-  line: 53
+  line: 55
   signature: class CardValidationError
   visibility: public
   language: python
-  end_line: 56
+  end_line: 58
   callers:
   - symbol:capability-neuron-companion:agent-card.from-dict
   - symbol:capability-neuron-companion:agent-card.load-cards
@@ -39105,11 +39945,11 @@ symbols:
   kind: class
   name: ConfigError
   file: neuron/app/errors.py
-  line: 42
+  line: 44
   signature: class ConfigError
   visibility: public
   language: python
-  end_line: 50
+  end_line: 52
   callers:
   - symbol:capability-neuron-companion:agent-registry.register
   - symbol:capability-neuron-companion:bootstrap.build-model-router
@@ -39126,11 +39966,11 @@ symbols:
   kind: class
   name: InvalidThreadTitleError
   file: neuron/app/errors.py
-  line: 110
+  line: 112
   signature: class InvalidThreadTitleError
   visibility: public
   language: python
-  end_line: 114
+  end_line: 116
   callers:
   - symbol:capability-neuron-companion:in-memory.validate-title
   callees: []
@@ -39143,7 +39983,7 @@ symbols:
   signature: class NeuronError
   visibility: public
   language: python
-  end_line: 36
+  end_line: 38
   callers:
   - symbol:capability-neuron-companion:in-memory-neuron-repository.attach-engine-ref
   - symbol:capability-neuron-companion:postgres-neuron-repository.attach-engine-ref
@@ -39154,11 +39994,11 @@ symbols:
   kind: class
   name: PersistenceUnavailableError
   file: neuron/app/errors.py
-  line: 117
+  line: 119
   signature: class PersistenceUnavailableError
   visibility: public
   language: python
-  end_line: 126
+  end_line: 128
   callers:
   - symbol:capability-neuron-companion:assistant-persistence-failure-test.dispatch-with-failing-assistant-write
   - symbol:capability-neuron-companion:persist-first-test.test-persistence-failure-stops-before-the-model-and-the-engine
@@ -39179,11 +40019,11 @@ symbols:
   kind: class
   name: PlanValidationError
   file: neuron/app/errors.py
-  line: 59
+  line: 61
   signature: class PlanValidationError
   visibility: public
   language: python
-  end_line: 62
+  end_line: 64
   callers:
   - symbol:capability-neuron-companion:plan.load-plans
   - symbol:capability-neuron-companion:plan.validate-plan
@@ -39308,11 +40148,11 @@ symbols:
   kind: class
   name: ScopeViolationError
   file: neuron/app/errors.py
-  line: 129
+  line: 131
   signature: class ScopeViolationError
   visibility: public
   language: python
-  end_line: 137
+  end_line: 139
   callers: []
   callees: []
 - id: symbol:capability-neuron-companion:errors.thread-not-visible-error
@@ -39320,11 +40160,11 @@ symbols:
   kind: class
   name: ThreadNotVisibleError
   file: neuron/app/errors.py
-  line: 97
+  line: 99
   signature: class ThreadNotVisibleError
   visibility: public
   language: python
-  end_line: 107
+  end_line: 109
   callers:
   - symbol:capability-neuron-companion:in-memory-neuron-repository.add-message
   - symbol:capability-neuron-companion:in-memory-neuron-repository.delete-thread
@@ -39339,11 +40179,11 @@ symbols:
   kind: class
   name: UnknownActionError
   file: neuron/app/errors.py
-  line: 74
+  line: 76
   signature: class UnknownActionError
   visibility: public
   language: python
-  end_line: 78
+  end_line: 80
   callers:
   - symbol:capability-neuron-companion:action-dispatcher.dispatch
   - symbol:capability-neuron-companion:action-dispatcher.draft-outreach
@@ -39356,11 +40196,11 @@ symbols:
   kind: class
   name: UnknownReferenceError
   file: neuron/app/errors.py
-  line: 65
+  line: 67
   signature: class UnknownReferenceError
   visibility: public
   language: python
-  end_line: 68
+  end_line: 70
   callers:
   - symbol:capability-neuron-companion:plan.validate-plan
   callees: []
@@ -39369,11 +40209,11 @@ symbols:
   kind: class
   name: UpstreamAuthError
   file: neuron/app/errors.py
-  line: 88
+  line: 90
   signature: class UpstreamAuthError
   visibility: public
   language: python
-  end_line: 94
+  end_line: 96
   callers:
   - symbol:capability-neuron-companion:engine-client.call
   - symbol:capability-neuron-companion:head-executor-test.test-403-is-rejected-without-data-and-401-reaches-auth-boundary
@@ -39383,11 +40223,11 @@ symbols:
   kind: class
   name: UpstreamUnavailableError
   file: neuron/app/errors.py
-  line: 81
+  line: 83
   signature: class UpstreamUnavailableError
   visibility: public
   language: python
-  end_line: 85
+  end_line: 87
   callers:
   - symbol:capability-neuron-companion:broker-activity-zone-head-test.test-engine-error-propagates-to-shared-isolation-boundary
   - symbol:capability-neuron-companion:engine-client.call
@@ -41906,7 +42746,6 @@ symbols:
   callers:
   - symbol:capability-neuron-companion:catalog-cross-check-test.test-valid-catalog-loads
   - symbol:capability-neuron-companion:intent-catalog.describe-for-prompt
-  - symbol:capability-neuron-companion:shipped-catalog-test.test-only-renewals-is-active-today
   - symbol:capability-neuron-companion:shipped-catalog-test.test-only-shipped-specialists-are-active-today
   callees: []
 - id: symbol:capability-neuron-companion:intent-catalog.describe-for-prompt
@@ -42901,27 +43740,41 @@ symbols:
   - symbol:capability-neuron-companion:model-router.complete-structured
   - symbol:capability-neuron-companion:open-ai-compatible-provider.complete-structured
   - symbol:capability-neuron-companion:scripted-provider.complete-structured
+- id: symbol:capability-neuron-companion:main.authenticated-subject
+  node: capability:neuron-companion
+  kind: function
+  name: authenticated_subject
+  file: neuron/app/main.py
+  line: 82
+  signature: 'def authenticated_subject(request: Request)'
+  visibility: public
+  language: python
+  end_line: 86
+  callers:
+  - symbol:capability-neuron-companion:main.create-app
+  callees:
+  - symbol:capability-neuron-companion:main.unauthorized
 - id: symbol:capability-neuron-companion:main.create-app
   node: capability:neuron-companion
   kind: function
   name: create_app
   file: neuron/app/main.py
-  line: 57
+  line: 89
   signature: def create_app()
   visibility: public
   language: python
-  end_line: 216
+  end_line: 252
   callers:
   - symbol:capability-neuron-companion:thread-http-surface-test.set-up-class
   callees:
   - symbol:capability-neuron-companion:action-dispatcher.dispatch
   - symbol:capability-neuron-companion:actions.action-dispatcher
   - symbol:capability-neuron-companion:agent-registry.get
-  - symbol:capability-neuron-companion:auth.subject-from-token
   - symbol:capability-neuron-companion:bootstrap.build-runtime
   - symbol:capability-neuron-companion:engine-response.json
   - symbol:capability-neuron-companion:glance-assembler.assemble
   - symbol:capability-neuron-companion:glance.glance-assembler
+  - symbol:capability-neuron-companion:main.authenticated-subject
   - symbol:capability-neuron-companion:main.problem
   - symbol:capability-neuron-companion:message-dispatcher.dispatch
   - symbol:capability-neuron-companion:messages.message-dispatcher
@@ -42949,7 +43802,7 @@ symbols:
     str | None=None)'
   visibility: private
   language: python
-  end_line: 39
+  end_line: 41
   callers:
   - symbol:capability-neuron-companion:main.create-app
   callees: []
@@ -42958,25 +43811,31 @@ symbols:
   kind: function
   name: require_bearer
   file: neuron/app/main.py
-  line: 50
-  signature: 'async def require_bearer(authorization: str | None=Header(default=None))'
+  line: 52
+  signature: 'async def require_bearer(request: Request, authorization: str | None=Header(default=None))'
   visibility: public
   language: python
-  end_line: 54
+  end_line: 79
   callers: []
   callees:
+  - symbol:capability-neuron-companion:agent-registry.get
+  - symbol:capability-neuron-companion:auth.subject-from-token
+  - symbol:capability-neuron-companion:engine-client.call
   - symbol:capability-neuron-companion:main.unauthorized
+  - symbol:capability-neuron-companion:thread-service.get
+  - symbol:capability-neuron-companion:tool-registry.get
 - id: symbol:capability-neuron-companion:main.unauthorized
   node: capability:neuron-companion
   kind: class
   name: _Unauthorized
   file: neuron/app/main.py
-  line: 42
+  line: 44
   signature: class _Unauthorized
   visibility: private
   language: python
-  end_line: 47
+  end_line: 49
   callers:
+  - symbol:capability-neuron-companion:main.authenticated-subject
   - symbol:capability-neuron-companion:main.require-bearer
   callees: []
 - id: symbol:capability-neuron-companion:marker-test.test-every-marker-redirects-with-status-200
@@ -44097,7 +44956,6 @@ symbols:
   end_line: 187
   callers:
   - symbol:capability-neuron-companion:neuron-runtime.health-snapshot
-  - symbol:capability-neuron-companion:tool-registry-test.test-five-engine-tools-registered
   - symbol:capability-neuron-companion:tool-registry-test.test-six-engine-tools-registered
   callees: []
 - id: symbol:capability-neuron-companion:model-router.provider
@@ -44299,7 +45157,7 @@ symbols:
   visibility: public
   language: python
   container: NeuronError
-  end_line: 36
+  end_line: 38
   callers: []
   callees: []
 - id: symbol:capability-neuron-companion:neuron-repository.add-message
@@ -54162,7 +55020,6 @@ symbols:
   - symbol:capability-neuron-companion:envelope.actions-part
   - symbol:capability-neuron-companion:evaluate-cli.format
   - symbol:capability-neuron-companion:evaluation.evaluate
-  - symbol:capability-neuron-companion:glance-assembler.dispatch
   - symbol:capability-neuron-companion:glance-assembler.emit-telemetry
   - symbol:capability-neuron-companion:glance-assembly-test.async-set-up
   - symbol:capability-neuron-companion:glance-assembly-test.test-emits-daily-active-telemetry
@@ -54181,10 +55038,10 @@ symbols:
   - symbol:capability-neuron-companion:intent-evaluator.run-case
   - symbol:capability-neuron-companion:local-phi-live-test.provider
   - symbol:capability-neuron-companion:main.create-app
+  - symbol:capability-neuron-companion:main.require-bearer
   - symbol:capability-neuron-companion:message-dispatcher.dispatch-deterministic
   - symbol:capability-neuron-companion:message-dispatcher.record-guard-decision
   - symbol:capability-neuron-companion:message-dispatcher.record-resolution
-  - symbol:capability-neuron-companion:message-dispatcher.route-head
   - symbol:capability-neuron-companion:migrate.main
   - symbol:capability-neuron-companion:mock-provider.fill-from-schema
   - symbol:capability-neuron-companion:mock-provider.value-for
@@ -54583,7 +55440,6 @@ symbols:
   - symbol:capability-neuron-companion:envelope.actions-part
   - symbol:capability-neuron-companion:evaluate-cli.format
   - symbol:capability-neuron-companion:evaluation.evaluate
-  - symbol:capability-neuron-companion:glance-assembler.dispatch
   - symbol:capability-neuron-companion:glance-assembler.emit-telemetry
   - symbol:capability-neuron-companion:glance-assembly-test.async-set-up
   - symbol:capability-neuron-companion:glance-assembly-test.test-emits-daily-active-telemetry
@@ -54602,12 +55458,10 @@ symbols:
   - symbol:capability-neuron-companion:intent-evaluator.run-case
   - symbol:capability-neuron-companion:local-phi-live-test.provider
   - symbol:capability-neuron-companion:main.create-app
-  - symbol:capability-neuron-companion:message-dispatcher.dispatch
+  - symbol:capability-neuron-companion:main.require-bearer
   - symbol:capability-neuron-companion:message-dispatcher.dispatch-deterministic
   - symbol:capability-neuron-companion:message-dispatcher.record-guard-decision
   - symbol:capability-neuron-companion:message-dispatcher.record-resolution
-  - symbol:capability-neuron-companion:message-dispatcher.route-head
-  - symbol:capability-neuron-companion:message-dispatcher.route-in-scope
   - symbol:capability-neuron-companion:migrate.main
   - symbol:capability-neuron-companion:mock-provider.fill-from-schema
   - symbol:capability-neuron-companion:mock-provider.value-for
@@ -54686,7 +55540,6 @@ symbols:
   end_line: 84
   callers:
   - symbol:capability-neuron-companion:neuron-runtime.health-snapshot
-  - symbol:capability-neuron-companion:tool-registry-test.test-five-engine-tools-registered
   - symbol:capability-neuron-companion:tool-registry-test.test-six-engine-tools-registered
   callees: []
 - id: symbol:capability-neuron-companion:tool-registry.register
@@ -54739,12 +55592,12 @@ symbols:
   kind: method
   name: __init__
   file: neuron/app/main.py
-  line: 46
+  line: 48
   signature: def __init__(self)
   visibility: private
   language: python
   container: _Unauthorized
-  end_line: 47
+  end_line: 49
   callers:
   - symbol:capability-neuron-companion:neuron-error.init
   - symbol:capability-neuron-companion:upstream-auth-error.init
@@ -54794,12 +55647,12 @@ symbols:
   kind: method
   name: __init__
   file: neuron/app/errors.py
-  line: 91
+  line: 93
   signature: 'def __init__(self, status: int, detail: str | None=None)'
   visibility: private
   language: python
   container: UpstreamAuthError
-  end_line: 94
+  end_line: 96
   callers:
   - symbol:capability-neuron-companion:neuron-error.init
   - symbol:capability-neuron-companion:unauthorized.init

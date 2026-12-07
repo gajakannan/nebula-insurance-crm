@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { render, screen, act, fireEvent } from '@testing-library/react'
+import { render, screen, act, fireEvent, waitFor } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import {
   DirtyFormRegistryProvider,
@@ -33,6 +33,10 @@ const existingContact: ContactDto = {
 } as ContactDto
 
 async function fillValid() {
+  // Modal moves initial focus in a requestAnimationFrame. On a slow runner that
+  // frame can land after userEvent has clicked into the first field and steal
+  // every keystroke, so wait for the dialog to take focus before typing.
+  await waitFor(() => expect(screen.getByRole('dialog').contains(document.activeElement)).toBe(true))
   // Required fields render a "*" in the label, so match by regex.
   await userEvent.type(screen.getByLabelText(/Full Name/), 'Jane Doe')
   await userEvent.type(screen.getByLabelText(/Email/), 'jane@example.com')
