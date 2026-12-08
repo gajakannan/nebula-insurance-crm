@@ -10,9 +10,7 @@ permissions:
 
 jobs:
   frontend:
-    # Playwright 1.58 cannot install Chromium on ubuntu-latest (now 26.04).
-    # Move this together with a Playwright upgrade and re-baselined visuals.
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     timeout-minutes: 30
     defaults:
       run:
@@ -78,6 +76,15 @@ jobs:
       - run: python -m unittest discover -s scripts/validation/tests -p 'test_*.py'
       - run: python3 scripts/check-policy-parity.py
       - run: python3 scripts/kg/validate.py
+      # Bound code changed without regenerating the symbol index leaves bounded KG
+      # routing `stale`. Feature/build/integrate runs regenerate it; this catches
+      # hand edits and other changes made outside those runs. Hash-only: no toolchains.
+      - name: KG symbol index is fresh
+        run: |
+          python3 scripts/kg/validate.py --check-symbols || {
+            echo "::error::KG symbol index is stale for the changed code. Fix locally (needs .NET 10 and Node 22+): python3 scripts/kg/validate.py --regenerate-symbols --check-symbols && python3 scripts/kg/validate.py --write-coverage-report, then commit planning-mds/knowledge-graph/."
+            exit 1
+          }
       - run: python3 planning-mds/testing/validate-nebula-api-contract.py planning-mds/api/nebula-api.yaml
       # frontend_quality needs the coverage and Playwright artifacts that only the
       # frontend job produces; that job validates the evidence against this checkout.

@@ -65,4 +65,34 @@ describe('Modal', () => {
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument()
     expect(document.body.style.overflow).toBe('')
   })
+
+  it('keeps focus on a field the user entered before the deferred initial focus runs', async () => {
+    // Initial focus is deferred to an animation frame. On a slow machine that frame
+    // can land after the user (or a test) has already clicked into a field; it must
+    // not move focus to the close button, where the next space would close the dialog.
+    const frames: FrameRequestCallback[] = []
+    const raf = vi.spyOn(window, 'requestAnimationFrame').mockImplementation((cb) => {
+      frames.push(cb)
+      return frames.length
+    })
+    const user = userEvent.setup()
+    const onClose = vi.fn()
+
+    render(
+      <Modal open onClose={onClose} title="Move submission">
+        <label htmlFor="reason">Note or reason</label>
+        <textarea id="reason" />
+      </Modal>,
+    )
+
+    const reason = screen.getByLabelText('Note or reason')
+    await user.click(reason)
+    frames.splice(0).forEach((cb) => cb(0))
+    await user.keyboard('Ready for review')
+
+    expect(reason).toHaveFocus()
+    expect(reason).toHaveValue('Ready for review')
+    expect(onClose).not.toHaveBeenCalled()
+    raf.mockRestore()
+  })
 })

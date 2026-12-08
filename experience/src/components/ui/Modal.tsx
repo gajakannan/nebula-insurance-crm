@@ -79,6 +79,10 @@ export function Modal({ open, onClose, title, description, children, className }
     document.addEventListener('keydown', handleKeyDown);
     document.body.style.overflow = 'hidden';
     requestAnimationFrame(() => {
+      // The user may already have moved into the dialog (clicked a field) before
+      // this frame ran; keep their focus rather than jumping to the close button,
+      // where the next space keystroke would close the dialog.
+      if (contentRef.current?.contains(document.activeElement)) return;
       const focusable = getFocusable();
       if (focusable.length > 0) {
         focusable[0].focus();

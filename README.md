@@ -94,6 +94,7 @@ The individual product gates are:
 
 ```bash
 python3 scripts/kg/validate.py                             # knowledge_graph_sync
+python3 scripts/kg/validate.py --check-symbols             # symbol index fresh for changed code (CI-enforced)
 python3 planning-mds/testing/validate-nebula-api-contract.py planning-mds/api/nebula-api.yaml   # solution_contract
 python3 planning-mds/testing/validate-frontend-quality-gate.py                                  # frontend_quality
 ```
