@@ -2,7 +2,7 @@
 
 CRM opts into the product-owned instruction and check contract through
 `.nebula-project.yaml`. The framework pin is
-`c218bf1776f509a30f71967a1ee79879caa9a000`; the workflow pin and
+`a86b389470a811bc99526183e447e8c230e8f3af`; the workflow pin and
 `planning-mds/BLUEPRINT.md` binding must advance together.
 
 The declared `evidence-durability` check runs at the framework's supported
@@ -30,3 +30,16 @@ cd ../nebula-agents
 python3 agents/scripts/project_context.py \
   --product-root ../nebula-insurance-crm --action plan-review
 ```
+
+## KG tooling adoption and maintenance
+
+F0010 reliable extraction and bounded routing were adopted on 2026-12-07 in
+commit `792c948` (PR #78), using the framework pin above. The product-owned
+`scripts/kg/` copy retains CRM tracker formatting, finance roles and product fixtures.
+Generated symbol, coverage and extraction outputs were refreshed during adoption.
+Routing remains opt-in (`--view routing`); adoption did not merge the authored and
+generated directories or establish complete semantic coverage.
+
+The [development graph guide](../planning-mds/knowledge-graph/README.md) describes
+source ownership and regeneration. The [2026-12-11 maintenance record](../planning-mds/operations/evidence/kg-maintenance-2026-12-11/README.md)
+tracks the subsequent as-built binding and F0037 mapping repairs.

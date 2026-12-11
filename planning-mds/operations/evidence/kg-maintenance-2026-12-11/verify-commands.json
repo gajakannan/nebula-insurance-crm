@@ -1,0 +1,41 @@
+[
+  {
+    "command": [
+      "python3",
+      "scripts/kg/shard_validate.py"
+    ],
+    "cwd": "/home/gajap/uSandbox/repos/nebula/nebula-insurance-crm",
+    "started_at": "2026-12-11T16:27:35.079556+00:00",
+    "exit_code": 0,
+    "log": "verify-1.log",
+    "sha256": "adb5788dff7c78f59a0729f36d670824230294e8c8534aa2d22b7abd8b6f8293"
+  },
+  {
+    "command": [
+      "python3",
+      "scripts/kg/validate.py",
+      "--check-reproducible"
+    ],
+    "cwd": "/home/gajap/uSandbox/repos/nebula/nebula-insurance-crm",
+    "started_at": "2026-12-11T16:27:35.610484+00:00",
+    "exit_code": 0,
+    "log": "verify-2.log",
+    "sha256": "f60033996a3767bfbed1953bf79b465164d3a87479b1a2d4a937b319870ff228"
+  },
+  {
+    "command": [
+      "python3",
+      "scripts/kg/validate.py",
+      "--check-symbols",
+      "--check-decisions",
+      "--check-drift",
+      "--orphans-as-errors",
+      "--coverage-gaps-as-errors"
+    ],
+    "cwd": "/home/gajap/uSandbox/repos/nebula/nebula-insurance-crm",
+    "started_at": "2026-12-11T16:27:37.546720+00:00",
+    "exit_code": 0,
+    "log": "verify-3.log",
+    "sha256": "1bfc4c2b0eedf3ede47eba9223c4af87f20671db2bd34ae54830d90f4af1f83c"
+  }
+]

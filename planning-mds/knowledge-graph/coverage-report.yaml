@@ -1,15 +1,15 @@
 version: 0
 summary:
-  canonical_nodes: 816
-  features_mapped: 38
-  stories_mapped: 193
-  features_excluded: 3
+  canonical_nodes: 821
+  features_mapped: 39
+  stories_mapped: 199
+  features_excluded: 2
   features_uncovered: 0
-  code_bindings: 225
-  symbol_count: 6256
-  bound_symbol_count: 6256
-  decision_count: 8
-  why_count: 8
+  code_bindings: 237
+  symbol_count: 6671
+  bound_symbol_count: 6671
+  decision_count: 9
+  why_count: 9
 coverage:
   mapped_feature_ids:
   - feature:F0001
@@ -46,6 +46,7 @@ coverage:
   - feature:F0034
   - feature:F0035
   - feature:F0036
+  - feature:F0037
   - feature:F0038
   - feature:F0039
   - feature:F0040
@@ -57,11 +58,6 @@ coverage:
   - id: feature:F0031
     path: planning-mds/features/F0031-data-import-deduplication-and-go-live-migration
     reason: Planned feature folder exists but ontology mapping backfill has not started.
-  - id: feature:F0037
-    path: planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups
-    reason: Delivered and archived via PR 56; full ontology mapping backfill has not
-      started, so the feature stays coverage-excluded until a follow-up plan run maps
-      its as-built code.
   uncovered_feature_paths: []
   mapped_story_ids:
   - story:F0001-S0001
@@ -238,6 +234,12 @@ coverage:
   - story:F0034-S0005
   - story:F0034-S0006
   - story:F0034-S0007
+  - story:F0037-S0001
+  - story:F0037-S0002
+  - story:F0037-S0003
+  - story:F0037-S0004
+  - story:F0037-S0005
+  - story:F0037-S0006
   - story:F0038-S0001
   - story:F0038-S0002
   - story:F0038-S0003
@@ -277,7 +279,7 @@ freshness:
       source_count: 1
       last_modified: '2026-09-03'
       source_hash: 6e9aed266216083d
-      hotspot_rank: 95
+      hotspot_rank: 97
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -311,7 +313,7 @@ freshness:
       - planning-mds/architecture/data-model.md
       - planning-mds/domain/glossary.md
       source_count: 2
-      last_modified: '2026-12-07'
+      last_modified: '2026-12-08'
       source_hash: 2164790964b4b55b
       hotspot_rank: 6
       hotspot_score: 0.24
@@ -337,6 +339,11 @@ freshness:
       source_count: 1
       last_modified: '2026-08-03'
       source_hash: 6e9aed266216083d
+      hotspot_rank: 218
+      hotspot_score: 0.0
+      primary_owner: gajapathi.kannan@live.com
+      primary_owner_pct: 100
+      bus_factor_flag: true
     entity:carrier-appetite-note:
       source_paths:
       - planning-mds/features/archive/F0028-carrier-and-market-relationship-management/ARCHITECTURE.md
@@ -408,7 +415,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-07'
       source_hash: 2c05957cae8ba146
-      hotspot_rank: 11
+      hotspot_rank: 12
       hotspot_score: 0.18
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 62
@@ -498,7 +505,7 @@ freshness:
       source_count: 2
       last_modified: '2026-07-03'
       source_hash: 0b240ddaa2c09f18
-      hotspot_rank: 101
+      hotspot_rank: 103
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 97
@@ -555,7 +562,7 @@ freshness:
       source_count: 2
       last_modified: '2026-08-03'
       source_hash: 2164790964b4b55b
-      hotspot_rank: 198
+      hotspot_rank: 204
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -740,7 +747,7 @@ freshness:
       source_count: 4
       last_modified: '2026-09-07'
       source_hash: 7442462025c7d9a7
-      hotspot_rank: 26
+      hotspot_rank: 27
       hotspot_score: 0.05
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 78
@@ -753,7 +760,7 @@ freshness:
       source_count: 3
       last_modified: '2026-08-03'
       source_hash: 578f7162f8fa93b8
-      hotspot_rank: 134
+      hotspot_rank: 136
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 70
@@ -917,7 +924,7 @@ freshness:
       source_count: 2
       last_modified: '2026-08-03'
       source_hash: 0c8e9b4ef0603dcf
-      hotspot_rank: 88
+      hotspot_rank: 89
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -1030,7 +1037,7 @@ freshness:
       source_count: 5
       last_modified: '2026-09-01'
       source_hash: 418d36aeda6a8f47
-      hotspot_rank: 147
+      hotspot_rank: 149
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 99
@@ -1059,7 +1066,7 @@ freshness:
       source_count: 3
       last_modified: '2026-07-03'
       source_hash: 27257b51601ae5a0
-      hotspot_rank: 117
+      hotspot_rank: 119
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 97
@@ -1084,7 +1091,7 @@ freshness:
       source_count: 5
       last_modified: '2026-09-07'
       source_hash: 3efd6a48a7861a9b
-      hotspot_rank: 112
+      hotspot_rank: 114
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -1106,7 +1113,7 @@ freshness:
       source_count: 5
       last_modified: '2026-09-07'
       source_hash: 7c3cb4e9dd1013cb
-      hotspot_rank: 27
+      hotspot_rank: 28
       hotspot_score: 0.05
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -1151,8 +1158,8 @@ freshness:
       source_count: 3
       last_modified: '2026-09-07'
       source_hash: 7ebbc707ad873ef7
-      hotspot_rank: 85
-      hotspot_score: 0.01
+      hotspot_rank: 82
+      hotspot_score: 0.02
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 82
       bus_factor_flag: true
@@ -1193,19 +1200,19 @@ freshness:
       source_count: 7
       last_modified: '2026-09-07'
       source_hash: 654a873d6bf67065
-      hotspot_rank: 30
-      hotspot_score: 0.04
+      hotspot_rank: 26
+      hotspot_score: 0.06
       primary_owner: gajapathi.kannan@live.com
-      primary_owner_pct: 74
+      primary_owner_pct: 72
       bus_factor_flag: false
     capability:broker-relationship-management:
       source_paths:
       - planning-mds/features/archive/F0002-broker-relationship-management/README.md
       source_count: 1
-      last_modified: '2026-12-07'
+      last_modified: '2026-12-08'
       source_hash: 33cb96f38d7cd9f5
       hotspot_rank: 13
-      hotspot_score: 0.13
+      hotspot_score: 0.14
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 82
       bus_factor_flag: true
@@ -1224,6 +1231,11 @@ freshness:
       source_count: 3
       last_modified: '2026-09-01'
       source_hash: 07ce12b9706901bd
+      hotspot_rank: 190
+      hotspot_score: 0.0
+      primary_owner: wallstreet289@Wallstreet289s-MacBook-Pro.local
+      primary_owner_pct: 100
+      bus_factor_flag: true
     capability:claims-principal-normalization:
       source_paths:
       - planning-mds/architecture/SOLUTION-PATTERNS.md
@@ -1301,6 +1313,18 @@ freshness:
       source_count: 2
       last_modified: '2026-06-15'
       source_hash: 87809b9f74d1e994
+    capability:distribution-access-scoping:
+      source_paths:
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-END-TO-END-REFERENCE.md
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/PRD.md
+      source_count: 2
+      last_modified: '2026-07-11'
+      source_hash: 439c51395b3f8017
+      hotspot_rank: 80
+      hotspot_score: 0.02
+      primary_owner: gajapathi.kannan@live.com
+      primary_owner_pct: 80
+      bus_factor_flag: false
     capability:distribution-hierarchy-management:
       source_paths:
       - planning-mds/architecture/decisions/ADR-026-broker-mga-hierarchy-producer-ownership-and-territory.md
@@ -1308,6 +1332,23 @@ freshness:
       source_count: 2
       last_modified: '2026-08-03'
       source_hash: fab0e5198e6b421f
+      hotspot_rank: 161
+      hotspot_score: 0.0
+      primary_owner: gajapathi.kannan@live.com
+      primary_owner_pct: 95
+      bus_factor_flag: true
+    capability:distribution-rollup-reporting:
+      source_paths:
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-END-TO-END-REFERENCE.md
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/PRD.md
+      source_count: 2
+      last_modified: '2026-07-11'
+      source_hash: 439c51395b3f8017
+      hotspot_rank: 94
+      hotspot_score: 0.01
+      primary_owner: gajapathi.kannan@live.com
+      primary_owner_pct: 100
+      bus_factor_flag: true
     capability:document-classification:
       source_paths:
       - planning-mds/features/archive/F0020-document-management-and-acord-intake/F0020-S0009-classification-based-access-control.md
@@ -1389,8 +1430,13 @@ freshness:
       - planning-mds/architecture/TESTING-STRATEGY.md
       - planning-mds/features/archive/F0015-frontend-quality-gates-and-test-infrastructure/README.md
       source_count: 2
-      last_modified: '2026-06-15'
+      last_modified: '2026-07-03'
       source_hash: 8047f6d487552583
+      hotspot_rank: 217
+      hotspot_score: 0.0
+      primary_owner: gajapathi.kannan@live.com
+      primary_owner_pct: 90
+      bus_factor_flag: true
     capability:global-search:
       source_paths:
       - planning-mds/architecture/decisions/ADR-014-search-index-and-saved-view-architecture.md
@@ -1400,7 +1446,7 @@ freshness:
       source_count: 4
       last_modified: '2026-08-31'
       source_hash: 9062fea97766adb3
-      hotspot_rank: 28
+      hotspot_rank: 29
       hotspot_score: 0.05
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 80
@@ -1462,7 +1508,7 @@ freshness:
       source_count: 4
       last_modified: '2026-09-03'
       source_hash: cf427fc597ee5710
-      hotspot_rank: 126
+      hotspot_rank: 128
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -1475,7 +1521,7 @@ freshness:
       source_count: 3
       last_modified: '2026-08-03'
       source_hash: c024a0bf5b274170
-      hotspot_rank: 105
+      hotspot_rank: 107
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -1489,7 +1535,7 @@ freshness:
       source_count: 4
       last_modified: '2026-09-03'
       source_hash: e91eeb80a5bb44d1
-      hotspot_rank: 131
+      hotspot_rank: 133
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -1512,7 +1558,7 @@ freshness:
       source_count: 6
       last_modified: '2026-09-03'
       source_hash: b529e6fd51deacfc
-      hotspot_rank: 86
+      hotspot_rank: 87
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -1524,7 +1570,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-03'
       source_hash: bede08589ecc41f5
-      hotspot_rank: 127
+      hotspot_rank: 129
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -1537,7 +1583,7 @@ freshness:
       source_count: 3
       last_modified: '2026-09-03'
       source_hash: e56fb6230740c9ff
-      hotspot_rank: 109
+      hotspot_rank: 111
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -1563,7 +1609,7 @@ freshness:
       source_count: 3
       last_modified: '2026-08-03'
       source_hash: a2d6ab4662d7eeba
-      hotspot_rank: 111
+      hotspot_rank: 113
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -1592,7 +1638,7 @@ freshness:
       source_count: 4
       last_modified: '2026-07-26'
       source_hash: d9fe53f98fa9cd7b
-      hotspot_rank: 137
+      hotspot_rank: 139
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -1606,7 +1652,7 @@ freshness:
       source_count: 4
       last_modified: '2026-09-03'
       source_hash: 7be5ebfd3c58cd92
-      hotspot_rank: 87
+      hotspot_rank: 88
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -1618,7 +1664,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-03'
       source_hash: 065b517672e43e66
-      hotspot_rank: 152
+      hotspot_rank: 155
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -1630,7 +1676,7 @@ freshness:
       source_count: 2
       last_modified: '2026-08-03'
       source_hash: 929c86cf30959f2b
-      hotspot_rank: 113
+      hotspot_rank: 115
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -1643,7 +1689,7 @@ freshness:
       source_count: 3
       last_modified: '2026-09-07'
       source_hash: c7e53f81526d6013
-      hotspot_rank: 154
+      hotspot_rank: 157
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -1658,7 +1704,7 @@ freshness:
       source_count: 5
       last_modified: '2026-09-03'
       source_hash: 9792841152128f6f
-      hotspot_rank: 133
+      hotspot_rank: 135
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -1694,10 +1740,10 @@ freshness:
       source_count: 4
       last_modified: '2026-09-07'
       source_hash: 8200da28406bd527
-      hotspot_rank: 12
-      hotspot_score: 0.15
+      hotspot_rank: 11
+      hotspot_score: 0.19
       primary_owner: gajapathi.kannan@live.com
-      primary_owner_pct: 69
+      primary_owner_pct: 65
       bus_factor_flag: false
     capability:outbound-document-generation:
       source_paths:
@@ -1726,6 +1772,11 @@ freshness:
       source_count: 2
       last_modified: '2026-08-03'
       source_hash: fab0e5198e6b421f
+      hotspot_rank: 172
+      hotspot_score: 0.0
+      primary_owner: gajapathi.kannan@live.com
+      primary_owner_pct: 94
+      bus_factor_flag: true
     capability:product-schema-registry:
       source_paths:
       - planning-mds/api/nebula-api.yaml
@@ -1772,7 +1823,7 @@ freshness:
       source_count: 2
       last_modified: '2026-06-15'
       source_hash: bd74eca65b0c6b5d
-      hotspot_rank: 129
+      hotspot_rank: 131
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -1841,7 +1892,7 @@ freshness:
       source_count: 2
       last_modified: '2026-07-03'
       source_hash: fd8bdfc6907edcb0
-      hotspot_rank: 29
+      hotspot_rank: 30
       hotspot_score: 0.04
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -1859,6 +1910,11 @@ freshness:
       source_count: 2
       last_modified: '2026-08-03'
       source_hash: fab0e5198e6b421f
+      hotspot_rank: 154
+      hotspot_score: 0.0
+      primary_owner: gajapathi.kannan@live.com
+      primary_owner_pct: 91
+      bus_factor_flag: true
     capability:validator-equivalence:
       source_paths:
       - planning-mds/architecture/decisions/ADR-022-validator-equivalence-restricted-profile.md
@@ -1867,7 +1923,7 @@ freshness:
       source_count: 3
       last_modified: '2026-06-15'
       source_hash: 152f7a7f92eab550
-      hotspot_rank: 185
+      hotspot_rank: 191
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -1879,7 +1935,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: f3d22e9977b00b9e
-      hotspot_rank: 102
+      hotspot_rank: 104
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 99
@@ -1891,7 +1947,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: f3d22e9977b00b9e
-      hotspot_rank: 108
+      hotspot_rank: 110
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 99
@@ -1903,7 +1959,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: f3d22e9977b00b9e
-      hotspot_rank: 103
+      hotspot_rank: 105
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 99
@@ -1915,7 +1971,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: f3d22e9977b00b9e
-      hotspot_rank: 104
+      hotspot_rank: 106
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 99
@@ -1927,7 +1983,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: f3d22e9977b00b9e
-      hotspot_rank: 82
+      hotspot_rank: 84
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -1940,7 +1996,7 @@ freshness:
       source_count: 3
       last_modified: '2026-09-01'
       source_hash: 48fc28124321cd17
-      hotspot_rank: 80
+      hotspot_rank: 81
       hotspot_score: 0.02
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 99
@@ -1954,7 +2010,7 @@ freshness:
       source_count: 4
       last_modified: '2026-09-01'
       source_hash: 29c7391afea907ff
-      hotspot_rank: 93
+      hotspot_rank: 95
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -1979,7 +2035,7 @@ freshness:
       source_count: 3
       last_modified: '2026-09-01'
       source_hash: 84f2b91f6dc39b98
-      hotspot_rank: 96
+      hotspot_rank: 98
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -1991,7 +2047,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: f3d22e9977b00b9e
-      hotspot_rank: 97
+      hotspot_rank: 99
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -2003,7 +2059,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: f3d22e9977b00b9e
-      hotspot_rank: 98
+      hotspot_rank: 100
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -2039,7 +2095,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: f3d22e9977b00b9e
-      hotspot_rank: 84
+      hotspot_rank: 86
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -2051,7 +2107,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-03'
       source_hash: f3d22e9977b00b9e
-      hotspot_rank: 89
+      hotspot_rank: 90
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -2063,7 +2119,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: f3d22e9977b00b9e
-      hotspot_rank: 99
+      hotspot_rank: 101
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -2162,7 +2218,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 96c9bcf589119efb
-      hotspot_rank: 138
+      hotspot_rank: 140
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 82
@@ -2174,7 +2230,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 96c9bcf589119efb
-      hotspot_rank: 139
+      hotspot_rank: 141
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 76
@@ -2186,7 +2242,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 24e3d8f6bc099912
-      hotspot_rank: 168
+      hotspot_rank: 173
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 77
@@ -2198,7 +2254,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 24e3d8f6bc099912
-      hotspot_rank: 169
+      hotspot_rank: 174
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 77
@@ -2210,7 +2266,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 24e3d8f6bc099912
-      hotspot_rank: 170
+      hotspot_rank: 175
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 77
@@ -2222,7 +2278,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 24e3d8f6bc099912
-      hotspot_rank: 171
+      hotspot_rank: 176
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 77
@@ -2234,7 +2290,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 96c9bcf589119efb
-      hotspot_rank: 136
+      hotspot_rank: 138
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 82
@@ -2349,7 +2405,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 414b414592a504b2
-      hotspot_rank: 100
+      hotspot_rank: 102
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -2361,7 +2417,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 11da2f7c4825b60c
-      hotspot_rank: 114
+      hotspot_rank: 116
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -2403,6 +2459,18 @@ freshness:
       source_count: 3
       last_modified: '2026-09-01'
       source_hash: b69bf7afaaa1e544
+    endpoint:distribution-rollup-report:
+      source_paths:
+      - planning-mds/api/nebula-api.yaml
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/PRD.md
+      source_count: 2
+      last_modified: '2026-09-01'
+      source_hash: fda8d1135aa2e72f
+      hotspot_rank: 221
+      hotspot_score: 0.0
+      primary_owner: gajapathi.kannan@live.com
+      primary_owner_pct: 100
+      bus_factor_flag: true
     endpoint:document-templates-link:
       source_paths:
       - planning-mds/api/nebula-api.yaml
@@ -2506,7 +2574,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 1c60e0f9ebbf9ee7
-      hotspot_rank: 176
+      hotspot_rank: 181
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 78
@@ -2532,7 +2600,7 @@ freshness:
       source_count: 3
       last_modified: '2026-09-07'
       source_hash: d72546c8984ed603
-      hotspot_rank: 90
+      hotspot_rank: 91
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 78
@@ -2544,7 +2612,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-07'
       source_hash: 11b1d539589869f0
-      hotspot_rank: 91
+      hotspot_rank: 92
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 78
@@ -2556,7 +2624,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-07'
       source_hash: 11b1d539589869f0
-      hotspot_rank: 92
+      hotspot_rank: 93
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 78
@@ -2568,7 +2636,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-07'
       source_hash: 9c024cf36f57af47
-      hotspot_rank: 205
+      hotspot_rank: 211
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -2580,7 +2648,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-03'
       source_hash: 4652a294bd46a64e
-      hotspot_rank: 209
+      hotspot_rank: 215
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -2593,7 +2661,7 @@ freshness:
       source_count: 3
       last_modified: '2026-09-07'
       source_hash: c7f22d32c8e989c0
-      hotspot_rank: 200
+      hotspot_rank: 206
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -2606,7 +2674,7 @@ freshness:
       source_count: 3
       last_modified: '2026-09-07'
       source_hash: c7f22d32c8e989c0
-      hotspot_rank: 201
+      hotspot_rank: 207
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -2660,7 +2728,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 595c2ef867f20ec8
-      hotspot_rank: 177
+      hotspot_rank: 182
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 78
@@ -2815,7 +2883,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 784648d70ae5400a
-      hotspot_rank: 167
+      hotspot_rank: 171
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -2855,7 +2923,7 @@ freshness:
       source_count: 3
       last_modified: '2026-09-01'
       source_hash: 8177d67acf8b398d
-      hotspot_rank: 190
+      hotspot_rank: 196
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -2868,7 +2936,7 @@ freshness:
       source_count: 3
       last_modified: '2026-09-01'
       source_hash: 92d8a46a445d4688
-      hotspot_rank: 106
+      hotspot_rank: 108
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -2900,7 +2968,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 595c2ef867f20ec8
-      hotspot_rank: 178
+      hotspot_rank: 183
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 78
@@ -2912,7 +2980,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 595c2ef867f20ec8
-      hotspot_rank: 179
+      hotspot_rank: 184
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 78
@@ -2924,7 +2992,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 595c2ef867f20ec8
-      hotspot_rank: 180
+      hotspot_rank: 185
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 78
@@ -2936,7 +3004,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 595c2ef867f20ec8
-      hotspot_rank: 181
+      hotspot_rank: 186
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 78
@@ -2948,7 +3016,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 595c2ef867f20ec8
-      hotspot_rank: 182
+      hotspot_rank: 187
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 78
@@ -2960,7 +3028,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 595c2ef867f20ec8
-      hotspot_rank: 183
+      hotspot_rank: 188
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 78
@@ -3020,7 +3088,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 83cdaf8b38c238c6
-      hotspot_rank: 118
+      hotspot_rank: 120
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3032,7 +3100,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 87ffee198d50c44e
-      hotspot_rank: 119
+      hotspot_rank: 121
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3044,7 +3112,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 09ef769de7937df9
-      hotspot_rank: 186
+      hotspot_rank: 192
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3056,7 +3124,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 74b7559c273e2789
-      hotspot_rank: 120
+      hotspot_rank: 122
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3068,7 +3136,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 74b7559c273e2789
-      hotspot_rank: 121
+      hotspot_rank: 123
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3080,7 +3148,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-07'
       source_hash: 09ef769de7937df9
-      hotspot_rank: 135
+      hotspot_rank: 137
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3092,7 +3160,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-07'
       source_hash: 09ef769de7937df9
-      hotspot_rank: 125
+      hotspot_rank: 127
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3104,7 +3172,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 09ef769de7937df9
-      hotspot_rank: 130
+      hotspot_rank: 132
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3116,7 +3184,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: deb301a84a2ba582
-      hotspot_rank: 122
+      hotspot_rank: 124
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3128,7 +3196,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: deb301a84a2ba582
-      hotspot_rank: 123
+      hotspot_rank: 125
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3140,7 +3208,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 87ffee198d50c44e
-      hotspot_rank: 124
+      hotspot_rank: 126
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3152,7 +3220,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-03'
       source_hash: 09ef769de7937df9
-      hotspot_rank: 83
+      hotspot_rank: 85
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3164,7 +3232,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 84fdec1fa772862c
-      hotspot_rank: 140
+      hotspot_rank: 142
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3176,7 +3244,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: dd4660f44c17e819
-      hotspot_rank: 197
+      hotspot_rank: 203
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3188,7 +3256,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 9140c2babc90a6ec
-      hotspot_rank: 187
+      hotspot_rank: 193
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3200,7 +3268,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 9140c2babc90a6ec
-      hotspot_rank: 157
+      hotspot_rank: 160
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3212,7 +3280,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: dd4660f44c17e819
-      hotspot_rank: 195
+      hotspot_rank: 201
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3259,7 +3327,7 @@ freshness:
       source_count: 5
       last_modified: '2026-09-03'
       source_hash: c01e96ed58f91ed6
-      hotspot_rank: 94
+      hotspot_rank: 96
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3299,7 +3367,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-01'
       source_hash: 595c2ef867f20ec8
-      hotspot_rank: 184
+      hotspot_rank: 189
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 78
@@ -3311,7 +3379,7 @@ freshness:
       source_count: 2
       last_modified: '2026-07-22'
       source_hash: 92f7c3afe6c374ce
-      hotspot_rank: 116
+      hotspot_rank: 118
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 98
@@ -3323,7 +3391,7 @@ freshness:
       source_count: 2
       last_modified: '2026-07-22'
       source_hash: a21fea7b2f2681f2
-      hotspot_rank: 107
+      hotspot_rank: 109
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 98
@@ -3335,7 +3403,7 @@ freshness:
       source_count: 2
       last_modified: '2026-07-22'
       source_hash: 78878eaeff8e78d7
-      hotspot_rank: 128
+      hotspot_rank: 130
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 98
@@ -3366,7 +3434,7 @@ freshness:
       source_count: 2
       last_modified: '2026-07-22'
       source_hash: 5124b3d8380d1dc9
-      hotspot_rank: 158
+      hotspot_rank: 162
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 97
@@ -3378,7 +3446,7 @@ freshness:
       source_count: 2
       last_modified: '2026-07-22'
       source_hash: fe211c2e4e7f3bef
-      hotspot_rank: 155
+      hotspot_rank: 158
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 79
@@ -3390,7 +3458,7 @@ freshness:
       source_count: 2
       last_modified: '2026-07-22'
       source_hash: d54aa0db3c31f1b6
-      hotspot_rank: 153
+      hotspot_rank: 156
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 97
@@ -3402,7 +3470,7 @@ freshness:
       source_count: 2
       last_modified: '2026-07-22'
       source_hash: 9da3033d442c0533
-      hotspot_rank: 172
+      hotspot_rank: 177
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 95
@@ -3426,7 +3494,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-07'
       source_hash: 3b383bbdb8b7b414
-      hotspot_rank: 156
+      hotspot_rank: 159
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 98
@@ -3438,7 +3506,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-07'
       source_hash: 408d02897493680d
-      hotspot_rank: 151
+      hotspot_rank: 153
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 98
@@ -3450,7 +3518,7 @@ freshness:
       source_count: 2
       last_modified: '2026-07-22'
       source_hash: 1b476143a27a10e7
-      hotspot_rank: 164
+      hotspot_rank: 168
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 98
@@ -3462,7 +3530,7 @@ freshness:
       source_count: 2
       last_modified: '2026-07-22'
       source_hash: f75e99309234eded
-      hotspot_rank: 188
+      hotspot_rank: 194
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 97
@@ -3513,7 +3581,7 @@ freshness:
       source_count: 2
       last_modified: '2026-08-03'
       source_hash: 1a523a087b76130c
-      hotspot_rank: 165
+      hotspot_rank: 169
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 75
@@ -3525,7 +3593,7 @@ freshness:
       source_count: 2
       last_modified: '2026-08-03'
       source_hash: 1a523a087b76130c
-      hotspot_rank: 166
+      hotspot_rank: 170
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 75
@@ -3537,7 +3605,7 @@ freshness:
       source_count: 2
       last_modified: '2026-08-03'
       source_hash: 1a523a087b76130c
-      hotspot_rank: 196
+      hotspot_rank: 202
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3631,7 +3699,7 @@ freshness:
       source_count: 2
       last_modified: '2026-07-02'
       source_hash: f1d173886e503e14
-      hotspot_rank: 149
+      hotspot_rank: 151
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3657,7 +3725,7 @@ freshness:
       source_count: 2
       last_modified: '2026-07-22'
       source_hash: a575cc828b3eaaec
-      hotspot_rank: 173
+      hotspot_rank: 178
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3669,7 +3737,7 @@ freshness:
       source_count: 2
       last_modified: '2026-07-22'
       source_hash: a575cc828b3eaaec
-      hotspot_rank: 174
+      hotspot_rank: 179
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3681,7 +3749,7 @@ freshness:
       source_count: 2
       last_modified: '2026-07-22'
       source_hash: 8a077a68f4bda980
-      hotspot_rank: 159
+      hotspot_rank: 163
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3693,7 +3761,7 @@ freshness:
       source_count: 2
       last_modified: '2026-08-03'
       source_hash: fd811d446e3c4ce5
-      hotspot_rank: 189
+      hotspot_rank: 195
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3705,7 +3773,7 @@ freshness:
       source_count: 2
       last_modified: '2026-07-22'
       source_hash: e69ca69a7de57cf8
-      hotspot_rank: 175
+      hotspot_rank: 180
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3717,7 +3785,7 @@ freshness:
       source_count: 2
       last_modified: '2026-07-22'
       source_hash: 8a077a68f4bda980
-      hotspot_rank: 160
+      hotspot_rank: 164
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3729,7 +3797,7 @@ freshness:
       source_count: 2
       last_modified: '2026-07-02'
       source_hash: b8782ebef5a4abcc
-      hotspot_rank: 150
+      hotspot_rank: 152
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3741,7 +3809,7 @@ freshness:
       source_count: 2
       last_modified: '2026-08-03'
       source_hash: 1dab1d6e3399c4e7
-      hotspot_rank: 206
+      hotspot_rank: 212
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3753,7 +3821,7 @@ freshness:
       source_count: 2
       last_modified: '2026-08-03'
       source_hash: 81d860b19cde7410
-      hotspot_rank: 207
+      hotspot_rank: 213
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3765,7 +3833,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-07'
       source_hash: fac680ce39e1b345
-      hotspot_rank: 148
+      hotspot_rank: 150
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 93
@@ -3777,7 +3845,7 @@ freshness:
       source_count: 2
       last_modified: '2026-09-07'
       source_hash: fac680ce39e1b345
-      hotspot_rank: 132
+      hotspot_rank: 134
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 94
@@ -3814,8 +3882,13 @@ freshness:
       source_paths:
       - planning-mds/architecture/decisions/ADR-012-shared-document-storage-and-metadata-architecture.md
       source_count: 1
-      last_modified: '2026-06-15'
+      last_modified: '2026-07-03'
       source_hash: c261a379afaac56c
+      hotspot_rank: 216
+      hotspot_score: 0.0
+      primary_owner: gajapathi.kannan@live.com
+      primary_owner_pct: 99
+      bus_factor_flag: true
     config_key:oidc-authority:
       source_paths:
       - planning-mds/features/archive/F0005-idp-migration/F0005-S0003-frontend-oidc-flow.md
@@ -3823,7 +3896,7 @@ freshness:
       source_count: 2
       last_modified: '2026-07-03'
       source_hash: 94fb139fc6d84780
-      hotspot_rank: 161
+      hotspot_rank: 165
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 98
@@ -3835,7 +3908,7 @@ freshness:
       source_count: 2
       last_modified: '2026-07-03'
       source_hash: 94fb139fc6d84780
-      hotspot_rank: 162
+      hotspot_rank: 166
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 98
@@ -3847,7 +3920,7 @@ freshness:
       source_count: 2
       last_modified: '2026-07-03'
       source_hash: 94fb139fc6d84780
-      hotspot_rank: 163
+      hotspot_rank: 167
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 98
@@ -3858,7 +3931,7 @@ freshness:
       source_count: 1
       last_modified: '2026-08-03'
       source_hash: 82473df2cd5d3a36
-      hotspot_rank: 81
+      hotspot_rank: 83
       hotspot_score: 0.01
       primary_owner: vedulakanti@wscs.ai
       primary_owner_pct: 96
@@ -3870,7 +3943,7 @@ freshness:
       source_count: 2
       last_modified: '2026-08-03'
       source_hash: 9dec0a3eff46e15c
-      hotspot_rank: 115
+      hotspot_rank: 117
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3881,7 +3954,7 @@ freshness:
       source_count: 1
       last_modified: '2026-07-21'
       source_hash: 042906a4ce385235
-      hotspot_rank: 202
+      hotspot_rank: 208
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 56
@@ -3892,7 +3965,7 @@ freshness:
       source_count: 1
       last_modified: '2026-07-21'
       source_hash: 7fd86607354980ce
-      hotspot_rank: 203
+      hotspot_rank: 209
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 58
@@ -3903,7 +3976,7 @@ freshness:
       source_count: 1
       last_modified: '2026-07-21'
       source_hash: b1d26abf9c7fb691
-      hotspot_rank: 191
+      hotspot_rank: 197
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 58
@@ -3914,7 +3987,7 @@ freshness:
       source_count: 1
       last_modified: '2026-07-21'
       source_hash: f5d5b28e423a667b
-      hotspot_rank: 192
+      hotspot_rank: 198
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 57
@@ -3925,7 +3998,7 @@ freshness:
       source_count: 1
       last_modified: '2026-07-21'
       source_hash: 1b1875066fb10af1
-      hotspot_rank: 193
+      hotspot_rank: 199
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 57
@@ -3936,7 +4009,7 @@ freshness:
       source_count: 1
       last_modified: '2026-07-21'
       source_hash: c1d6259e878e8a55
-      hotspot_rank: 194
+      hotspot_rank: 200
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 57
@@ -3947,7 +4020,7 @@ freshness:
       source_count: 1
       last_modified: '2026-06-15'
       source_hash: e6f01f1d3ea687f5
-      hotspot_rank: 208
+      hotspot_rank: 214
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3958,7 +4031,7 @@ freshness:
       source_count: 1
       last_modified: '2026-06-15'
       source_hash: bc6e8852aa475b29
-      hotspot_rank: 210
+      hotspot_rank: 219
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3969,7 +4042,7 @@ freshness:
       source_count: 1
       last_modified: '2026-06-15'
       source_hash: feabbd2e770f21ae
-      hotspot_rank: 199
+      hotspot_rank: 205
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -3980,7 +4053,7 @@ freshness:
       source_count: 1
       last_modified: '2026-07-21'
       source_hash: 127dee36ab27854d
-      hotspot_rank: 204
+      hotspot_rank: 210
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 58
@@ -4064,7 +4137,7 @@ freshness:
       source_count: 1
       last_modified: '2026-08-03'
       source_hash: 1e2ebdc6a877a05c
-      hotspot_rank: 110
+      hotspot_rank: 112
       hotspot_score: 0.01
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 78
@@ -4388,7 +4461,7 @@ freshness:
       source_count: 3
       last_modified: '2026-09-07'
       source_hash: 4bc26f7b99881535
-      hotspot_rank: 141
+      hotspot_rank: 143
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 75
@@ -4657,6 +4730,13 @@ freshness:
       source_count: 3
       last_modified: '2026-09-07'
       source_hash: 2c9f00bd47079e4f
+    policy_rule:distribution-rollup-read:
+      source_paths:
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/PRD.md
+      - planning-mds/security/policies/policy.csv
+      source_count: 2
+      last_modified: '2026-09-07'
+      source_hash: 0ff4f70fe3828f4e
     policy_rule:document-create:
       source_paths:
       - planning-mds/security/authorization-matrix.md
@@ -4742,7 +4822,7 @@ freshness:
       source_count: 3
       last_modified: '2026-09-07'
       source_hash: 103be535f9c30fc7
-      hotspot_rank: 142
+      hotspot_rank: 144
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 75
@@ -4790,7 +4870,7 @@ freshness:
       source_count: 3
       last_modified: '2026-09-07'
       source_hash: 103be535f9c30fc7
-      hotspot_rank: 143
+      hotspot_rank: 145
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 75
@@ -4997,7 +5077,7 @@ freshness:
       source_count: 3
       last_modified: '2026-09-07'
       source_hash: 103be535f9c30fc7
-      hotspot_rank: 144
+      hotspot_rank: 146
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 75
@@ -5010,7 +5090,7 @@ freshness:
       source_count: 3
       last_modified: '2026-09-07'
       source_hash: 103be535f9c30fc7
-      hotspot_rank: 145
+      hotspot_rank: 147
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 75
@@ -5023,7 +5103,7 @@ freshness:
       source_count: 3
       last_modified: '2026-09-07'
       source_hash: 103be535f9c30fc7
-      hotspot_rank: 146
+      hotspot_rank: 148
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 75
@@ -5237,7 +5317,7 @@ freshness:
       source_count: 1
       last_modified: '2026-06-15'
       source_hash: c31f15d4b874fd1f
-      hotspot_rank: 223
+      hotspot_rank: 235
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -5248,7 +5328,7 @@ freshness:
       source_count: 1
       last_modified: '2026-06-15'
       source_hash: 473f665cfabe11b3
-      hotspot_rank: 224
+      hotspot_rank: 236
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -5259,7 +5339,7 @@ freshness:
       source_count: 1
       last_modified: '2026-06-15'
       source_hash: b0ca0f9a95e73bb5
-      hotspot_rank: 225
+      hotspot_rank: 237
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -5270,7 +5350,7 @@ freshness:
       source_count: 1
       last_modified: '2026-06-15'
       source_hash: 5b3e37f6c6aeb15a
-      hotspot_rank: 211
+      hotspot_rank: 220
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -5281,7 +5361,7 @@ freshness:
       source_count: 1
       last_modified: '2026-06-15'
       source_hash: 613900512579b630
-      hotspot_rank: 212
+      hotspot_rank: 222
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -5316,6 +5396,11 @@ freshness:
       source_count: 1
       last_modified: '2026-06-15'
       source_hash: d4fec865ebfd2c4d
+      hotspot_rank: 234
+      hotspot_score: 0.0
+      primary_owner: gajapathi.kannan@live.com
+      primary_owner_pct: 100
+      bus_factor_flag: true
     adr:006:
       source_paths:
       - planning-mds/architecture/decisions/ADR-006-authentik-idp-migration.md
@@ -5682,7 +5767,7 @@ freshness:
       source_count: 1
       last_modified: '2026-07-06'
       source_hash: 083d246dcb0a8ff9
-      hotspot_rank: 213
+      hotspot_rank: 224
       hotspot_score: 0.0
       primary_owner: vkankipati@wscs.ai
       primary_owner_pct: 100
@@ -5693,7 +5778,7 @@ freshness:
       source_count: 1
       last_modified: '2026-07-06'
       source_hash: c559af9bfb8728a6
-      hotspot_rank: 214
+      hotspot_rank: 225
       hotspot_score: 0.0
       primary_owner: vkankipati@wscs.ai
       primary_owner_pct: 100
@@ -5704,7 +5789,7 @@ freshness:
       source_count: 1
       last_modified: '2026-07-06'
       source_hash: e2259d0abc1bfcd6
-      hotspot_rank: 215
+      hotspot_rank: 226
       hotspot_score: 0.0
       primary_owner: vkankipati@wscs.ai
       primary_owner_pct: 100
@@ -5715,7 +5800,7 @@ freshness:
       source_count: 1
       last_modified: '2026-07-06'
       source_hash: 73fcb206729bf283
-      hotspot_rank: 216
+      hotspot_rank: 227
       hotspot_score: 0.0
       primary_owner: vkankipati@wscs.ai
       primary_owner_pct: 100
@@ -5888,6 +5973,17 @@ freshness:
       source_count: 1
       last_modified: '2026-06-15'
       source_hash: 512cfe0ac41f6a20
+    schema:distribution-rollup-report:
+      source_paths:
+      - planning-mds/schemas/distribution-rollup-report.schema.json
+      source_count: 1
+      last_modified: '2026-07-11'
+      source_hash: f0e6426ec5782136
+      hotspot_rank: 223
+      hotspot_score: 0.0
+      primary_owner: gajapathi.kannan@live.com
+      primary_owner_pct: 100
+      bus_factor_flag: true
     schema:document-classification-policy:
       source_paths:
       - planning-mds/schemas/document-classification-policy.schema.json
@@ -5966,7 +6062,7 @@ freshness:
       source_count: 1
       last_modified: '2026-07-06'
       source_hash: 310709bf62590d4a
-      hotspot_rank: 217
+      hotspot_rank: 228
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -5977,7 +6073,7 @@ freshness:
       source_count: 1
       last_modified: '2026-07-06'
       source_hash: 34f7c5d53002d436
-      hotspot_rank: 218
+      hotspot_rank: 229
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -6078,7 +6174,7 @@ freshness:
       source_count: 1
       last_modified: '2026-07-06'
       source_hash: 279c3e92695a80c7
-      hotspot_rank: 219
+      hotspot_rank: 230
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -6467,7 +6563,7 @@ freshness:
       source_count: 1
       last_modified: '2026-07-06'
       source_hash: 30d3d69e8444855e
-      hotspot_rank: 220
+      hotspot_rank: 231
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -6478,7 +6574,7 @@ freshness:
       source_count: 1
       last_modified: '2026-07-06'
       source_hash: c0f6ff7c2db0e614
-      hotspot_rank: 221
+      hotspot_rank: 232
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -6651,7 +6747,7 @@ freshness:
       source_count: 1
       last_modified: '2026-07-06'
       source_hash: cba1f40f475cbb85
-      hotspot_rank: 222
+      hotspot_rank: 233
       hotspot_score: 0.0
       primary_owner: gajapathi.kannan@live.com
       primary_owner_pct: 100
@@ -7252,6 +7348,23 @@ freshness:
       source_count: 14
       last_modified: '2026-09-07'
       source_hash: 2fbccda0da59d112
+    feature:F0037:
+      source_paths:
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-END-TO-END-REFERENCE.md
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0001-resolve-current-user-distribution-scope.md
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0002-enforce-hierarchy-aware-read-scoping.md
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0003-apply-visibility-to-search-views-insights-reports.md
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0004-add-distribution-rollup-reporting.md
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0005-add-rollup-filters-panels-and-no-leak-states.md
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0006-add-security-evidence-and-reconciliation.md
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/GETTING-STARTED.md
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/PRD.md
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/README.md
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/STATUS.md
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/feature-assembly-plan.md
+      source_count: 12
+      last_modified: '2026-07-12'
+      source_hash: a8d537423b97a590
     feature:F0038:
       source_paths:
       - planning-mds/features/archive/F0038-neuron-day-at-a-glance-shell/F0038-S0001-neuron-service-bootstrap.md
@@ -8356,6 +8469,42 @@ freshness:
       source_count: 1
       last_modified: '2026-06-15'
       source_hash: 1924fa00697e4e9e
+    story:F0037-S0001:
+      source_paths:
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0001-resolve-current-user-distribution-scope.md
+      source_count: 1
+      last_modified: '2026-07-11'
+      source_hash: 9f75cb85e07db6e0
+    story:F0037-S0002:
+      source_paths:
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0002-enforce-hierarchy-aware-read-scoping.md
+      source_count: 1
+      last_modified: '2026-07-11'
+      source_hash: 8ad72febac96bbd7
+    story:F0037-S0003:
+      source_paths:
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0003-apply-visibility-to-search-views-insights-reports.md
+      source_count: 1
+      last_modified: '2026-07-11'
+      source_hash: 8965c2e9e17ecd16
+    story:F0037-S0004:
+      source_paths:
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0004-add-distribution-rollup-reporting.md
+      source_count: 1
+      last_modified: '2026-07-11'
+      source_hash: 07bcc78ba6082ee7
+    story:F0037-S0005:
+      source_paths:
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0005-add-rollup-filters-panels-and-no-leak-states.md
+      source_count: 1
+      last_modified: '2026-07-11'
+      source_hash: 5503f64f738476e6
+    story:F0037-S0006:
+      source_paths:
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0006-add-security-evidence-and-reconciliation.md
+      source_count: 1
+      last_modified: '2026-07-11'
+      source_hash: efd2fceabd6b88aa
     story:F0038-S0001:
       source_paths:
       - planning-mds/features/archive/F0038-neuron-day-at-a-glance-shell/F0038-S0001-neuron-service-bootstrap.md
@@ -8471,6 +8620,12 @@ freshness:
       last_modified: '2026-09-01'
       source_hash: f93948bc01d0631a
   code_bindings:
+    adr:005:
+      source_paths:
+      - planning-mds/architecture/decisions/ADR-005-caching-strategy.md
+      source_count: 1
+      last_modified: '2026-06-15'
+      source_hash: d4fec865ebfd2c4d
     capability:admin-configuration-governance:
       source_paths:
       - engine/src/Nebula.Api/Endpoints/AdminConfigurationEndpoints.cs
@@ -8524,6 +8679,7 @@ freshness:
     capability:authorization-enforcement:
       source_paths:
       - engine/src/Nebula.Application/Interfaces/IAuthorizationService.cs
+      - engine/src/Nebula.Api/Helpers/AuthzHelper.cs
       - engine/src/Nebula.Infrastructure/Authorization/CasbinAuthorizationService.cs
       - engine/src/Nebula.Infrastructure/Authorization/PolicyAuthorizationService.cs
       - planning-mds/security/policies/model.conf
@@ -8532,9 +8688,9 @@ freshness:
       - engine/tests/Nebula.Tests/Integration/BrokerUserAccessTests.cs
       - engine/tests/Nebula.Tests/Integration/DashboardReadAuthorizationTests.cs
       - engine/tests/Nebula.Tests/Unit/CasbinAuthorizationServiceTests.cs
-      source_count: 9
+      source_count: 10
       last_modified: '2026-09-07'
-      source_hash: ebfe0f300f8df977
+      source_hash: 76ac9b9e4d210ec6
     capability:billing-invoicing-reconciliation:
       source_paths:
       - engine/src/Nebula.Api/Endpoints/BillingEndpoints.cs
@@ -8578,6 +8734,9 @@ freshness:
       source_hash: 0c0493f184d526b4
     capability:broker-insights:
       source_paths:
+      - engine/src/Nebula.Api/Endpoints/BrokerInsightEndpoints.cs
+      - engine/src/Nebula.Application/Services/BrokerInsightService.cs
+      - engine/src/Nebula.Infrastructure/Repositories/BrokerInsightProjectionRepository.cs
       - planning-mds/features/archive/F0008-broker-insights/PRD.md
       - planning-mds/features/archive/F0008-broker-insights/README.md
       - planning-mds/api/nebula-api.yaml
@@ -8589,9 +8748,9 @@ freshness:
       - planning-mds/schemas/broker-insight-trend.schema.json
       - planning-mds/security/authorization-matrix.md
       - planning-mds/security/policies/policy.csv
-      source_count: 11
+      source_count: 14
       last_modified: '2026-09-07'
-      source_hash: d729c406f882a9d7
+      source_hash: 6e26d50182f82a04
     capability:broker-relationship-management:
       source_paths:
       - engine/src/Nebula.Api/Endpoints/BrokerEndpoints.cs
@@ -8644,8 +8803,19 @@ freshness:
       - experience/src/pages/BrokerListPage.tsx
       - experience/src/pages/CreateBrokerPage.tsx
       source_count: 49
-      last_modified: '2026-12-07'
+      last_modified: '2026-12-08'
       source_hash: 4bd2a07ca0281152
+    capability:carrier-market-relationship-management:
+      source_paths:
+      - engine/src/Nebula.Api/Endpoints/CarrierMarketEndpoints.cs
+      - engine/src/Nebula.Application/Interfaces/ICarrierMarketRepository.cs
+      - engine/src/Nebula.Application/Services/CarrierMarketService.cs
+      - engine/src/Nebula.Domain/Entities/CarrierMarket.cs
+      - engine/src/Nebula.Infrastructure/Repositories/CarrierMarketRepository.cs
+      - engine/tests/Nebula.Tests/Integration/CarrierMarketEndpointTests.cs
+      source_count: 6
+      last_modified: '2026-07-06'
+      source_hash: 474d40f63ef84e55
     capability:commission-revenue-tracking:
       source_paths:
       - engine/src/Nebula.Api/Endpoints/CommissionEndpoints.cs
@@ -8746,6 +8916,52 @@ freshness:
       source_count: 74
       last_modified: '2026-06-15'
       source_hash: b9fab8a92726e97d
+    capability:distribution-access-scoping:
+      source_paths:
+      - engine/src/Nebula.Api/Endpoints/DistributionEndpoints.cs
+      - engine/src/Nebula.Api/Endpoints/ProducerOwnershipEndpoints.cs
+      - engine/src/Nebula.Api/Endpoints/TerritoryEndpoints.cs
+      - engine/src/Nebula.Application/DTOs/SearchDtos.cs
+      - engine/src/Nebula.Application/Interfaces/IDistributionScopeService.cs
+      - engine/src/Nebula.Application/Services/BrokerInsightService.cs
+      - engine/src/Nebula.Application/Services/DistributionScopeService.cs
+      - engine/src/Nebula.Application/Services/SearchService.cs
+      - engine/src/Nebula.Infrastructure/Repositories/BrokerInsightProjectionRepository.cs
+      - engine/src/Nebula.Infrastructure/Repositories/DistributionScopeRepository.cs
+      - engine/src/Nebula.Infrastructure/Repositories/OperationalReportProjectionRepository.cs
+      - engine/src/Nebula.Infrastructure/Repositories/SearchDocumentRepository.cs
+      - engine/tests/Nebula.Tests/Integration/DistributionScopeReadScopingTests.cs
+      - engine/tests/Nebula.Tests/Unit/SearchReporting/DistributionScopeServiceTests.cs
+      source_count: 14
+      last_modified: '2026-07-11'
+      source_hash: 409df3bc0951c7a6
+    capability:distribution-hierarchy-management:
+      source_paths:
+      - engine/src/Nebula.Api/Endpoints/DistributionEndpoints.cs
+      - engine/src/Nebula.Application/Interfaces/IDistributionNodeRepository.cs
+      - engine/src/Nebula.Application/Services/DistributionNodeService.cs
+      - engine/src/Nebula.Domain/Entities/DistributionNode.cs
+      - engine/src/Nebula.Infrastructure/Repositories/DistributionNodeRepository.cs
+      - engine/tests/Nebula.Tests/Integration/DistributionEndpointTests.cs
+      source_count: 6
+      last_modified: '2026-07-11'
+      source_hash: d5f1637da8732849
+    capability:distribution-rollup-reporting:
+      source_paths:
+      - engine/src/Nebula.Api/Endpoints/OperationalReportEndpoints.cs
+      - engine/src/Nebula.Application/DTOs/OperationalReportDtos.cs
+      - engine/src/Nebula.Application/Interfaces/ISearchReportingServices.cs
+      - engine/src/Nebula.Application/Services/OperationalReportService.cs
+      - engine/src/Nebula.Application/Validators/OperationalReportQueryValidator.cs
+      - experience/src/features/reports/components/DistributionRollupReportView.tsx
+      - experience/src/features/reports/hooks.ts
+      - experience/src/features/reports/types.ts
+      - engine/tests/Nebula.Tests/Integration/DistributionScopeReadScopingTests.cs
+      - engine/tests/Nebula.Tests/Unit/SearchReporting/OperationalReportServiceTests.cs
+      - experience/src/features/reports/components/__tests__/DistributionRollupReportView.test.tsx
+      source_count: 11
+      last_modified: '2026-07-11'
+      source_hash: 9c23442e92b109f7
     capability:document-management:
       source_paths:
       - engine/src/Nebula.Api/Endpoints/DocumentEndpoints.cs
@@ -8872,6 +9088,12 @@ freshness:
       source_count: 40
       last_modified: '2026-06-15'
       source_hash: bb9c8a35d2eafc82
+    capability:frontend-test-infrastructure:
+      source_paths:
+      - experience/src/test-setup.ts
+      source_count: 1
+      last_modified: '2026-07-06'
+      source_hash: 4e71d3e9fc73da53
     capability:global-search:
       source_paths:
       - engine/src/Nebula.Api/Endpoints/SearchEndpoints.cs
@@ -9261,6 +9483,12 @@ freshness:
       source_hash: 54a65d9f4e243e30
     capability:operations-routing:
       source_paths:
+      - engine/src/Nebula.Api/Endpoints/WorkQueueEndpoints.cs
+      - engine/src/Nebula.Application/DTOs/WorkQueueDtos.cs
+      - engine/src/Nebula.Application/Services/OperationsRoutingService.cs
+      - engine/src/Nebula.Application/Validators/WorkQueueValidators.cs
+      - engine/src/Nebula.Domain/Entities/WorkQueue.cs
+      - engine/src/Nebula.Domain/Entities/WorkQueueMember.cs
       - planning-mds/features/archive/F0022-work-queues-assignment-rules-and-coverage-management/F0022-S0001-manage-work-queues-and-memberships.md
       - planning-mds/features/archive/F0022-work-queues-assignment-rules-and-coverage-management/F0022-S0002-define-assignment-rules-and-precedence.md
       - planning-mds/features/archive/F0022-work-queues-assignment-rules-and-coverage-management/F0022-S0003-route-work-from-tasks-submissions-and-renewals.md
@@ -9291,9 +9519,9 @@ freshness:
       - planning-mds/schemas/work-queue.schema.json
       - planning-mds/security/authorization-matrix.md
       - planning-mds/security/policies/policy.csv
-      source_count: 30
+      source_count: 36
       last_modified: '2026-09-07'
-      source_hash: 7b2856e0d7d5923c
+      source_hash: 1ec3f80a0abe3a7e
     capability:outbound-document-generation:
       source_paths:
       - engine/src/Nebula.Api/Endpoints/OutboundDocumentEndpoints.cs
@@ -9324,6 +9552,17 @@ freshness:
       source_count: 25
       last_modified: '2026-09-07'
       source_hash: acae22f3aa70e120
+    capability:producer-ownership-management:
+      source_paths:
+      - engine/src/Nebula.Api/Endpoints/ProducerOwnershipEndpoints.cs
+      - engine/src/Nebula.Application/Interfaces/IProducerOwnershipRepository.cs
+      - engine/src/Nebula.Application/Services/ProducerOwnershipService.cs
+      - engine/src/Nebula.Domain/Entities/ProducerOwnership.cs
+      - engine/src/Nebula.Infrastructure/Repositories/ProducerOwnershipRepository.cs
+      - engine/tests/Nebula.Tests/Integration/ProducerOwnershipEndpointTests.cs
+      source_count: 6
+      last_modified: '2026-07-06'
+      source_hash: 27ffcbbdac327f84
     capability:product-schema-registry:
       source_paths:
       - engine/src/Nebula.Api/Endpoints/LobSchemaEndpoints.cs
@@ -9479,6 +9718,17 @@ freshness:
       source_count: 29
       last_modified: '2026-07-06'
       source_hash: d8950a4402f8295c
+    capability:territory-management:
+      source_paths:
+      - engine/src/Nebula.Api/Endpoints/TerritoryEndpoints.cs
+      - engine/src/Nebula.Application/Interfaces/ITerritoryRepository.cs
+      - engine/src/Nebula.Application/Services/TerritoryService.cs
+      - engine/src/Nebula.Domain/Entities/Territory.cs
+      - engine/src/Nebula.Infrastructure/Repositories/TerritoryRepository.cs
+      - engine/tests/Nebula.Tests/Integration/TerritoryEndpointTests.cs
+      source_count: 6
+      last_modified: '2026-07-11'
+      source_hash: d6a689edf92b8bcb
     capability:validator-equivalence:
       source_paths:
       - engine/src/Nebula.Application/Services/LobAttributeService.cs
@@ -9533,6 +9783,13 @@ freshness:
       source_count: 21
       last_modified: '2026-07-06'
       source_hash: a191b6bf2e6f87d2
+    config_key:document-taxonomy:
+      source_paths:
+      - engine/src/Nebula.Api/data/documents/configuration/taxonomy.yaml
+      - engine/src/Nebula.Infrastructure/Documents/YamlDocumentConfigurationProvider.cs
+      source_count: 2
+      last_modified: '2026-07-06'
+      source_hash: 43f3b6c89420d18d
     config_key:oidc-authority:
       source_paths:
       - planning-mds/features/archive/F0005-idp-migration/F0005-S0003-frontend-oidc-flow.md
@@ -10001,6 +10258,12 @@ freshness:
       source_count: 54
       last_modified: '2026-06-15'
       source_hash: 7381c1887a1f49ac
+    endpoint:distribution-rollup-report:
+      source_paths:
+      - engine/src/Nebula.Api/Endpoints/OperationalReportEndpoints.cs
+      source_count: 1
+      last_modified: '2026-07-11'
+      source_hash: 4932832698c7f8bc
     endpoint:global-search-results:
       source_paths:
       - planning-mds/features/archive/F0023-global-search-saved-views-and-operational-reporting/feature-assembly-plan.md
@@ -10588,7 +10851,7 @@ freshness:
       - experience/src/pages/tests/BrokerDetailPage.integration.test.tsx
       - experience/src/pages/tests/CreateBrokerPage.integration.test.tsx
       source_count: 68
-      last_modified: '2026-12-07'
+      last_modified: '2026-12-08'
       source_hash: d391f825ba731207
     entity:broker-insight-projection:
       source_paths:
@@ -10604,6 +10867,13 @@ freshness:
       source_count: 9
       last_modified: '2026-09-01'
       source_hash: 999beb3abf2e4a71
+    entity:broker-region:
+      source_paths:
+      - engine/src/Nebula.Domain/Entities/BrokerRegion.cs
+      - engine/src/Nebula.Infrastructure/Persistence/Configurations/BrokerRegionConfiguration.cs
+      source_count: 2
+      last_modified: '2026-06-15'
+      source_hash: e72ee2154e2e929f
     entity:carrier-market:
       source_paths:
       - planning-mds/features/archive/F0028-carrier-and-market-relationship-management/ARCHITECTURE.md
@@ -11942,6 +12212,12 @@ freshness:
       source_count: 1
       last_modified: '2026-07-06'
       source_hash: 73fcb206729bf283
+    schema:distribution-rollup-report:
+      source_paths:
+      - planning-mds/schemas/distribution-rollup-report.schema.json
+      source_count: 1
+      last_modified: '2026-07-11'
+      source_hash: f0e6426ec5782136
     schema:global-search-response:
       source_paths:
       - planning-mds/schemas/global-search-response.schema.json
@@ -12166,14 +12442,14 @@ freshness:
       last_modified: '2026-07-06'
       source_hash: 38f00f14fa7d17e1
 symbols:
-  symbol_count: 6256
-  bound_symbol_count: 6256
+  symbol_count: 6671
+  bound_symbol_count: 6671
   by_language:
-    csharp: 3965
+    csharp: 4380
     typescript: 1238
     python: 1053
 decisions:
-  decision_count: 8
-  why_count: 8
+  decision_count: 9
+  why_count: 9
   by_kind:
-    WHY: 8
+    WHY: 9

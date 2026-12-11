@@ -3,12 +3,77 @@ id: feature:F0037
 name: Hierarchy-Aware Access Scoping & Distribution Rollups
 path: planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups
 archived_date: '2026-07-06'
-completion_state: 'Done and archived (2026-07-06); delivered via PR #56 and the PR #60 review-fix
-  supersede. As-built ontology mapping is deferred to a follow-up plan run, so the feature remains
-  coverage-excluded.'
-coverage_excluded:
-  reason: Delivered and archived via PR 56; full ontology mapping backfill has not started, so the
-    feature stays coverage-excluded until a follow-up plan run maps its as-built code.
+completion_state: 'Done and archived (2026-07-06); delivered via PR #56 and the PR #60 review-fix supersede.
+  As-built retrieval mappings reconciled 2026-12-11.'
 phase: CRM Release MVP+
 roadmap_order: 0
 roadmap_section: Completed
+affects:
+  - capability:distribution-access-scoping
+  - capability:distribution-rollup-reporting
+  - capability:distribution-hierarchy-management
+  - capability:producer-ownership-management
+  - capability:territory-management
+  - capability:global-search
+  - capability:saved-views
+  - capability:broker-insights
+  - capability:operational-reporting
+  - endpoint:distribution-rollup-report
+depends_on:
+  - feature:F0017
+  - feature:F0023
+  - feature:F0008
+enforced_by_policy:
+  - policy_rule:distribution-rollup-read
+  - policy_rule:distribution-node-read
+  - policy_rule:producer-ownership-read
+  - policy_rule:territory-read
+  - policy_rule:global-search-read
+  - policy_rule:operational-report-read
+  - policy_rule:broker-insight-read
+uses_api_contract:
+  - api:nebula-rest
+uses_schema:
+  - schema:distribution-rollup-report
+notes:
+  - 'As-built KG maintenance 2026-12-11: verified source and tests; removed the deferred mapping exclusion.
+    Historical implementation approvals and evidence remain unchanged.'
+story_mappings:
+  - id: story:F0037-S0001
+    path: planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0001-resolve-current-user-distribution-scope.md
+    affects:
+      - capability:distribution-access-scoping
+  - id: story:F0037-S0002
+    path: planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0002-enforce-hierarchy-aware-read-scoping.md
+    affects:
+      - capability:distribution-access-scoping
+  - id: story:F0037-S0003
+    path: planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0003-apply-visibility-to-search-views-insights-reports.md
+    affects:
+      - capability:distribution-access-scoping
+  - id: story:F0037-S0004
+    path: planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0004-add-distribution-rollup-reporting.md
+    affects:
+      - capability:distribution-rollup-reporting
+      - endpoint:distribution-rollup-report
+    uses_schema:
+      - schema:distribution-rollup-report
+    enforced_by_policy:
+      - policy_rule:distribution-rollup-read
+  - id: story:F0037-S0005
+    path: planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0005-add-rollup-filters-panels-and-no-leak-states.md
+    affects:
+      - capability:distribution-rollup-reporting
+    uses_schema:
+      - schema:distribution-rollup-report
+    enforced_by_policy:
+      - policy_rule:distribution-rollup-read
+  - id: story:F0037-S0006
+    path: planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0006-add-security-evidence-and-reconciliation.md
+    affects:
+      - capability:distribution-access-scoping
+      - capability:distribution-rollup-reporting
+    uses_schema:
+      - schema:distribution-rollup-report
+    enforced_by_policy:
+      - policy_rule:distribution-rollup-read

@@ -19,6 +19,7 @@ affects:
   - ui_route:broker-create
   - ui_route:broker-detail
   - ui_route:brokers-list
+  - entity:broker-region
 archived_date: '2026-03-10'
 completion_state: Done and archived (post-MVP hardening follow-ups tracked)
 governed_by:
@@ -195,3 +196,11 @@ uses_schema:
   - schema:contact-update-request
   - schema:paginated-broker-list
   - schema:timeline-event
+enforced_by_policy:
+  - policy_rule:broker-create
+  - policy_rule:broker-delete
+  - policy_rule:broker-reactivate
+  - policy_rule:broker-update
+  - policy_rule:contact-create
+  - policy_rule:contact-delete
+  - policy_rule:contact-update

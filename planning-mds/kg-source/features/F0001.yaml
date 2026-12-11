@@ -118,3 +118,6 @@ uses_schema:
   - schema:nudge-card
   - schema:pipeline-status-count
   - schema:task-summary
+enforced_by_policy:
+  - policy_rule:dashboard-kpi-read
+  - policy_rule:dashboard-pipeline-read

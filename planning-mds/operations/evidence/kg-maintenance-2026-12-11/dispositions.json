@@ -1,0 +1,235 @@
+{
+  "orphan_nodes": [
+    {
+      "id": "adr:005",
+      "resolution": "bound",
+      "planning_only": true,
+      "paths": [
+        {
+          "bucket": "planning",
+          "pattern": "planning-mds/architecture/decisions/ADR-005-caching-strategy.md"
+        }
+      ],
+      "rationale": "Bound to its existing decision document; no implementation or acceptance is implied."
+    },
+    {
+      "id": "config_key:document-taxonomy",
+      "resolution": "bound",
+      "planning_only": false,
+      "paths": [
+        {
+          "bucket": "backend",
+          "pattern": "engine/src/Nebula.Api/data/documents/configuration/taxonomy.yaml"
+        },
+        {
+          "bucket": "backend",
+          "pattern": "engine/src/Nebula.Infrastructure/Documents/YamlDocumentConfigurationProvider.cs"
+        }
+      ],
+      "rationale": "Connected to existing owning feature scope/policy or implementation; raw source verified."
+    },
+    {
+      "id": "entity:broker-region",
+      "resolution": "bound",
+      "planning_only": false,
+      "paths": [
+        {
+          "bucket": "backend",
+          "pattern": "engine/src/Nebula.Domain/Entities/BrokerRegion.cs"
+        },
+        {
+          "bucket": "backend",
+          "pattern": "engine/src/Nebula.Infrastructure/Persistence/Configurations/BrokerRegionConfiguration.cs"
+        }
+      ],
+      "rationale": "Connected to existing owning feature scope/policy or implementation; raw source verified."
+    },
+    {
+      "id": "policy_rule:broker-create",
+      "resolution": "referenced",
+      "planning_only": false,
+      "paths": [],
+      "rationale": "Connected to existing owning feature scope/policy or implementation; raw source verified."
+    },
+    {
+      "id": "policy_rule:broker-delete",
+      "resolution": "referenced",
+      "planning_only": false,
+      "paths": [],
+      "rationale": "Connected to existing owning feature scope/policy or implementation; raw source verified."
+    },
+    {
+      "id": "policy_rule:broker-reactivate",
+      "resolution": "referenced",
+      "planning_only": false,
+      "paths": [],
+      "rationale": "Connected to existing owning feature scope/policy or implementation; raw source verified."
+    },
+    {
+      "id": "policy_rule:broker-update",
+      "resolution": "referenced",
+      "planning_only": false,
+      "paths": [],
+      "rationale": "Connected to existing owning feature scope/policy or implementation; raw source verified."
+    },
+    {
+      "id": "policy_rule:contact-create",
+      "resolution": "referenced",
+      "planning_only": false,
+      "paths": [],
+      "rationale": "Connected to existing owning feature scope/policy or implementation; raw source verified."
+    },
+    {
+      "id": "policy_rule:contact-delete",
+      "resolution": "referenced",
+      "planning_only": false,
+      "paths": [],
+      "rationale": "Connected to existing owning feature scope/policy or implementation; raw source verified."
+    },
+    {
+      "id": "policy_rule:contact-update",
+      "resolution": "referenced",
+      "planning_only": false,
+      "paths": [],
+      "rationale": "Connected to existing owning feature scope/policy or implementation; raw source verified."
+    },
+    {
+      "id": "policy_rule:dashboard-kpi-read",
+      "resolution": "referenced",
+      "planning_only": false,
+      "paths": [],
+      "rationale": "Connected to existing owning feature scope/policy or implementation; raw source verified."
+    },
+    {
+      "id": "policy_rule:dashboard-pipeline-read",
+      "resolution": "referenced",
+      "planning_only": false,
+      "paths": [],
+      "rationale": "Connected to existing owning feature scope/policy or implementation; raw source verified."
+    },
+    {
+      "id": "policy_rule:renewal-update",
+      "resolution": "referenced",
+      "planning_only": false,
+      "paths": [],
+      "rationale": "Connected to existing owning feature scope/policy or implementation; raw source verified."
+    },
+    {
+      "id": "policy_rule:submission-assign",
+      "resolution": "referenced",
+      "planning_only": false,
+      "paths": [],
+      "rationale": "Connected to existing owning feature scope/policy or implementation; raw source verified."
+    },
+    {
+      "id": "policy_rule:submission-create",
+      "resolution": "referenced",
+      "planning_only": false,
+      "paths": [],
+      "rationale": "Connected to existing owning feature scope/policy or implementation; raw source verified."
+    },
+    {
+      "id": "schema:opportunity-aging-sla",
+      "resolution": "referenced",
+      "planning_only": false,
+      "paths": [],
+      "rationale": "Connected to existing owning feature scope/policy or implementation; raw source verified."
+    }
+  ],
+  "unbound_files": [
+    {
+      "file": "engine/src/Nebula.Api/Endpoints/BrokerInsightEndpoints.cs",
+      "resolution": "bound",
+      "nodes": [
+        "capability:broker-insights"
+      ]
+    },
+    {
+      "file": "engine/src/Nebula.Api/Endpoints/CarrierMarketEndpoints.cs",
+      "resolution": "bound",
+      "nodes": [
+        "capability:carrier-market-relationship-management"
+      ]
+    },
+    {
+      "file": "engine/src/Nebula.Api/Endpoints/DistributionEndpoints.cs",
+      "resolution": "bound",
+      "nodes": [
+        "capability:distribution-access-scoping",
+        "capability:distribution-hierarchy-management"
+      ]
+    },
+    {
+      "file": "engine/src/Nebula.Api/Endpoints/ProducerOwnershipEndpoints.cs",
+      "resolution": "bound",
+      "nodes": [
+        "capability:distribution-access-scoping",
+        "capability:producer-ownership-management"
+      ]
+    },
+    {
+      "file": "engine/src/Nebula.Api/Endpoints/TerritoryEndpoints.cs",
+      "resolution": "bound",
+      "nodes": [
+        "capability:distribution-access-scoping",
+        "capability:territory-management"
+      ]
+    },
+    {
+      "file": "engine/src/Nebula.Api/Endpoints/WorkQueueEndpoints.cs",
+      "resolution": "bound",
+      "nodes": [
+        "capability:operations-routing"
+      ]
+    },
+    {
+      "file": "engine/src/Nebula.Api/Helpers/AuthzHelper.cs",
+      "resolution": "bound",
+      "nodes": [
+        "capability:authorization-enforcement"
+      ]
+    },
+    {
+      "file": "engine/src/Nebula.Application/Services/CarrierMarketService.cs",
+      "resolution": "bound",
+      "nodes": [
+        "capability:carrier-market-relationship-management"
+      ]
+    },
+    {
+      "file": "engine/src/Nebula.Application/Services/DistributionNodeService.cs",
+      "resolution": "bound",
+      "nodes": [
+        "capability:distribution-hierarchy-management"
+      ]
+    },
+    {
+      "file": "engine/src/Nebula.Application/Services/OperationsRoutingService.cs",
+      "resolution": "bound",
+      "nodes": [
+        "capability:operations-routing"
+      ]
+    },
+    {
+      "file": "engine/src/Nebula.Application/Services/ProducerOwnershipService.cs",
+      "resolution": "bound",
+      "nodes": [
+        "capability:producer-ownership-management"
+      ]
+    },
+    {
+      "file": "engine/src/Nebula.Application/Services/TerritoryService.cs",
+      "resolution": "bound",
+      "nodes": [
+        "capability:territory-management"
+      ]
+    },
+    {
+      "file": "experience/src/test-setup.ts",
+      "resolution": "bound",
+      "nodes": [
+        "capability:frontend-test-infrastructure"
+      ]
+    }
+  ]
+}

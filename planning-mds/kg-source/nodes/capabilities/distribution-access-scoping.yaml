@@ -1,0 +1,15 @@
+id: capability:distribution-access-scoping
+label: Hierarchy, territory and producer access scoping
+source_docs:
+  - F0037/PRD.md
+  - F0037/F0037-END-TO-END-REFERENCE.md
+notes: As-built F0037 resolver intersects caller authority with requested hierarchy, territory, producer and
+  as-of filters before direct reads and projection aggregation.
+related_nodes:
+  - capability:authorization-enforcement
+  - capability:distribution-hierarchy-management
+  - capability:producer-ownership-management
+  - capability:territory-management
+  - capability:global-search
+  - capability:operational-reporting
+  - capability:broker-insights

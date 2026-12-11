@@ -1127,7 +1127,7 @@
     "neuron/tests/test_task_manager.py": "faaf7d5f7b83ce5aa9f3023fb5ed5b822d9b3d0fcb983d57072f5cbe3bde76e2",
     "neuron/tests/test_telemetry.py": "4714b7f137164d108d1ae7fa73b4f3f1b82c3f8bee9f372cdef0ba7668b7345b",
     "neuron/tests/test_threads_api.py": "8a7a8fc33961d5901dff56c95d88ee7bd977896521cb5c484de0f04eec988252",
-    "planning-mds/knowledge-graph/code-index.yaml": "a0a674d251908c8c0dc1538c09412e78698f07538c8a114c43ec777d48815b03",
+    "planning-mds/knowledge-graph/code-index.yaml": "7d51cf0ec8a270790d0c2b17219bde1790a885f675fb63d635743a3ab813151b",
     "scripts/kg/csharp-symbols/.gitignore": "6c5082c7e6de3e350189c67a1aacf757485ecc26e0a3cf96683528565f3e5f12",
     "scripts/kg/csharp-symbols/CSharpSymbols.csproj": "ad886d4ee51ddf839209c790096973f5e26b0dd1335a3a6e65e48db7c2ce0e8f",
     "scripts/kg/csharp-symbols/Program.cs": "282d7d5cade682b77855e7e72bd4559cc363b5eadb3bba3aaecb50de3eeebc36",
@@ -1705,6 +1705,12 @@
     "engine/src/Nebula.Api/Endpoints/BrokerEndpoints.cs": [
       "engine/src/Nebula.Api/Endpoints/BrokerEndpoints.cs"
     ],
+    "engine/src/Nebula.Api/Endpoints/BrokerInsightEndpoints.cs": [
+      "engine/src/Nebula.Api/Endpoints/BrokerInsightEndpoints.cs"
+    ],
+    "engine/src/Nebula.Api/Endpoints/CarrierMarketEndpoints.cs": [
+      "engine/src/Nebula.Api/Endpoints/CarrierMarketEndpoints.cs"
+    ],
     "engine/src/Nebula.Api/Endpoints/CommissionEndpoints.cs": [
       "engine/src/Nebula.Api/Endpoints/CommissionEndpoints.cs"
     ],
@@ -1716,6 +1722,9 @@
     ],
     "engine/src/Nebula.Api/Endpoints/DashboardEndpoints.cs": [
       "engine/src/Nebula.Api/Endpoints/DashboardEndpoints.cs"
+    ],
+    "engine/src/Nebula.Api/Endpoints/DistributionEndpoints.cs": [
+      "engine/src/Nebula.Api/Endpoints/DistributionEndpoints.cs"
     ],
     "engine/src/Nebula.Api/Endpoints/DocumentEndpoints.cs": [
       "engine/src/Nebula.Api/Endpoints/DocumentEndpoints.cs"
@@ -1734,6 +1743,9 @@
     ],
     "engine/src/Nebula.Api/Endpoints/PolicyEndpoints.cs": [
       "engine/src/Nebula.Api/Endpoints/PolicyEndpoints.cs"
+    ],
+    "engine/src/Nebula.Api/Endpoints/ProducerOwnershipEndpoints.cs": [
+      "engine/src/Nebula.Api/Endpoints/ProducerOwnershipEndpoints.cs"
     ],
     "engine/src/Nebula.Api/Endpoints/ReferenceDataEndpoints.cs": [
       "engine/src/Nebula.Api/Endpoints/ReferenceDataEndpoints.cs"
@@ -1759,11 +1771,20 @@
     "engine/src/Nebula.Api/Endpoints/TaskEndpoints.cs": [
       "engine/src/Nebula.Api/Endpoints/TaskEndpoints.cs"
     ],
+    "engine/src/Nebula.Api/Endpoints/TerritoryEndpoints.cs": [
+      "engine/src/Nebula.Api/Endpoints/TerritoryEndpoints.cs"
+    ],
     "engine/src/Nebula.Api/Endpoints/TimelineEndpoints.cs": [
       "engine/src/Nebula.Api/Endpoints/TimelineEndpoints.cs"
     ],
     "engine/src/Nebula.Api/Endpoints/UserEndpoints.cs": [
       "engine/src/Nebula.Api/Endpoints/UserEndpoints.cs"
+    ],
+    "engine/src/Nebula.Api/Endpoints/WorkQueueEndpoints.cs": [
+      "engine/src/Nebula.Api/Endpoints/WorkQueueEndpoints.cs"
+    ],
+    "engine/src/Nebula.Api/Helpers/AuthzHelper.cs": [
+      "engine/src/Nebula.Api/Helpers/AuthzHelper.cs"
     ],
     "engine/src/Nebula.Api/Helpers/ProblemDetailsHelper.cs": [
       "engine/src/Nebula.Api/Helpers/ProblemDetailsHelper.cs"
@@ -2001,6 +2022,9 @@
     "engine/src/Nebula.Application/DTOs/UserSearchResponseDto.cs": [
       "engine/src/Nebula.Application/DTOs/UserSearchResponseDto.cs"
     ],
+    "engine/src/Nebula.Application/DTOs/WorkQueueDtos.cs": [
+      "engine/src/Nebula.Application/DTOs/WorkQueueDtos.cs"
+    ],
     "engine/src/Nebula.Application/DTOs/WorkflowTransition*.cs": [
       "engine/src/Nebula.Application/DTOs/WorkflowTransitionRecordDto.cs",
       "engine/src/Nebula.Application/DTOs/WorkflowTransitionRequestDto.cs"
@@ -2028,6 +2052,9 @@
     "engine/src/Nebula.Application/Interfaces/IBrokerRepository.cs": [
       "engine/src/Nebula.Application/Interfaces/IBrokerRepository.cs"
     ],
+    "engine/src/Nebula.Application/Interfaces/ICarrierMarketRepository.cs": [
+      "engine/src/Nebula.Application/Interfaces/ICarrierMarketRepository.cs"
+    ],
     "engine/src/Nebula.Application/Interfaces/ICommissionRepository.cs": [
       "engine/src/Nebula.Application/Interfaces/ICommissionRepository.cs"
     ],
@@ -2036,6 +2063,12 @@
     ],
     "engine/src/Nebula.Application/Interfaces/IDashboardRepository.cs": [
       "engine/src/Nebula.Application/Interfaces/IDashboardRepository.cs"
+    ],
+    "engine/src/Nebula.Application/Interfaces/IDistributionNodeRepository.cs": [
+      "engine/src/Nebula.Application/Interfaces/IDistributionNodeRepository.cs"
+    ],
+    "engine/src/Nebula.Application/Interfaces/IDistributionScopeService.cs": [
+      "engine/src/Nebula.Application/Interfaces/IDistributionScopeService.cs"
     ],
     "engine/src/Nebula.Application/Interfaces/IDocument*.cs": [
       "engine/src/Nebula.Application/Interfaces/IDocumentClassificationGate.cs",
@@ -2070,6 +2103,9 @@
     ],
     "engine/src/Nebula.Application/Interfaces/IPolicyRepository.cs": [
       "engine/src/Nebula.Application/Interfaces/IPolicyRepository.cs"
+    ],
+    "engine/src/Nebula.Application/Interfaces/IProducerOwnershipRepository.cs": [
+      "engine/src/Nebula.Application/Interfaces/IProducerOwnershipRepository.cs"
     ],
     "engine/src/Nebula.Application/Interfaces/IQuarantineScanner.cs": [
       "engine/src/Nebula.Application/Interfaces/IQuarantineScanner.cs"
@@ -2114,6 +2150,9 @@
     "engine/src/Nebula.Application/Interfaces/ITaskRepository.cs": [
       "engine/src/Nebula.Application/Interfaces/ITaskRepository.cs"
     ],
+    "engine/src/Nebula.Application/Interfaces/ITerritoryRepository.cs": [
+      "engine/src/Nebula.Application/Interfaces/ITerritoryRepository.cs"
+    ],
     "engine/src/Nebula.Application/Interfaces/ITimelineRepository.cs": [
       "engine/src/Nebula.Application/Interfaces/ITimelineRepository.cs"
     ],
@@ -2144,11 +2183,17 @@
       "engine/src/Nebula.Application/Services/BrokerScopeResolver.cs",
       "engine/src/Nebula.Application/Services/BrokerService.cs"
     ],
+    "engine/src/Nebula.Application/Services/BrokerInsightService.cs": [
+      "engine/src/Nebula.Application/Services/BrokerInsightService.cs"
+    ],
     "engine/src/Nebula.Application/Services/BrokerScopeResolver.cs": [
       "engine/src/Nebula.Application/Services/BrokerScopeResolver.cs"
     ],
     "engine/src/Nebula.Application/Services/BrokerService.cs": [
       "engine/src/Nebula.Application/Services/BrokerService.cs"
+    ],
+    "engine/src/Nebula.Application/Services/CarrierMarketService.cs": [
+      "engine/src/Nebula.Application/Services/CarrierMarketService.cs"
     ],
     "engine/src/Nebula.Application/Services/CommissionRevenueService.cs": [
       "engine/src/Nebula.Application/Services/CommissionRevenueService.cs"
@@ -2161,6 +2206,12 @@
     ],
     "engine/src/Nebula.Application/Services/DashboardService.cs": [
       "engine/src/Nebula.Application/Services/DashboardService.cs"
+    ],
+    "engine/src/Nebula.Application/Services/DistributionNodeService.cs": [
+      "engine/src/Nebula.Application/Services/DistributionNodeService.cs"
+    ],
+    "engine/src/Nebula.Application/Services/DistributionScopeService.cs": [
+      "engine/src/Nebula.Application/Services/DistributionScopeService.cs"
     ],
     "engine/src/Nebula.Application/Services/Document*.cs": [
       "engine/src/Nebula.Application/Services/DocumentRetentionService.cs",
@@ -2191,6 +2242,9 @@
     "engine/src/Nebula.Application/Services/OperationalReportService.cs": [
       "engine/src/Nebula.Application/Services/OperationalReportService.cs"
     ],
+    "engine/src/Nebula.Application/Services/OperationsRoutingService.cs": [
+      "engine/src/Nebula.Application/Services/OperationsRoutingService.cs"
+    ],
     "engine/src/Nebula.Application/Services/OpportunityFlowNodeEmphasisCalculator.cs": [
       "engine/src/Nebula.Application/Services/OpportunityFlowNodeEmphasisCalculator.cs"
     ],
@@ -2205,6 +2259,9 @@
     ],
     "engine/src/Nebula.Application/Services/PolicyService.cs": [
       "engine/src/Nebula.Application/Services/PolicyService.cs"
+    ],
+    "engine/src/Nebula.Application/Services/ProducerOwnershipService.cs": [
+      "engine/src/Nebula.Application/Services/ProducerOwnershipService.cs"
     ],
     "engine/src/Nebula.Application/Services/ReferenceDataService.cs": [
       "engine/src/Nebula.Application/Services/ReferenceDataService.cs"
@@ -2226,6 +2283,9 @@
     ],
     "engine/src/Nebula.Application/Services/TaskService.cs": [
       "engine/src/Nebula.Application/Services/TaskService.cs"
+    ],
+    "engine/src/Nebula.Application/Services/TerritoryService.cs": [
+      "engine/src/Nebula.Application/Services/TerritoryService.cs"
     ],
     "engine/src/Nebula.Application/Services/TimelineService.cs": [
       "engine/src/Nebula.Application/Services/TimelineService.cs"
@@ -2321,6 +2381,9 @@
     "engine/src/Nebula.Application/Validators/TaskUpdateRequestValidator.cs": [
       "engine/src/Nebula.Application/Validators/TaskUpdateRequestValidator.cs"
     ],
+    "engine/src/Nebula.Application/Validators/WorkQueueValidators.cs": [
+      "engine/src/Nebula.Application/Validators/WorkQueueValidators.cs"
+    ],
     "engine/src/Nebula.Application/Validators/WorkflowTransitionRequestValidator.cs": [
       "engine/src/Nebula.Application/Validators/WorkflowTransitionRequestValidator.cs"
     ],
@@ -2354,6 +2417,9 @@
     "engine/src/Nebula.Domain/Entities/BrokerRegion.cs": [
       "engine/src/Nebula.Domain/Entities/BrokerRegion.cs"
     ],
+    "engine/src/Nebula.Domain/Entities/CarrierMarket.cs": [
+      "engine/src/Nebula.Domain/Entities/CarrierMarket.cs"
+    ],
     "engine/src/Nebula.Domain/Entities/CarrierRef.cs": [
       "engine/src/Nebula.Domain/Entities/CarrierRef.cs"
     ],
@@ -2378,6 +2444,9 @@
     ],
     "engine/src/Nebula.Domain/Entities/ConfigurationValidationResult.cs": [
       "engine/src/Nebula.Domain/Entities/ConfigurationValidationResult.cs"
+    ],
+    "engine/src/Nebula.Domain/Entities/DistributionNode.cs": [
+      "engine/src/Nebula.Domain/Entities/DistributionNode.cs"
     ],
     "engine/src/Nebula.Domain/Entities/LobBundleActivationEvent.cs": [
       "engine/src/Nebula.Domain/Entities/LobBundleActivationEvent.cs"
@@ -2417,6 +2486,9 @@
     ],
     "engine/src/Nebula.Domain/Entities/PolicyVersion.cs": [
       "engine/src/Nebula.Domain/Entities/PolicyVersion.cs"
+    ],
+    "engine/src/Nebula.Domain/Entities/ProducerOwnership.cs": [
+      "engine/src/Nebula.Domain/Entities/ProducerOwnership.cs"
     ],
     "engine/src/Nebula.Domain/Entities/PublishedOperationalConfigurationSet.cs": [
       "engine/src/Nebula.Domain/Entities/PublishedOperationalConfigurationSet.cs"
@@ -2470,8 +2542,17 @@
     "engine/src/Nebula.Domain/Entities/TaskItem.cs": [
       "engine/src/Nebula.Domain/Entities/TaskItem.cs"
     ],
+    "engine/src/Nebula.Domain/Entities/Territory.cs": [
+      "engine/src/Nebula.Domain/Entities/Territory.cs"
+    ],
     "engine/src/Nebula.Domain/Entities/UserProfile.cs": [
       "engine/src/Nebula.Domain/Entities/UserProfile.cs"
+    ],
+    "engine/src/Nebula.Domain/Entities/WorkQueue.cs": [
+      "engine/src/Nebula.Domain/Entities/WorkQueue.cs"
+    ],
+    "engine/src/Nebula.Domain/Entities/WorkQueueMember.cs": [
+      "engine/src/Nebula.Domain/Entities/WorkQueueMember.cs"
     ],
     "engine/src/Nebula.Domain/Entities/WorkflowSlaThreshold.cs": [
       "engine/src/Nebula.Domain/Entities/WorkflowSlaThreshold.cs"
@@ -2558,6 +2639,9 @@
     "engine/src/Nebula.Infrastructure/Persistence/Configurations/Broker*.cs": [
       "engine/src/Nebula.Infrastructure/Persistence/Configurations/BrokerConfiguration.cs",
       "engine/src/Nebula.Infrastructure/Persistence/Configurations/BrokerInsightProjectionConfiguration.cs",
+      "engine/src/Nebula.Infrastructure/Persistence/Configurations/BrokerRegionConfiguration.cs"
+    ],
+    "engine/src/Nebula.Infrastructure/Persistence/Configurations/BrokerRegionConfiguration.cs": [
       "engine/src/Nebula.Infrastructure/Persistence/Configurations/BrokerRegionConfiguration.cs"
     ],
     "engine/src/Nebula.Infrastructure/Persistence/Configurations/CarrierRefConfiguration.cs": [
@@ -2783,8 +2867,14 @@
     "engine/src/Nebula.Infrastructure/Repositories/BillingRepository.cs": [
       "engine/src/Nebula.Infrastructure/Repositories/BillingRepository.cs"
     ],
+    "engine/src/Nebula.Infrastructure/Repositories/BrokerInsightProjectionRepository.cs": [
+      "engine/src/Nebula.Infrastructure/Repositories/BrokerInsightProjectionRepository.cs"
+    ],
     "engine/src/Nebula.Infrastructure/Repositories/BrokerRepository.cs": [
       "engine/src/Nebula.Infrastructure/Repositories/BrokerRepository.cs"
+    ],
+    "engine/src/Nebula.Infrastructure/Repositories/CarrierMarketRepository.cs": [
+      "engine/src/Nebula.Infrastructure/Repositories/CarrierMarketRepository.cs"
     ],
     "engine/src/Nebula.Infrastructure/Repositories/CommissionRepository.cs": [
       "engine/src/Nebula.Infrastructure/Repositories/CommissionRepository.cs"
@@ -2795,6 +2885,12 @@
     "engine/src/Nebula.Infrastructure/Repositories/DashboardRepository.cs": [
       "engine/src/Nebula.Infrastructure/Repositories/DashboardRepository.cs"
     ],
+    "engine/src/Nebula.Infrastructure/Repositories/DistributionNodeRepository.cs": [
+      "engine/src/Nebula.Infrastructure/Repositories/DistributionNodeRepository.cs"
+    ],
+    "engine/src/Nebula.Infrastructure/Repositories/DistributionScopeRepository.cs": [
+      "engine/src/Nebula.Infrastructure/Repositories/DistributionScopeRepository.cs"
+    ],
     "engine/src/Nebula.Infrastructure/Repositories/LobSchemaRepository.cs": [
       "engine/src/Nebula.Infrastructure/Repositories/LobSchemaRepository.cs"
     ],
@@ -2803,6 +2899,9 @@
     ],
     "engine/src/Nebula.Infrastructure/Repositories/PolicyRepository.cs": [
       "engine/src/Nebula.Infrastructure/Repositories/PolicyRepository.cs"
+    ],
+    "engine/src/Nebula.Infrastructure/Repositories/ProducerOwnershipRepository.cs": [
+      "engine/src/Nebula.Infrastructure/Repositories/ProducerOwnershipRepository.cs"
     ],
     "engine/src/Nebula.Infrastructure/Repositories/ReferenceDataRepository.cs": [
       "engine/src/Nebula.Infrastructure/Repositories/ReferenceDataRepository.cs"
@@ -2842,6 +2941,9 @@
     ],
     "engine/src/Nebula.Infrastructure/Repositories/TaskRepository.cs": [
       "engine/src/Nebula.Infrastructure/Repositories/TaskRepository.cs"
+    ],
+    "engine/src/Nebula.Infrastructure/Repositories/TerritoryRepository.cs": [
+      "engine/src/Nebula.Infrastructure/Repositories/TerritoryRepository.cs"
     ],
     "engine/src/Nebula.Infrastructure/Repositories/TimelineRepository.cs": [
       "engine/src/Nebula.Infrastructure/Repositories/TimelineRepository.cs"
@@ -2955,6 +3057,9 @@
     "engine/tests/Nebula.Tests/Integration/BrokerUserAccessTests.cs": [
       "engine/tests/Nebula.Tests/Integration/BrokerUserAccessTests.cs"
     ],
+    "engine/tests/Nebula.Tests/Integration/CarrierMarketEndpointTests.cs": [
+      "engine/tests/Nebula.Tests/Integration/CarrierMarketEndpointTests.cs"
+    ],
     "engine/tests/Nebula.Tests/Integration/ContactEndpointTests.cs": [
       "engine/tests/Nebula.Tests/Integration/ContactEndpointTests.cs"
     ],
@@ -2970,17 +3075,29 @@
     "engine/tests/Nebula.Tests/Integration/DashboardScopeFilteringTests.cs": [
       "engine/tests/Nebula.Tests/Integration/DashboardScopeFilteringTests.cs"
     ],
+    "engine/tests/Nebula.Tests/Integration/DistributionEndpointTests.cs": [
+      "engine/tests/Nebula.Tests/Integration/DistributionEndpointTests.cs"
+    ],
+    "engine/tests/Nebula.Tests/Integration/DistributionScopeReadScopingTests.cs": [
+      "engine/tests/Nebula.Tests/Integration/DistributionScopeReadScopingTests.cs"
+    ],
     "engine/tests/Nebula.Tests/Integration/NeuronCompanionTelemetryEndpointTests.cs": [
       "engine/tests/Nebula.Tests/Integration/NeuronCompanionTelemetryEndpointTests.cs"
     ],
     "engine/tests/Nebula.Tests/Integration/NudgePriorityTests.cs": [
       "engine/tests/Nebula.Tests/Integration/NudgePriorityTests.cs"
     ],
+    "engine/tests/Nebula.Tests/Integration/ProducerOwnershipEndpointTests.cs": [
+      "engine/tests/Nebula.Tests/Integration/ProducerOwnershipEndpointTests.cs"
+    ],
     "engine/tests/Nebula.Tests/Integration/SessionTelemetryEndpointTests.cs": [
       "engine/tests/Nebula.Tests/Integration/SessionTelemetryEndpointTests.cs"
     ],
     "engine/tests/Nebula.Tests/Integration/TaskEndpointTests.cs": [
       "engine/tests/Nebula.Tests/Integration/TaskEndpointTests.cs"
+    ],
+    "engine/tests/Nebula.Tests/Integration/TerritoryEndpointTests.cs": [
+      "engine/tests/Nebula.Tests/Integration/TerritoryEndpointTests.cs"
     ],
     "engine/tests/Nebula.Tests/Integration/TestAuthHandler.cs": [
       "engine/tests/Nebula.Tests/Integration/TestAuthHandler.cs"
@@ -3023,6 +3140,9 @@
       "engine/tests/Nebula.Tests/Unit/Renewals/RenewalCompanionContextTests.cs",
       "engine/tests/Nebula.Tests/Unit/Renewals/RenewalNeedsAttentionTests.cs",
       "engine/tests/Nebula.Tests/Unit/Renewals/RenewalOutreachTests.cs"
+    ],
+    "engine/tests/Nebula.Tests/Unit/SearchReporting/DistributionScopeServiceTests.cs": [
+      "engine/tests/Nebula.Tests/Unit/SearchReporting/DistributionScopeServiceTests.cs"
     ],
     "engine/tests/Nebula.Tests/Unit/SearchReporting/OperationalReportServiceTests.cs": [
       "engine/tests/Nebula.Tests/Unit/SearchReporting/OperationalReportServiceTests.cs"
@@ -3834,6 +3954,18 @@
       "experience/src/features/reports/index.ts",
       "experience/src/features/reports/types.ts"
     ],
+    "experience/src/features/reports/components/DistributionRollupReportView.tsx": [
+      "experience/src/features/reports/components/DistributionRollupReportView.tsx"
+    ],
+    "experience/src/features/reports/components/__tests__/DistributionRollupReportView.test.tsx": [
+      "experience/src/features/reports/components/__tests__/DistributionRollupReportView.test.tsx"
+    ],
+    "experience/src/features/reports/hooks.ts": [
+      "experience/src/features/reports/hooks.ts"
+    ],
+    "experience/src/features/reports/types.ts": [
+      "experience/src/features/reports/types.ts"
+    ],
     "experience/src/features/search/**": [
       "experience/src/features/search/components/SavedViewsDrawer.tsx",
       "experience/src/features/search/components/SearchFilters.tsx",
@@ -4085,6 +4217,9 @@
     ],
     "experience/src/services/api.ts": [
       "experience/src/services/api.ts"
+    ],
+    "experience/src/test-setup.ts": [
+      "experience/src/test-setup.ts"
     ],
     "experience/tests/**/*": [
       "experience/tests/contracts/broker-list.contract.spec.ts",
@@ -4440,6 +4575,9 @@
     "planning-mds/architecture/data-model.md": [
       "planning-mds/architecture/data-model.md"
     ],
+    "planning-mds/architecture/decisions/ADR-005-caching-strategy.md": [
+      "planning-mds/architecture/decisions/ADR-005-caching-strategy.md"
+    ],
     "planning-mds/architecture/decisions/ADR-009-lob-classification-and-sla-configuration.md": [
       "planning-mds/architecture/decisions/ADR-009-lob-classification-and-sla-configuration.md"
     ],
@@ -4673,6 +4811,9 @@
     "planning-mds/schemas/coverage-window.schema.json": [
       "planning-mds/schemas/coverage-window.schema.json"
     ],
+    "planning-mds/schemas/distribution-rollup-report.schema.json": [
+      "planning-mds/schemas/distribution-rollup-report.schema.json"
+    ],
     "planning-mds/schemas/document-metadata-schema-registry.schema.json": [
       "planning-mds/schemas/document-metadata-schema-registry.schema.json"
     ],
@@ -4768,8 +4909,8 @@
     ]
   },
   "outputs": {
-    "planning-mds/knowledge-graph/symbol-index.yaml": "1b66f127997444a0a4004cc52581faae2e7d03c506005ba2083a8b1c089267c4",
-    "planning-mds/knowledge-graph/unbound-but-referenced.yaml": "ed3e9bb5858125105ea4bde24eefc2f2630d650b14b52e8f33c4022272f8fca2"
+    "planning-mds/knowledge-graph/symbol-index.yaml": "c4aecf899090ea299ddb8042e61978a1cdf1770d31227fd12d16dbacad6c30b7",
+    "planning-mds/knowledge-graph/unbound-but-referenced.yaml": "8139982ee34ce6e7b69959ad7c6b1291eda307eaca0060a4f56a801a3e23516a"
   },
   "scope": "full",
   "status": "complete",
