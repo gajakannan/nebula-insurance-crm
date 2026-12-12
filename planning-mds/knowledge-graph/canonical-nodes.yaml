@@ -1,9 +1,7 @@
 version: 0
-status: seed
-coverage_note: 'This file seeds only the shared canonical layer that is already well-supported by current
-  Nebula artifacts. Add nodes here only when they have stable names and authoritative source documents.
-
-  '
+status: generated
+coverage_note: Generated from Architect-owned nodes and policies in planning-mds/kg-source/. Edit authored
+  shards and recompile; raw source artifacts remain authoritative.
 adrs:
   - id: adr:001
     label: JSON Schema Validation
@@ -349,6 +347,21 @@ capabilities:
     source_docs:
       - planning-mds/features/archive/F0012-dashboard-storytelling-infographic-canvas/README.md
       - planning-mds/features/archive/F0013-dashboard-framed-storytelling-canvas/README.md
+  - id: capability:distribution-access-scoping
+    label: Hierarchy, territory and producer access scoping
+    notes: As-built F0037 resolver intersects caller authority with requested hierarchy, territory, producer
+      and as-of filters before direct reads and projection aggregation.
+    related_nodes:
+      - capability:authorization-enforcement
+      - capability:broker-insights
+      - capability:distribution-hierarchy-management
+      - capability:global-search
+      - capability:operational-reporting
+      - capability:producer-ownership-management
+      - capability:territory-management
+    source_docs:
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-END-TO-END-REFERENCE.md
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/PRD.md
   - id: capability:distribution-hierarchy-management
     label: Distribution Hierarchy Management
     rationale:
@@ -359,6 +372,17 @@ capabilities:
     source_docs:
       - planning-mds/architecture/decisions/ADR-026-broker-mga-hierarchy-producer-ownership-and-territory.md
       - planning-mds/features/archive/F0017-broker-mga-hierarchy-and-producer-ownership/README.md
+  - id: capability:distribution-rollup-reporting
+    label: Scoped distribution rollup reporting
+    related_nodes:
+      - capability:distribution-access-scoping
+      - capability:operational-reporting
+      - endpoint:distribution-rollup-report
+      - policy_rule:distribution-rollup-read
+      - schema:distribution-rollup-report
+    source_docs:
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-END-TO-END-REFERENCE.md
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/PRD.md
   - id: capability:document-classification
     label: Classification-based document access control
     related_nodes:
@@ -1769,6 +1793,18 @@ endpoints:
       - planning-mds/api/nebula-api.yaml
       - planning-mds/architecture/decisions/ADR-026-broker-mga-hierarchy-producer-ownership-and-territory.md
       - planning-mds/features/archive/F0017-broker-mga-hierarchy-and-producer-ownership/F0017-S0001-model-broker-mga-hierarchy.md
+  - id: endpoint:distribution-rollup-report
+    label: GET /operational-reports/distribution-rollups
+    method: GET
+    related_nodes:
+      - capability:distribution-rollup-reporting
+      - policy_rule:distribution-rollup-read
+      - schema:distribution-rollup-report
+    resource: distribution_rollup
+    route: /operational-reports/distribution-rollups
+    source_docs:
+      - planning-mds/api/nebula-api.yaml
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/PRD.md
   - id: endpoint:document-templates-link
     label: POST /document-templates/{templateId}/link
     method: POST
@@ -4375,14 +4411,15 @@ policy_rules:
     action: read
     allowed_roles:
       - role:admin
-      - role:broker-user
       - role:distribution-manager
       - role:distribution-user
       - role:program-manager
       - role:relationship-manager
       - role:underwriter
-    notes: Broker/region/territory ABAC scoping applied per role; BrokerUser reads are broker-tenant scoped
-      and return 410 on deleted and 200+survivorAccountId on merged.
+    notes: Internal account read roles mirror the current policy.csv grants. BrokerUser has no account:read
+      grant; external account access is deferred. ProgramManager is granted read in policy.csv although
+      the authorization-matrix Account table says DENY; that source conflict requires product/security
+      review, not a graph-only policy change.
     related_nodes:
       - capability:authorization-enforcement
       - entity:account
@@ -5303,6 +5340,21 @@ policy_rules:
     source_docs:
       - planning-mds/architecture/decisions/ADR-026-broker-mga-hierarchy-producer-ownership-and-territory.md
       - planning-mds/security/authorization-matrix.md
+      - planning-mds/security/policies/policy.csv
+  - id: policy_rule:distribution-rollup-read
+    label: distribution_rollup:read
+    action: read
+    allowed_roles:
+      - role:admin
+      - role:distribution-manager
+      - role:program-manager
+      - role:relationship-manager
+    related_nodes:
+      - capability:authorization-enforcement
+      - capability:distribution-rollup-reporting
+    resource: distribution_rollup
+    source_docs:
+      - planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/PRD.md
       - planning-mds/security/policies/policy.csv
   - id: policy_rule:document-create
     label: document:create
@@ -6956,6 +7008,10 @@ schemas:
       - entity:broker
       - entity:mga
       - entity:producer
+  - id: schema:distribution-rollup-report
+    path: planning-mds/schemas/distribution-rollup-report.schema.json
+    related_nodes:
+      - capability:distribution-rollup-reporting
   - id: schema:document-classification-policy
     path: planning-mds/schemas/document-classification-policy.schema.json
     related_nodes:

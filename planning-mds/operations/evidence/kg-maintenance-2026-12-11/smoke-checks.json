@@ -1,0 +1,63 @@
+[
+  {
+    "check": "tracker-structure",
+    "command": [
+      "python3",
+      "/home/gajap/uSandbox/repos/nebula/nebula-agents/agents/product-manager/scripts/validate-trackers.py",
+      "--product-root",
+      "/home/gajap/uSandbox/repos/nebula/nebula-insurance-crm",
+      "--skip-feature-evidence"
+    ],
+    "exit_code": 0,
+    "log": "tracker-structure.log"
+  },
+  {
+    "check": "F0037",
+    "command": [
+      "python3",
+      "scripts/kg/lookup.py",
+      "F0037",
+      "--view",
+      "routing"
+    ],
+    "exit_code": 0,
+    "bytes": 13493,
+    "index_completeness": "complete",
+    "response_complete": false,
+    "expected_file": "engine/src/Nebula.Application/Services/DistributionScopeService.cs",
+    "log": "route-F0037.json"
+  },
+  {
+    "check": "F0037-S0004",
+    "command": [
+      "python3",
+      "scripts/kg/lookup.py",
+      "F0037-S0004",
+      "--view",
+      "routing"
+    ],
+    "exit_code": 0,
+    "bytes": 14187,
+    "index_completeness": "complete",
+    "response_complete": false,
+    "expected_file": "engine/src/Nebula.Application/Services/OperationalReportService.cs",
+    "log": "route-F0037-S0004.json"
+  },
+  {
+    "check": "runtime-and-contracts-unchanged",
+    "command": [
+      "git",
+      "diff",
+      "--exit-code",
+      "HEAD",
+      "--",
+      "engine",
+      "experience",
+      "neuron",
+      "planning-mds/security",
+      "planning-mds/api",
+      "planning-mds/architecture"
+    ],
+    "exit_code": 0
+  }
+]

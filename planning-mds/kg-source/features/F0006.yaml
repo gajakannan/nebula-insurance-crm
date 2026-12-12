@@ -234,3 +234,6 @@ uses_schema:
   - schema:submission-transition-request
   - schema:submission-update-request
   - schema:timeline-event
+enforced_by_policy:
+  - policy_rule:submission-create
+  - policy_rule:submission-assign

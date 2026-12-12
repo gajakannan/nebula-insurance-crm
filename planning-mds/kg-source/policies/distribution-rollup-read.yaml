@@ -1,0 +1,15 @@
+id: policy_rule:distribution-rollup-read
+label: distribution_rollup:read
+resource: distribution_rollup
+action: read
+allowed_roles:
+  - role:admin
+  - role:distribution-manager
+  - role:program-manager
+  - role:relationship-manager
+source_docs:
+  - planning-mds/security/policies/policy.csv
+  - F0037/PRD.md
+related_nodes:
+  - capability:distribution-rollup-reporting
+  - capability:authorization-enforcement

@@ -98,14 +98,14 @@ policy_rules:
     action: read
     allowed_roles:
       - role:admin
-      - role:broker-user
       - role:distribution-manager
       - role:distribution-user
       - role:program-manager
       - role:relationship-manager
       - role:underwriter
-    notes: Broker/region/territory ABAC scoping applied per role; BrokerUser reads are broker-tenant scoped
-      and return 410 on deleted and 200+survivorAccountId on merged.
+    notes: Internal account read roles mirror the current policy.csv grants. BrokerUser has no account:read grant;
+      external account access is deferred. ProgramManager is granted read in policy.csv although the authorization-matrix
+      Account table says DENY; that source conflict requires product/security review, not a graph-only policy change.
     related_nodes:
       - capability:authorization-enforcement
       - entity:account

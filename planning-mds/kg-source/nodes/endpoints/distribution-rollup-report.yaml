@@ -1,0 +1,12 @@
+id: endpoint:distribution-rollup-report
+label: GET /operational-reports/distribution-rollups
+route: /operational-reports/distribution-rollups
+method: GET
+resource: distribution_rollup
+source_docs:
+  - F0037/PRD.md
+  - planning-mds/api/nebula-api.yaml
+related_nodes:
+  - capability:distribution-rollup-reporting
+  - policy_rule:distribution-rollup-read
+  - schema:distribution-rollup-report

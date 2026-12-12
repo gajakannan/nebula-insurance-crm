@@ -73,6 +73,8 @@ node_bindings:
           - engine/tests/Nebula.Tests/Integration/BrokerUserAccessTests.cs
           - engine/tests/Nebula.Tests/Integration/DashboardReadAuthorizationTests.cs
           - engine/tests/Nebula.Tests/Unit/CasbinAuthorizationServiceTests.cs
+        implementation:
+          - engine/src/Nebula.Api/Helpers/AuthzHelper.cs
   - id: capability:billing-invoicing-reconciliation
     paths:
       backend:
@@ -135,6 +137,10 @@ node_bindings:
         security:
           - planning-mds/security/authorization-matrix.md
           - planning-mds/security/policies/policy.csv
+      backend:
+        - engine/src/Nebula.Api/Endpoints/BrokerInsightEndpoints.cs
+        - engine/src/Nebula.Application/Services/BrokerInsightService.cs
+        - engine/src/Nebula.Infrastructure/Repositories/BrokerInsightProjectionRepository.cs
   - id: capability:broker-relationship-management
     paths:
       backend:
@@ -530,6 +536,13 @@ node_bindings:
         security:
           - planning-mds/security/authorization-matrix.md
           - planning-mds/security/policies/policy.csv
+      backend:
+        - engine/src/Nebula.Api/Endpoints/WorkQueueEndpoints.cs
+        - engine/src/Nebula.Application/Services/OperationsRoutingService.cs
+        - engine/src/Nebula.Application/DTOs/WorkQueueDtos.cs
+        - engine/src/Nebula.Application/Validators/WorkQueueValidators.cs
+        - engine/src/Nebula.Domain/Entities/WorkQueue.cs
+        - engine/src/Nebula.Domain/Entities/WorkQueueMember.cs
   - id: capability:outbound-document-generation
     paths:
       backend:

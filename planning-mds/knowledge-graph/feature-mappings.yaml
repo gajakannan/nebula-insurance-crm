@@ -1,10 +1,7 @@
 version: 0
-status: seed
-coverage_note: 'This file intentionally expands shared coverage in phases. Core workflow features and
-  the completed archived features are backfilled first because they represent executed solution truth.
-  Draft and abandoned historical scopes may still have thinner coverage.
-
-  '
+status: generated
+coverage_note: Generated from Product Manager-owned feature shards in planning-mds/kg-source/features/.
+  Explicit exclusions describe remaining planned mapping gaps; coverage is not implementation approval.
 coverage:
   excluded_features:
     - id: feature:F0029
@@ -13,10 +10,6 @@ coverage:
     - id: feature:F0031
       path: planning-mds/features/F0031-data-import-deduplication-and-go-live-migration
       reason: Planned feature folder exists but ontology mapping backfill has not started.
-    - id: feature:F0037
-      path: planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups
-      reason: Delivered and archived via PR 56; full ontology mapping backfill has not started, so the
-        feature stays coverage-excluded until a follow-up plan run maps its as-built code.
 features:
   - status: archived-done
     id: feature:F0001
@@ -35,6 +28,9 @@ features:
       - entity:task-item
       - ui_route:dashboard-home
       - workflow:submission
+    enforced_by_policy:
+      - policy_rule:dashboard-kpi-read
+      - policy_rule:dashboard-pipeline-read
     governed_by:
       - adr:002
       - adr:003
@@ -61,12 +57,21 @@ features:
       - endpoint:timeline-events
       - entity:activity-timeline-event
       - entity:broker
+      - entity:broker-region
       - entity:contact
       - event:broker-created
       - event:contact-created
       - ui_route:broker-create
       - ui_route:broker-detail
       - ui_route:brokers-list
+    enforced_by_policy:
+      - policy_rule:broker-create
+      - policy_rule:broker-delete
+      - policy_rule:broker-reactivate
+      - policy_rule:broker-update
+      - policy_rule:contact-create
+      - policy_rule:contact-delete
+      - policy_rule:contact-update
     governed_by:
       - adr:008
     uses_api_contract:
@@ -181,6 +186,9 @@ features:
       - id: feature:F0020
         confidence: 0.7
         provenance: inferred
+    enforced_by_policy:
+      - policy_rule:submission-assign
+      - policy_rule:submission-create
     governed_by:
       - adr:009
       - adr:011
@@ -234,6 +242,7 @@ features:
       - policy_rule:renewal-create
       - policy_rule:renewal-read
       - policy_rule:renewal-transition
+      - policy_rule:renewal-update
       - policy_rule:timeline-event-read
     governed_by:
       - adr:010
@@ -451,6 +460,7 @@ features:
     uses_schema:
       - schema:dashboard-kpis
       - schema:nudge-card
+      - schema:opportunity-aging-sla
       - schema:opportunity-breakdown
       - schema:opportunity-breakdown-group
       - schema:opportunity-flow
@@ -1547,6 +1557,39 @@ features:
       - schema:lob-attribute-envelope
       - schema:lob-schema-bundle
       - schema:lob-validation-problem-details
+  - status: archived-done
+    id: feature:F0037
+    path: planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups
+    affects:
+      - capability:broker-insights
+      - capability:distribution-access-scoping
+      - capability:distribution-hierarchy-management
+      - capability:distribution-rollup-reporting
+      - capability:global-search
+      - capability:operational-reporting
+      - capability:producer-ownership-management
+      - capability:saved-views
+      - capability:territory-management
+      - endpoint:distribution-rollup-report
+    depends_on:
+      - feature:F0008
+      - feature:F0017
+      - feature:F0023
+    enforced_by_policy:
+      - policy_rule:broker-insight-read
+      - policy_rule:distribution-node-read
+      - policy_rule:distribution-rollup-read
+      - policy_rule:global-search-read
+      - policy_rule:operational-report-read
+      - policy_rule:producer-ownership-read
+      - policy_rule:territory-read
+    notes:
+      - 'As-built KG maintenance 2026-12-11: verified source and tests; removed the deferred mapping exclusion.
+        Historical implementation approvals and evidence remain unchanged.'
+    uses_api_contract:
+      - api:nebula-rest
+    uses_schema:
+      - schema:distribution-rollup-report
   - status: archived-done
     id: feature:F0038
     path: planning-mds/features/archive/F0038-neuron-day-at-a-glance-shell
@@ -5375,6 +5418,50 @@ stories:
       - schema:renewal-create-request
       - schema:submission
       - schema:submission-create-request
+  - id: story:F0037-S0001
+    feature: feature:F0037
+    path: planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0001-resolve-current-user-distribution-scope.md
+    affects:
+      - capability:distribution-access-scoping
+  - id: story:F0037-S0002
+    feature: feature:F0037
+    path: planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0002-enforce-hierarchy-aware-read-scoping.md
+    affects:
+      - capability:distribution-access-scoping
+  - id: story:F0037-S0003
+    feature: feature:F0037
+    path: planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0003-apply-visibility-to-search-views-insights-reports.md
+    affects:
+      - capability:distribution-access-scoping
+  - id: story:F0037-S0004
+    feature: feature:F0037
+    path: planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0004-add-distribution-rollup-reporting.md
+    affects:
+      - capability:distribution-rollup-reporting
+      - endpoint:distribution-rollup-report
+    enforced_by_policy:
+      - policy_rule:distribution-rollup-read
+    uses_schema:
+      - schema:distribution-rollup-report
+  - id: story:F0037-S0005
+    feature: feature:F0037
+    path: planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0005-add-rollup-filters-panels-and-no-leak-states.md
+    affects:
+      - capability:distribution-rollup-reporting
+    enforced_by_policy:
+      - policy_rule:distribution-rollup-read
+    uses_schema:
+      - schema:distribution-rollup-report
+  - id: story:F0037-S0006
+    feature: feature:F0037
+    path: planning-mds/features/archive/F0037-hierarchy-aware-access-scoping-and-distribution-rollups/F0037-S0006-add-security-evidence-and-reconciliation.md
+    affects:
+      - capability:distribution-access-scoping
+      - capability:distribution-rollup-reporting
+    enforced_by_policy:
+      - policy_rule:distribution-rollup-read
+    uses_schema:
+      - schema:distribution-rollup-report
   - id: story:F0038-S0001
     feature: feature:F0038
     path: planning-mds/features/archive/F0038-neuron-day-at-a-glance-shell/F0038-S0001-neuron-service-bootstrap.md

@@ -1,16 +1,24 @@
 version: 0
-generated_at: '2026-09-03T03:36:57+00:00'
+generated_at: '2026-12-11T16:27:07+00:00'
 summary:
-  total_decisions: 8
+  total_decisions: 9
   by_kind:
     DECISION: 0
     SUPERSEDES: 0
     TRADEOFF: 0
-    WHY: 8
-  resolved_node_count: 3
-  resolved_symbol_count: 7
-  ambiguous_count: 0
+    WHY: 9
+  resolved_node_count: 4
+  resolved_symbol_count: 8
+  ambiguous_count: 1
 decisions:
+- id: decision:engine-src-nebula-application-services-distributionscopeservice-l160-why
+  file: engine/src/Nebula.Application/Services/DistributionScopeService.cs
+  line: 160
+  kind: WHY
+  text: a broker is a distribution node (NodeType == "Broker") and shares its GUID,
+    so a broker id is
+  resolved_node: capability:distribution-access-scoping
+  resolved_symbol: symbol:capability-distribution-access-scoping:distribution-scope-service.can-read-broker-async
 - id: decision:experience-src-features-neuron-registry-componentregistry-l59-why
   file: experience/src/features/neuron/registry/componentRegistry.tsx
   line: 59
@@ -25,7 +33,10 @@ decisions:
   kind: WHY
   text: Production/Activity rollups are backed by broker-insight projections that
     only carry their own metric
-  resolved_node: capability:operational-reporting
+  resolved_node: capability:distribution-rollup-reporting
+  candidate_nodes:
+  - capability:distribution-rollup-reporting
+  - capability:operational-reporting
 - id: decision:neuron-app-engine-client-l66-why
   file: neuron/app/engine_client.py
   line: 66
