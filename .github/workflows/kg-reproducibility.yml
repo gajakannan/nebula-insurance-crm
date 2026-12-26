@@ -29,3 +29,5 @@ jobs:
         run: pip install pyyaml jsonschema
       - name: Reproducibility + git-policy check
         run: python3 scripts/kg/validate.py --check-reproducible
+      - name: Symbol index matches its source, bindings and extractor
+        run: python3 scripts/kg/validate.py --check-extraction-inputs

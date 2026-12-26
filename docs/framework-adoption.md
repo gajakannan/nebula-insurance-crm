@@ -43,3 +43,34 @@ generated directories or establish complete semantic coverage.
 The [development graph guide](../planning-mds/knowledge-graph/README.md) describes
 source ownership and regeneration. The [2026-12-11 maintenance record](../planning-mds/operations/evidence/kg-maintenance-2026-12-11/README.md)
 tracks the subsequent as-built binding and F0037 mapping repairs.
+
+## Governed exploration adoption (F0011, 2026-12-25)
+
+This adds nebula-agents F0011: `kg_explore`, which returns the decisions governing a feature or story and one verified source range in a single bounded response. It is off by default. Each checkout opts in with a local setting that is never committed. No authored graph data was migrated or changed.
+
+| Field | Value |
+|---|---|
+| Previous framework revision | `a86b389470a811bc99526183e447e8c230e8f3af` |
+| New framework revision | PENDING: nebula-agents PR #111 (prepared from `1e02351`). Replace with its merge commit, and advance the framework pin, before publishing |
+| Merge | Three-way merge of `scripts/kg/` and the graph schemas. Customized files merged: `validate.py`, which keeps CRM's finance roles. `compile.py`, `tracker_gen.py`, `feature.schema.json` and the CRM test data were not touched |
+| Authored shard snapshot (`git ls-files -s planning-mds/kg-source`, sha256, first 16) | `b5f477fe3fd9a5f7` |
+| `kg-explore-v1.schema.json` sha256 (first 16) | `2ea1ea92c3cbcf9d`, identical to the framework copy |
+| Extraction implementation hash | the `implementation` field of `planning-mds/knowledge-graph/extraction-manifest.json` |
+| Dependencies | No new ones |
+| Tests | `scripts/kg/tests`: 549 passed, 3 skipped |
+| Validators | `validate.py` with no flags, `--check-symbols`, `--check-reproducible`, `--check-drift` and `--check-extraction-inputs` pass |
+| CI | `kg-reproducibility` also runs `--check-extraction-inputs`, which needs no Node or .NET |
+| Smoke | F0007-S0003: `complete`, 3 decisions, 63 routes, 11,051 bytes, 0.6 s. A symbol request took 2.6 s with a current index |
+| Opt-in rehearsal | Enable, list and call over MCP, CLI requests, disable: the tool appears only while enabled, and no tracked file changes |
+| Economics | Inconclusive: model trials were declined, so no saving is claimed |
+| Rollback | One checkout: `explore.py --disable`. The repository: revert the adoption commit |
+
+To use it in a checkout:
+
+```bash
+python3 scripts/kg/explore.py --enable    # then restart the MCP server
+python3 scripts/kg/explore.py --scope F0007-S0003
+python3 scripts/kg/explore.py --disable
+```
+
+The first symbol request after a code edit rebuilds a private index under `.kg-state/`, which needs the usual extractor dependencies.
