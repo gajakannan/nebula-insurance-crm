@@ -2,7 +2,7 @@
 
 CRM opts into the product-owned instruction and check contract through
 `.nebula-project.yaml`. The framework pin is
-`a86b389470a811bc99526183e447e8c230e8f3af`; the workflow pin and
+`a6eff518e438e0f369116a0e389e9b8da092ebd8`; the workflow pin and
 `planning-mds/BLUEPRINT.md` binding must advance together.
 
 The declared `evidence-durability` check runs at the framework's supported
@@ -34,7 +34,7 @@ python3 agents/scripts/project_context.py \
 ## KG tooling adoption and maintenance
 
 F0010 reliable extraction and bounded routing were adopted on 2026-12-07 in
-commit `792c948` (PR #78), using the framework pin above. The product-owned
+commit `792c948` (PR #78), using framework revision `a86b389`. The product-owned
 `scripts/kg/` copy retains CRM tracker formatting, finance roles and product fixtures.
 Generated symbol, coverage and extraction outputs were refreshed during adoption.
 Routing remains opt-in (`--view routing`); adoption did not merge the authored and
@@ -51,7 +51,7 @@ This adds nebula-agents F0011: `kg_explore`, which returns the decisions governi
 | Field | Value |
 |---|---|
 | Previous framework revision | `a86b389470a811bc99526183e447e8c230e8f3af` |
-| New framework revision | PENDING: nebula-agents PR #111 (prepared from `1e02351`). Replace with its merge commit, and advance the framework pin, before publishing |
+| New framework revision | `a6eff518e438e0f369116a0e389e9b8da092ebd8` (nebula-agents PR #111, merged 2026-12-26). The tooling was prepared from the PR head `1e02351`, whose tree is identical to the merge commit |
 | Merge | Three-way merge of `scripts/kg/` and the graph schemas. Customized files merged: `validate.py`, which keeps CRM's finance roles. `compile.py`, `tracker_gen.py`, `feature.schema.json` and the CRM test data were not touched |
 | Authored shard snapshot (`git ls-files -s planning-mds/kg-source`, sha256, first 16) | `b5f477fe3fd9a5f7` |
 | `kg-explore-v1.schema.json` sha256 (first 16) | `2ea1ea92c3cbcf9d`, identical to the framework copy |
