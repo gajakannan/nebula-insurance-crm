@@ -22,7 +22,7 @@ Output: production-quality code + migrations + OpenAPI + tests + run instruction
 
 ### Framework binding
 
-- Framework: `nebula-agents` pinned at commit `0fb6a974351d7df82aa455c88032768d314d2653` (2026-12-27). Advance this pin together with `.github/workflows/product-quality.yml`.
+- Framework: `nebula-agents` pinned at commit `45c74111d7568f82ec0d806151d12e867f3883dd` (2026-12-27). Advance this pin together with `.github/workflows/product-quality.yml`.
 - Session setup: run framework commands from the sibling checkout and pass this repository's absolute path with `--product-root`; do not rely on a framework default product.
 - Project extension: `.nebula-project.yaml` declares CRM instructions and the evidence durability check executed at `plan-review` PR2 through `project_checks.py`.
 - Product lifecycle: `scripts/run-lifecycle-gates.py` runs the product-owned `lifecycle-stage.yaml` gates from this repository root.

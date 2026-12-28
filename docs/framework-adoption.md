@@ -2,7 +2,7 @@
 
 CRM opts into the product-owned instruction and check contract through
 `.nebula-project.yaml`. The framework pin is
-`0fb6a974351d7df82aa455c88032768d314d2653`; the workflow pin and
+`45c74111d7568f82ec0d806151d12e867f3883dd`; the workflow pin and
 `planning-mds/BLUEPRINT.md` binding must advance together.
 
 The declared `evidence-durability` check runs at the framework's supported
@@ -91,3 +91,22 @@ The framework's review of F0011 found three defects in the copy adopted above. n
 | Validators | `validate.py` with no flags, `--check-symbols`, `--check-reproducible`, `--check-drift` and `--check-extraction-inputs` pass |
 | Setting | Still off by default; nothing was enabled |
 | Rollback | Revert the commit, and keep `kg_explore` disabled |
+
+### Harness-neutral MCP launch (2026-12-27)
+
+The graph MCP server now starts with one command in any MCP-capable harness:
+
+```bash
+python3 /absolute/path/to/this/repo/scripts/kg/mcp_server.py
+```
+
+Register that command in the harness's own MCP settings. The server serves this repository whatever folder or shell starts it, and ignores a `NEBULA_PRODUCT_ROOT` that names another product. `--product-root` selects another one explicitly. The committed `.mcp.json`, which used one harness's format, is removed.
+
+| Field | Value |
+|---|---|
+| Framework revision | `0fb6a97` → `45c74111d7568f82ec0d806151d12e867f3883dd` (nebula-agents PRs #113–#116). #115 carries the tooling change; #114 exempts recorded story deferrals from the tracker signoff check; #113 and #116 change no tooling |
+| Merge | The three changed files were unmodified framework copies and were replaced |
+| Tests | `scripts/kg/tests`: 566 passed, 3 skipped |
+| Validators | `validate.py` with no flags, `--check-symbols`, `--check-reproducible`, `--check-drift` and `--check-extraction-inputs` pass |
+| Setting | `kg_explore` is still off by default |
+| Rollback | Revert the commit |
