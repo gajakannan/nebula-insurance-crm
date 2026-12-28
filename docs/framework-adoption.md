@@ -2,7 +2,7 @@
 
 CRM opts into the product-owned instruction and check contract through
 `.nebula-project.yaml`. The framework pin is
-`a6eff518e438e0f369116a0e389e9b8da092ebd8`; the workflow pin and
+`0fb6a974351d7df82aa455c88032768d314d2653`; the workflow pin and
 `planning-mds/BLUEPRINT.md` binding must advance together.
 
 The declared `evidence-durability` check runs at the framework's supported
@@ -74,3 +74,20 @@ python3 scripts/kg/explore.py --disable
 ```
 
 The first symbol request after a code edit rebuilds a private index under `.kg-state/`, which needs the usual extractor dependencies.
+
+### Review fixes (2026-12-27)
+
+The framework's review of F0011 found three defects in the copy adopted above. nebula-agents PR #112 fixes them. Do not enable `kg_explore` in a checkout that lacks this update.
+
+- **F0011-R01 (High):** a link inside the private cache could redirect an index refresh outside the checkout and delete folders there.
+- **F0011-R02 (Medium):** the evaluation scorer accepted text where numbers are required, and extra fields.
+- **F0011-R03 (Medium):** replacing the staging folder during extraction could redirect the extractor's output files.
+
+| Field | Value |
+|---|---|
+| Framework revision | `a6eff51` → `0fb6a974351d7df82aa455c88032768d314d2653` (nebula-agents PR #112). Both the pin and the tooling move |
+| Merge | The seven changed files were unmodified framework copies and were replaced |
+| Tests | `scripts/kg/tests`: 560 passed, 3 skipped |
+| Validators | `validate.py` with no flags, `--check-symbols`, `--check-reproducible`, `--check-drift` and `--check-extraction-inputs` pass |
+| Setting | Still off by default; nothing was enabled |
+| Rollback | Revert the commit, and keep `kg_explore` disabled |
